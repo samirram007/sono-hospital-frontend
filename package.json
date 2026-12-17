@@ -1,5 +1,6 @@
 {
-  "name": "Clinic",
+  "name": "sono-hospital-frontend",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "scripts": {
