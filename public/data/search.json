@@ -1,0 +1,11 @@
+{
+  "categories": ["Doctors", "Departments", "Services", "Treatments", "FAQs"],
+  "popularSearches": [
+    "General Medicine",
+    "Critical Care",
+    "Orthopaedics",
+    "ENT Surgery",
+    "Neurosurgery",
+    "Dialysis"
+  ]
+}

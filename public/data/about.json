@@ -1,0 +1,29 @@
+{
+  "values": [
+    {
+      "icon": "heart-pulse",
+      "title": "Compassion",
+      "text": "We strive to bring world-class healthcare services closer to patients and their families, with the dedicated service that is our legacy."
+    },
+    {
+      "icon": "shield-check",
+      "title": "Accuracy",
+      "text": "Our diagnostic and hospital services are supported by qualified specialists and well-experienced paramedics."
+    },
+    {
+      "icon": "people",
+      "title": "Integrity",
+      "text": "We continue our journey with commitment and assurance to provide the best affordable services with sincerity and integrity."
+    },
+    {
+      "icon": "lightbulb",
+      "title": "Innovation",
+      "text": "We keep upgrading our expertise and technology so that advanced care remains accessible to all patients."
+    }
+  ],
+  "stats": [
+    { "value": 1990, "label": "Started in Malda" },
+    { "value": 100000, "label": "Patients Per Month" },
+    { "value": 5, "label": "Locations" }
+  ]
+}

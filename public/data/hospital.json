@@ -1,0 +1,630 @@
+{
+  "info": {
+    "name": "Sonoscan Hospital",
+    "legalName": "Sonoscan Hospital (SHPL), A Unit of Sonoscan Healthcare Pvt Ltd",
+    "tagline": "Your Health, Our Mission",
+    "email": "info@sonoscanhospital.com",
+    "privacyEmail": "info@sonoscanhealthcare.com",
+    "phone": "+91 97759 92733",
+    "phoneAlt": "+91 97759 92744",
+    "phoneHref": "tel:+919775992733",
+    "phoneAltHref": "tel:+919775992744",
+    "address": "BG Road, Mokdumpur, Malda, West Bengal, India",
+    "addressShort": "BG Road, Mokdumpur, Malda",
+    "mapQuery": "Sonoscan Hospital, BG Road, Mokdumpur, Malda, West Bengal",
+    "since": 1990,
+    "patientVolume": "one lakh patients per month"
+  },
+  "branches": [
+    {
+      "name": "Malda",
+      "detail": "Hospital, multispecialty outdoor and diagnostic services"
+    },
+    {
+      "name": "Kolkata",
+      "detail": "Multispecialty outdoor and diagnostic services"
+    },
+    {
+      "name": "Balurghat",
+      "detail": "Diagnostic services, Dakshin Dinajpur"
+    },
+    {
+      "name": "Gangarampur",
+      "detail": "Diagnostic services, Dakshin Dinajpur"
+    },
+    {
+      "name": "Park Clinic, Kolkata",
+      "detail": "Technically supported by Sonoscan"
+    }
+  ],
+  "departments": [
+    {
+      "id": "general-medicine",
+      "name": "General Medicine",
+      "shortName": "General Medicine",
+      "icon": "clipboard2-pulse",
+      "image": "/assets/img/health/consultation-4.webp",
+      "badge": "General Medicine",
+      "title": "Department of General Medicine",
+      "intro": "Multi-disciplinary outpatient consultation services with experienced physicians and specialists for fever, chronic disease and everyday health concerns.",
+      "highlights": [
+        {
+          "value": "OPD",
+          "label": "General Consultation"
+        },
+        {
+          "value": "24/7",
+          "label": "Emergency Support"
+        },
+        {
+          "value": "1990",
+          "label": "Serving Since"
+        }
+      ],
+      "summary": "The General Medicine department at Sonoscan Hospital, Malda provides outpatient consultation, preventive screening and long-term care for chronic conditions such as diabetes and hypertension.",
+      "features": [
+        "Experienced physicians and specialists",
+        "General OPD and follow-up consultation",
+        "Chronic disease and hypertension care",
+        "Preventive health checkups and screening"
+      ],
+      "services": [
+        {
+          "title": "Doctor Consultation",
+          "description": "Outpatient consultation with experienced physicians for day-to-day health concerns.",
+          "icon": "person-badge"
+        },
+        {
+          "title": "Health Checkup",
+          "description": "Preventive health checkups designed for early detection and follow-up care.",
+          "icon": "clipboard2-heart"
+        },
+        {
+          "title": "Preventive Medicine",
+          "description": "Preventive advice and screening to support long-term health and wellbeing.",
+          "icon": "shield-check"
+        },
+        {
+          "title": "Diabetes Care",
+          "description": "Regular assessment and ongoing support for patients living with diabetes.",
+          "icon": "droplet-half"
+        },
+        {
+          "title": "Hypertension Care",
+          "description": "Blood pressure monitoring and continued care for hypertension.",
+          "icon": "activity"
+        },
+        {
+          "title": "Preventive Screening",
+          "description": "Screening and diagnostic support available at the hospital and diagnostic centre.",
+          "icon": "search-heart"
+        }
+      ]
+    },
+    {
+      "id": "icu",
+      "name": "Critical Care & ICU",
+      "shortName": "Critical Care",
+      "icon": "heart-pulse",
+      "image": "/assets/img/health/emergency-1.webp",
+      "badge": "Critical Care",
+      "title": "Critical Care & Intensive Care Unit (ICU)",
+      "intro": "Round-the-clock critical care for seriously ill, trauma and post-operative patients, supported by a multidisciplinary team and continuous monitoring.",
+      "highlights": [
+        {
+          "value": "24x7",
+          "label": "Monitoring"
+        },
+        {
+          "value": "HDU",
+          "label": "Facilities"
+        },
+        {
+          "value": "ICU",
+          "label": "Life Support"
+        }
+      ],
+      "summary": "The Critical Care and ICU unit at Sonoscan Hospital, Malda provides life support, trauma support and continuous monitoring for patients who need close specialist supervision.",
+      "features": [
+        "Multidisciplinary critical care team",
+        "Round-the-clock specialist supervision",
+        "High Dependency Unit (HDU) facilities",
+        "Central oxygen and suction system"
+      ],
+      "services": [
+        {
+          "title": "Life Support",
+          "description": "Ventilator and critical support equipment for patients who need intensive care.",
+          "icon": "heart-pulse"
+        },
+        {
+          "title": "Trauma Support",
+          "description": "Critical care support for accident and trauma patients, backed by 24x7 emergency services.",
+          "icon": "bandaid"
+        },
+        {
+          "title": "24x7 Monitoring",
+          "description": "Continuous observation of critical patients by trained nursing and medical staff.",
+          "icon": "activity"
+        },
+        {
+          "title": "HDU Facilities",
+          "description": "High Dependency Unit care for patients who need close monitoring outside the ICU.",
+          "icon": "hospital"
+        },
+        {
+          "title": "Central Oxygen & Suction",
+          "description": "Central oxygen and suction systems support safe, uninterrupted critical care.",
+          "icon": "wind"
+        },
+        {
+          "title": "Post-Operative Care",
+          "description": "Critical care management for patients recovering after surgery.",
+          "icon": "clipboard2-check"
+        }
+      ]
+    },
+    {
+      "id": "orthopaedic",
+      "name": "Orthopaedic & Trauma Care",
+      "shortName": "Orthopaedics",
+      "icon": "bone",
+      "image": "/assets/img/health/orthopedics-4.webp",
+      "badge": "Orthopaedics",
+      "title": "Orthopedic & Trauma Surgery",
+      "intro": "The orthopaedic department focuses on restorative surgeries and advanced spine care, from joint replacement and arthroscopy to complex trauma management.",
+      "highlights": [
+        {
+          "value": "Knee",
+          "label": "& Hip Replacement"
+        },
+        {
+          "value": "Spine",
+          "label": "Care & Surgery"
+        },
+        {
+          "value": "24/7",
+          "label": "Trauma Support"
+        }
+      ],
+      "summary": "Sonoscan Hospital offers orthopaedic and trauma surgery for joint, spine and fracture problems, supported by the hospital ICU and diagnostic facilities.",
+      "features": [
+        "Joint replacement for knee and hip",
+        "Arthroscopy and minimally invasive procedures",
+        "Complex trauma and fracture management",
+        "Dedicated spine care for disc and spinal conditions"
+      ],
+      "services": [
+        {
+          "title": "Joint Replacement",
+          "description": "Knee and hip joint replacement surgery for patients with advanced joint disease.",
+          "icon": "person-walking"
+        },
+        {
+          "title": "Arthroscopy",
+          "description": "Minimally invasive joint procedures performed by orthopaedic surgeons.",
+          "icon": "camera-video"
+        },
+        {
+          "title": "Complex Trauma",
+          "description": "Surgical management of complex fractures and accident-related injuries.",
+          "icon": "bandaid"
+        },
+        {
+          "title": "Spine Care",
+          "description": "Care for spondylitis, spinal deformities and disc-related conditions.",
+          "icon": "align-center"
+        },
+        {
+          "title": "Fracture Management",
+          "description": "Assessment and treatment of simple and complex fractures.",
+          "icon": "bone"
+        },
+        {
+          "title": "Sports Injury Care",
+          "description": "Orthopaedic care for sports-related joint and soft tissue injuries.",
+          "icon": "trophy"
+        }
+      ]
+    },
+    {
+      "id": "ent",
+      "name": "ENT Surgery",
+      "shortName": "ENT",
+      "icon": "ear",
+      "image": "/assets/img/health/surgery-2.webp",
+      "badge": "ENT",
+      "title": "E.N.T Surgery",
+      "intro": "Advanced diagnosis and minimally invasive treatment for ear, nose and throat disorders, with modern technology and experienced ENT specialists.",
+      "highlights": [
+        {
+          "value": "Ear",
+          "label": "Nose & Throat"
+        },
+        {
+          "value": "ENT",
+          "label": "Surgery"
+        },
+        {
+          "value": "OPD",
+          "label": "Consultation"
+        }
+      ],
+      "summary": "The ENT Surgery department at Sonoscan Hospital provides complete ear, nose and throat care, from outpatient consultation to surgical treatment, with a focus on safe treatment and faster recovery.",
+      "features": [
+        "Complete ear, nose and throat care under one roof",
+        "Modern technology and experienced ENT specialists",
+        "Minimally invasive ENT procedures",
+        "Compassionate, patient-focused care"
+      ],
+      "services": [
+        {
+          "title": "Ear Care",
+          "description": "Assessment and treatment for ear infections, discharge and hearing concerns.",
+          "icon": "ear"
+        },
+        {
+          "title": "Nose & Sinus Care",
+          "description": "Care for nasal obstruction, sinus problems and related conditions.",
+          "icon": "lungs"
+        },
+        {
+          "title": "Throat & Voice Care",
+          "description": "Consultation and treatment for throat, voice and swallowing concerns.",
+          "icon": "mic"
+        },
+        {
+          "title": "ENT Surgery",
+          "description": "Surgical treatment for ear, nose and throat disorders by ENT specialists.",
+          "icon": "scissors"
+        },
+        {
+          "title": "Hearing Assessment",
+          "description": "Evaluation of hearing concerns with appropriate specialist guidance.",
+          "icon": "soundwave"
+        },
+        {
+          "title": "Paediatric ENT",
+          "description": "ENT consultation for children with ear, nose and throat problems.",
+          "icon": "people"
+        }
+      ]
+    },
+    {
+      "id": "neurosurgery",
+      "name": "Neurosurgery",
+      "shortName": "Neurosurgery",
+      "icon": "brain",
+      "image": "/assets/img/health/neurology-4.webp",
+      "badge": "Neurosurgery",
+      "title": "Neurosurgery",
+      "intro": "Advanced surgical care for brain, spine and nervous system disorders, using modern technology and supported by experienced neurosurgeons and critical care.",
+      "highlights": [
+        {
+          "value": "Brain",
+          "label": "& Spine Surgery"
+        },
+        {
+          "value": "ICU",
+          "label": "Critical Support"
+        },
+        {
+          "value": "2007",
+          "label": "Inpatient Care Since"
+        }
+      ],
+      "summary": "Sonoscan Hospital began inpatient admissions for neurosurgery, critical care and dialysis in 2007. Today the neurosurgery department provides precision brain and spine surgery with dedicated ICU support.",
+      "features": [
+        "Experienced neurosurgeons and surgical team",
+        "Dedicated ICU and critical care support",
+        "Advanced brain and spine imaging support",
+        "Focus on patient safety and faster recovery"
+      ],
+      "services": [
+        {
+          "title": "Brain Surgery",
+          "description": "Surgical treatment for selected brain and nervous system conditions.",
+          "icon": "brain"
+        },
+        {
+          "title": "Spine Surgery",
+          "description": "Surgical care for spine and disc-related problems.",
+          "icon": "align-center"
+        },
+        {
+          "title": "Neurotrauma Care",
+          "description": "Surgical and critical care support for head and spinal injuries.",
+          "icon": "bandaid"
+        },
+        {
+          "title": "Neurocritical Care",
+          "description": "Intensive monitoring and support for neurosurgical patients.",
+          "icon": "activity"
+        },
+        {
+          "title": "Imaging Support",
+          "description": "Diagnostic imaging support for accurate assessment and surgical planning.",
+          "icon": "images"
+        },
+        {
+          "title": "Post-Operative Care",
+          "description": "Continued monitoring and recovery support after neurosurgery.",
+          "icon": "clipboard2-check"
+        }
+      ]
+    },
+    {
+      "id": "dialysis",
+      "name": "Dialysis Care",
+      "shortName": "Dialysis",
+      "icon": "droplet",
+      "image": "/assets/img/health/laboratory-3.webp",
+      "badge": "Dialysis",
+      "title": "Dialysis Unit",
+      "intro": "Safe, advanced and compassionate kidney care with modern dialysis facilities, strict infection control and expert medical supervision.",
+      "highlights": [
+        {
+          "value": "20",
+          "label": "Dialysis Machines"
+        },
+        {
+          "value": "50+",
+          "label": "Sessions Per Day"
+        },
+        {
+          "value": "2007",
+          "label": "Serving Since"
+        }
+      ],
+      "summary": "The Dialysis Unit at Sonoscan Hospital has 20 modern dialysis machines, a dedicated facility for seropositive patients and experienced nephrologists and dialysis technicians, handling an average of 50 sessions per day.",
+      "features": [
+        "20 modern dialysis machines",
+        "Dedicated facility for seropositive patients",
+        "Experienced nephrologists and dialysis technicians",
+        "Safe, hygienic and infection-controlled environment"
+      ],
+      "services": [
+        {
+          "title": "Haemodialysis",
+          "description": "Routine dialysis sessions delivered with modern machines and trained staff.",
+          "icon": "droplet"
+        },
+        {
+          "title": "Seropositive Dialysis",
+          "description": "A dedicated dialysis facility for seropositive patients.",
+          "icon": "shield-check"
+        },
+        {
+          "title": "Nephrology Supervision",
+          "description": "Dialysis care overseen by experienced nephrologists.",
+          "icon": "person-badge"
+        },
+        {
+          "title": "Trained Technicians",
+          "description": "Dialysis technicians trained to support safe, comfortable sessions.",
+          "icon": "people"
+        },
+        {
+          "title": "Infection Control",
+          "description": "Strict hygiene and infection-control practices across the unit.",
+          "icon": "bandaid"
+        },
+        {
+          "title": "High Patient Capacity",
+          "description": "Capacity for around 50 dialysis sessions per day.",
+          "icon": "clock-history"
+        }
+      ]
+    }
+  ],
+  "doctors": [
+    {
+      "id": "ujjwal-kumar-biswas",
+      "name": "Ujjwal Kumar Biswas",
+      "qualification": "DCH, MS, MCH (Neurosurgery)",
+      "specialty": "Neuro Surgery",
+      "department": "Neurosurgery",
+      "branch": "Malda"
+    },
+    {
+      "id": "sanjay-saha",
+      "name": "Sanjay Saha",
+      "qualification": "MBBS, MS (Orthopaedics)",
+      "specialty": "Ortho Surgery",
+      "department": "Orthopaedic & Trauma Care",
+      "branch": "Malda"
+    },
+    {
+      "id": "sushovan-banerjee",
+      "name": "Sushovan Banerjee",
+      "qualification": "MBBS, MS (Ortho)",
+      "specialty": "Ortho Surgery",
+      "department": "Orthopaedic & Trauma Care",
+      "branch": "Malda"
+    },
+    {
+      "id": "subhodeep-mondal",
+      "name": "Subhodeep Mondal",
+      "qualification": "MBBS, D.ORTHO",
+      "specialty": "Ortho Surgery",
+      "department": "Orthopaedic & Trauma Care",
+      "branch": "Malda"
+    },
+    {
+      "id": "kurshid-pervej",
+      "name": "Kurshid Pervej",
+      "qualification": "MBBS, MS (ENT)",
+      "specialty": "ENT Surgery",
+      "department": "ENT Surgery",
+      "branch": "Malda"
+    },
+    {
+      "id": "dhruba-jyoti-satiar",
+      "name": "Dhruba Jyoti Satiar",
+      "qualification": "MBBS, DA",
+      "specialty": "Critical Care",
+      "department": "Critical Care & ICU",
+      "branch": "Malda"
+    },
+    {
+      "id": "bapilal-bala",
+      "name": "Bapilal Bala",
+      "qualification": "MBBS, MD (Medicine)",
+      "specialty": "Medicine",
+      "department": "General Medicine",
+      "branch": "Kolkata"
+    },
+    {
+      "id": "pijush-kanti-mandal",
+      "name": "Pijush Kanti Mandal",
+      "qualification": "MBBS, MD (Medicine)",
+      "specialty": "Medicine",
+      "department": "General Medicine",
+      "branch": "Kolkata"
+    },
+    {
+      "id": "arun-kumar-saha",
+      "name": "Arun Kumar Saha",
+      "qualification": "MBBS, MD (Medicine)",
+      "specialty": "Medicine",
+      "department": "General Medicine",
+      "branch": "Malda"
+    },
+    {
+      "id": "priyanka-ghosh",
+      "name": "Priyanka Ghosh",
+      "qualification": "MD (Pulmonary Medicine), DNB (Respiratory)",
+      "specialty": "Chest Medicine",
+      "department": "General Medicine",
+      "branch": "Malda"
+    },
+    {
+      "id": "debanjan-sinha",
+      "name": "Debanjan Sinha",
+      "qualification": "MBBS, DNB, MD (Paediatrics)",
+      "specialty": "Paediatrics",
+      "department": "General Medicine",
+      "branch": "Malda"
+    },
+    {
+      "id": "koushik-mukherjee",
+      "name": "Koushik Mukherjee",
+      "qualification": "MBBS, MS, MCH",
+      "specialty": "Vascular Surgery",
+      "department": "General Surgery",
+      "branch": "Malda"
+    }
+  ],
+  "services": [
+    {
+      "id": "general-medicine",
+      "name": "General Medicine",
+      "icon": "clipboard2-pulse",
+      "image": "/assets/img/health/consultation-4.webp",
+      "description": "Multi-disciplinary outpatient consultation for fever, chronic disease, diabetes and hypertension care.",
+      "features": [
+        "General OPD",
+        "Health Checkup"
+      ],
+      "departmentId": "general-medicine"
+    },
+    {
+      "id": "critical-care",
+      "name": "Critical Care & ICU",
+      "icon": "heart-pulse",
+      "image": "/assets/img/health/emergency-1.webp",
+      "description": "Round-the-clock life support, trauma support and continuous monitoring in a dedicated ICU and HDU.",
+      "features": [
+        "24x7 Monitoring",
+        "HDU Facilities"
+      ],
+      "departmentId": "icu"
+    },
+    {
+      "id": "orthopaedic",
+      "name": "Orthopaedic & Trauma Surgery",
+      "icon": "bone",
+      "image": "/assets/img/health/orthopedics-1.webp",
+      "description": "Restorative orthopaedic surgery including joint replacement, arthroscopy and complex trauma management.",
+      "features": [
+        "Joint Replacement",
+        "Spine Care"
+      ],
+      "departmentId": "orthopaedic"
+    },
+    {
+      "id": "ent",
+      "name": "ENT Surgery",
+      "icon": "ear",
+      "image": "/assets/img/health/surgery-2.webp",
+      "description": "Advanced diagnosis and minimally invasive treatment for ear, nose and throat disorders.",
+      "features": [
+        "Ear, Nose & Throat",
+        "ENT Surgery"
+      ],
+      "departmentId": "ent"
+    },
+    {
+      "id": "neurosurgery",
+      "name": "Neurosurgery",
+      "icon": "brain",
+      "image": "/assets/img/health/neurology-2.webp",
+      "description": "Advanced surgical care for brain, spine and nervous system disorders with dedicated ICU support.",
+      "features": [
+        "Brain & Spine Surgery",
+        "Neurocritical Care"
+      ],
+      "departmentId": "neurosurgery"
+    },
+    {
+      "id": "dialysis",
+      "name": "Dialysis Care",
+      "icon": "droplet",
+      "image": "/assets/img/health/laboratory-3.webp",
+      "description": "A 20-machine dialysis unit with a dedicated seropositive facility and around 50 sessions per day.",
+      "features": [
+        "20 Machines",
+        "Seropositive Unit"
+      ],
+      "departmentId": "dialysis"
+    }
+  ],
+  "facilities": [
+    "24x7 Patient Care Call Center",
+    "24x7 Accident & Emergency Services",
+    "24x7 Ambulance Services",
+    "Dialysis"
+  ],
+  "technologyInfrastructure": [
+    {
+      "label": "Anaesthesia",
+      "title": "Draeger Fabius Plus Workstation",
+      "note": "Advanced Safety",
+      "icon": "lungs"
+    },
+    {
+      "label": "Surgical Imaging",
+      "title": "Siemens C-ARM",
+      "note": "Real-time X-ray",
+      "icon": "radioactive"
+    },
+    {
+      "label": "Critical Support",
+      "title": "Philips Bi-Pap, Skanray Ventilators, AM Equipment Defibrillators",
+      "note": "Critical Support",
+      "icon": "activity"
+    },
+    {
+      "label": "Precision Tools",
+      "title": "Plexygon Nerve Stimulators, Manman Drills, Diatherm Bi-Polar",
+      "note": "Precision Tools",
+      "icon": "tools"
+    },
+    {
+      "label": "Sterilization",
+      "title": "My HealthSkape Fully Automatic High-Speed Sterilizer",
+      "note": "Sterilization",
+      "icon": "shield-check"
+    }
+  ]
+}

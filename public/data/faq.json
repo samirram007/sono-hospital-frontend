@@ -1,0 +1,24 @@
+{
+  "faqs": [
+    {
+      "question": "Where is Sonoscan Hospital located?",
+      "answer": "Sonoscan Hospital (SHPL) is at BG Road, Mokdumpur, Malda. Sonoscan also provides hospital, multispecialty outdoor and diagnostic services through its network in Kolkata, Malda, Balurghat and Gangarampur, and Park Clinic, Kolkata is technically supported by Sonoscan."
+    },
+    {
+      "question": "Which specialities are available at the hospital?",
+      "answer": "The hospital represents General Medicine, Critical Care & ICU, Orthopaedic & Trauma Care, ENT Surgery, Neurosurgery and Dialysis Care, supported by a panel of consultants and specialists."
+    },
+    {
+      "question": "Are emergency and ambulance services available 24x7?",
+      "answer": "Yes. Sonoscan Hospital provides 24x7 accident and emergency services, 24x7 ambulance services and a 24x7 patient care call center. You can reach the hospital on +91 97759 92733 or +91 97759 92744."
+    },
+    {
+      "question": "How do I book an appointment?",
+      "answer": "You can call the hospital on +91 97759 92733 / +91 97759 92744 or send a request through the appointment page. Online requests are not confirmed automatically; the hospital team will contact you about availability."
+    },
+    {
+      "question": "Does the hospital provide dialysis?",
+      "answer": "Yes. The dialysis unit has 20 modern dialysis machines, a dedicated facility for seropositive patients, experienced nephrologists and trained dialysis technicians, and handles an average of 50 dialysis sessions per day."
+    }
+  ]
+}
