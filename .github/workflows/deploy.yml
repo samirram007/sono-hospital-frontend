@@ -22,11 +22,12 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
+          package-manager-cache: false
 
       - name: dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: build ui
+      - name: Build UI
         env:
           VITE_API_BASE_URL: https://sono-hospital-api.ctrlaltfix.in
         run: pnpm build
