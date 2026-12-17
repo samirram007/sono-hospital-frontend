@@ -22,8 +22,7 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: 22
-          cache: "pnpm"
-
+          
       - name: dependencies
         run: pnpm install --frozen-lockfile
 
