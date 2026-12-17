@@ -4,15 +4,15 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite --port 3000",
-    "sitemap": "node scripts/generate-sitemap.mjs",
-    "prebuild": "npm run sitemap",
-    "build": "vite build && tsc",
-    "serve": "vite preview",
-    "test": "vitest run",
-    "lint": "eslint",
-    "format": "prettier",
-    "check": "prettier --write . && eslint --fix"
+  "dev": "vite --port 3000",
+  "sitemap": "node scripts/generate-sitemap.mjs",
+  "prebuild": "pnpm sitemap",
+  "build": "vite build && tsc",
+  "serve": "vite preview",
+  "test": "vitest run",
+  "lint": "eslint",
+  "format": "prettier",
+  "check": "prettier --write . && eslint --fix"
   },
   "dependencies": {
     "@radix-ui/react-slot": "^1.2.3",
