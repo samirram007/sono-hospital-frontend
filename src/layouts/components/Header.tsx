@@ -15,6 +15,7 @@ import { Link, useRouterState } from '@tanstack/react-router'
 
 import { departments, hospitalInfo } from '@/data/hospital'
 import '@/styles/search.css'
+import '@/styles/header.css'
 
 const morePages = [
   { label: 'Departments', to: '/departments' },
@@ -95,15 +96,15 @@ export function Header() {
               </span>
             </i>
           </div>
-          <div className="social-links hidden md:flex items-center gap-3">
+          <div className="social-links   flex items-center gap-3">
             <a
               href="https://facebook.com"
-              className="facebook hover:scale-110 transition-transform duration-200"
+              className="facebook   hover:scale-110 transition-transform duration-200"
               target="_blank"
               rel="noreferrer"
               aria-label="Facebook"
             >
-              <i className="text-accent">
+              <i>
                 <Facebook
                   className="w-6 h-6"
                   strokeWidth={2}
@@ -118,7 +119,7 @@ export function Header() {
               rel="noreferrer"
               aria-label="Twitter"
             >
-              <i className="text-accent">
+              <i>
                 <Twitter
                   className="w-6 h-6"
                   strokeWidth={2}
@@ -133,7 +134,7 @@ export function Header() {
               rel="noreferrer"
               aria-label="Instagram"
             >
-              <i className="text-accent">
+              <i>
                 <Instagram
                   className="w-6 h-6"
                   strokeWidth={2}
@@ -148,7 +149,7 @@ export function Header() {
               rel="noreferrer"
               aria-label="LinkedIn"
             >
-              <i className="text-accent">
+              <i>
                 <Linkedin
                   className="w-6 h-6"
                   strokeWidth={2}
@@ -163,7 +164,7 @@ export function Header() {
               rel="noreferrer"
               aria-label="YouTube"
             >
-              <i className="text-accent">
+              <i>
                 <Youtube
                   className="w-6 h-6"
                   strokeWidth={2}
