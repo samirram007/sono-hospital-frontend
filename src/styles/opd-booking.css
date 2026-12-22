@@ -1,0 +1,1129 @@
+/*--------------------------------------------------------------
+# OPD Doctor Schedule and Booking page
+--------------------------------------------------------------*/
+.opd-page {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 8% 8%,
+      color-mix(in srgb, var(--accent-color), transparent 92%),
+      transparent 34%
+    ),
+    radial-gradient(
+      circle at 92% 88%,
+      color-mix(in srgb, #60a5fa, transparent 93%),
+      transparent 36%
+    ),
+    linear-gradient(180deg, #f8faff 0%, #ffffff 68%);
+}
+
+.opd-page-decor {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.opd-page-orb {
+  position: absolute;
+  display: block;
+  border-radius: 50%;
+  filter: blur(10px);
+  opacity: 0.55;
+  animation: opd-page-float 13s ease-in-out infinite alternate;
+}
+
+.opd-page-orb-1 {
+  top: -100px;
+  right: -90px;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--accent-color), transparent 74%),
+    transparent 68%
+  );
+}
+
+.opd-page-orb-2 {
+  bottom: 60px;
+  left: -120px;
+  width: 280px;
+  height: 280px;
+  background: radial-gradient(
+    circle,
+    color-mix(in srgb, #60a5fa, transparent 74%),
+    transparent 68%
+  );
+  animation-delay: -6s;
+}
+
+@keyframes opd-page-float {
+  from {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+
+  to {
+    transform: translate3d(-16px, 20px, 0) scale(1.06);
+  }
+}
+
+.opd-page > .container {
+  position: relative;
+  z-index: 1;
+}
+
+.opd-page-header {
+  max-width: 760px;
+  margin: 0 auto 34px;
+  text-align: center;
+}
+
+.opd-page-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 14px;
+  padding: 7px 15px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent-color), transparent 91%);
+  color: var(--accent-color);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.opd-page-header h2 {
+  margin: 0 0 12px;
+  color: var(--heading-color);
+  font-size: clamp(27px, 3vw, 38px);
+  font-weight: 700;
+  line-height: 1.22;
+  letter-spacing: -0.3px;
+}
+
+.opd-page-header p {
+  margin: 0;
+  color: color-mix(in srgb, var(--default-color), transparent 25%);
+  font-size: 15.5px;
+  line-height: 1.7;
+}
+
+.opd-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto 28px;
+  padding: 6px;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: 0 10px 28px
+    color-mix(in srgb, var(--default-color), transparent 95%);
+}
+
+.opd-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: color-mix(in srgb, var(--default-color), transparent 15%);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.opd-tab svg {
+  flex-shrink: 0;
+  font-size: 16px;
+}
+
+.opd-tab:hover,
+.opd-tab:focus-visible {
+  color: var(--accent-color);
+}
+
+.opd-tab.active {
+  background: linear-gradient(135deg, var(--accent-color), #3f7ef2);
+  color: #fff;
+  box-shadow: 0 10px 22px
+    color-mix(in srgb, var(--accent-color), transparent 74%);
+}
+
+.opd-panel {
+  padding: 30px;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: 0 20px 55px
+    color-mix(in srgb, var(--default-color), transparent 93%);
+}
+
+.opd-panel--form {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+/* Schedule explorer */
+.opd-toolbar {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  align-items: end;
+}
+
+.opd-field {
+  min-width: 0;
+}
+
+.opd-field label,
+.opd-age-label {
+  display: block;
+  margin-bottom: 6px;
+  color: #64748b;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.opd-page .opd-control {
+  display: block;
+  width: 100%;
+  height: 48px;
+  margin: 0;
+  padding: 11px 14px;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 82%);
+  border-radius: 12px;
+  background-color: #f8faff;
+  color: var(--heading-color);
+  font-size: 14.5px;
+  line-height: 1.4;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.opd-page .opd-control:focus {
+  border-color: var(--accent-color);
+  background-color: #fff;
+  box-shadow: 0 0 0 0.25rem
+    color-mix(in srgb, var(--accent-color), transparent 90%);
+  outline: none;
+}
+
+.opd-page .opd-control::placeholder {
+  color: color-mix(in srgb, var(--default-color), transparent 45%);
+}
+
+.opd-page .opd-control:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.opd-page .opd-control.is-invalid {
+  border-color: #dc3545;
+}
+
+.opd-page textarea.opd-control {
+  height: auto;
+  min-height: 96px;
+  resize: vertical;
+}
+
+.opd-search-input {
+  position: relative;
+}
+
+.opd-search-input svg {
+  position: absolute;
+  top: 50%;
+  left: 14px;
+  color: var(--accent-color);
+  font-size: 17px;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.opd-page .opd-search-input .opd-control {
+  padding-left: 40px;
+}
+
+.opd-results-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  margin: 22px 0 16px;
+}
+
+.opd-results-meta p {
+  margin: 0;
+  color: color-mix(in srgb, var(--default-color), transparent 25%);
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+
+.opd-results-meta p strong {
+  color: var(--heading-color);
+  font-weight: 700;
+}
+
+.opd-toggle-days {
+  padding: 8px 14px;
+  border: 1px solid color-mix(in srgb, var(--accent-color), transparent 72%);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--accent-color);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.opd-toggle-days:hover {
+  background: var(--accent-color);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+.opd-doctor-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.opd-doctor-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: 100%;
+  padding: 20px;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
+  border-radius: 16px;
+  background: linear-gradient(
+    160deg,
+    color-mix(in srgb, var(--accent-color), #fff 97%),
+    #fff 58%
+  );
+  box-shadow: 0 8px 24px
+    color-mix(in srgb, var(--default-color), transparent 95%);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.opd-doctor-card:hover {
+  border-color: color-mix(in srgb, var(--accent-color), transparent 68%);
+  box-shadow: 0 16px 34px
+    color-mix(in srgb, var(--accent-color), transparent 90%);
+  transform: translateY(-3px);
+}
+
+.opd-doctor-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.opd-doctor-top h4 {
+  margin: 0 0 3px;
+  color: var(--heading-color);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.opd-doctor-specialty {
+  display: block;
+  color: var(--accent-color);
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.opd-doctor-qualification {
+  margin: 4px 0 0;
+  color: color-mix(in srgb, var(--default-color), transparent 32%);
+  font-size: 12.5px;
+  line-height: 1.45;
+}
+
+.opd-doctor-branch {
+  flex-shrink: 0;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent-color), transparent 92%);
+  color: var(--accent-color);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.opd-doctor-department {
+  color: color-mix(in srgb, var(--default-color), transparent 32%);
+  font-size: 12.5px;
+}
+
+.opd-schedule-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.opd-schedule-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 10px;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 88%);
+  border-radius: 999px;
+  background: #fff;
+  color: #46566f;
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.opd-schedule-chip.is-selected-day {
+  border-color: var(--accent-color);
+  background: var(--accent-color);
+  color: #fff;
+}
+
+.opd-doctor-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 4px;
+}
+
+.opd-card-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  flex: 1 1 auto;
+  padding: 10px 12px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease,
+    color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.opd-card-btn svg {
+  flex-shrink: 0;
+  font-size: 14px;
+}
+
+.opd-card-btn-primary {
+  border: 1px solid var(--accent-color);
+  background: var(--accent-color);
+  color: #fff;
+  box-shadow: 0 8px 18px
+    color-mix(in srgb, var(--accent-color), transparent 80%);
+}
+
+.opd-card-btn-primary:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--accent-color) 88%, black 12%);
+  transform: translateY(-1px);
+}
+
+.opd-card-btn-primary:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+  box-shadow: none;
+}
+
+.opd-card-btn-ghost {
+  border: 1px solid color-mix(in srgb, var(--accent-color), transparent 65%);
+  background: #fff;
+  color: var(--accent-color);
+}
+
+.opd-card-btn-ghost:hover {
+  background: color-mix(in srgb, var(--accent-color), transparent 93%);
+  transform: translateY(-1px);
+}
+
+.opd-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 44px 20px;
+  border: 1px dashed color-mix(in srgb, var(--default-color), transparent 80%);
+  border-radius: 16px;
+  text-align: center;
+  background: #fbfdff;
+}
+
+.opd-empty-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  margin-bottom: 14px;
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--accent-color), transparent 90%);
+  color: var(--accent-color);
+  font-size: 25px;
+}
+
+.opd-empty-state h3 {
+  margin: 0 0 6px;
+  color: var(--heading-color);
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.opd-empty-state p {
+  max-width: 460px;
+  margin: 0;
+  color: color-mix(in srgb, var(--default-color), transparent 28%);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.opd-empty-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.opd-empty-actions .opd-card-btn {
+  flex: 0 0 auto;
+  padding: 11px 18px;
+}
+
+/* Forms */
+.opd-form-card {
+  position: relative;
+  overflow: hidden;
+  padding: 34px;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 20px 55px
+    color-mix(in srgb, var(--default-color), transparent 93%);
+}
+
+.opd-form-card::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    var(--accent-color),
+    #6aa2ff,
+    var(--accent-color)
+  );
+}
+
+.opd-form-card::after {
+  content: '';
+  position: absolute;
+  top: -90px;
+  right: -70px;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--accent-color), transparent 90%),
+    transparent 68%
+  );
+  pointer-events: none;
+}
+
+.opd-form-head,
+.opd-form {
+  position: relative;
+  z-index: 1;
+}
+
+.opd-form-head {
+  margin-bottom: 24px;
+}
+
+.opd-form-eyebrow {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: var(--accent-color);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.opd-form-head h3 {
+  margin: 0 0 8px;
+  color: var(--heading-color);
+  font-size: clamp(22px, 2.3vw, 28px);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.opd-form-head p {
+  max-width: 620px;
+  margin: 0;
+  color: color-mix(in srgb, var(--default-color), transparent 25%);
+  font-size: 14.5px;
+  line-height: 1.65;
+}
+
+.opd-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 18px;
+}
+
+.opd-field--full {
+  grid-column: 1 / -1;
+}
+
+.opd-callback-trio {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px 18px;
+}
+
+.opd-required {
+  color: #dc3545;
+}
+
+.opd-age-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.opd-age-grid .opd-field label {
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+}
+
+.opd-error {
+  margin: 6px 0 0;
+  color: #dc3545;
+  font-size: 12.5px;
+  line-height: 1.4;
+}
+
+.opd-form .loading,
+.opd-form .error-message,
+.opd-form .sent-message {
+  margin-bottom: 14px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+
+.opd-selected-doctor {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px 16px;
+  border: 1px solid color-mix(in srgb, var(--accent-color), transparent 80%);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--accent-color), transparent 94%);
+  align-self: end;
+}
+
+.opd-selected-doctor strong {
+  color: var(--heading-color);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.opd-selected-doctor span {
+  color: color-mix(in srgb, var(--default-color), transparent 28%);
+  font-size: 12.5px;
+}
+
+.opd-slot-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.opd-slot {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 15px;
+  border: 1px solid color-mix(in srgb, var(--accent-color), transparent 68%);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--accent-color);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.opd-slot:hover {
+  background: color-mix(in srgb, var(--accent-color), transparent 93%);
+  transform: translateY(-1px);
+}
+
+.opd-slot.active {
+  border-color: var(--accent-color);
+  background: var(--accent-color);
+  color: #fff;
+  box-shadow: 0 10px 20px
+    color-mix(in srgb, var(--accent-color), transparent 78%);
+}
+
+.opd-slot-hint,
+.opd-slot-empty {
+  margin: 0;
+  padding: 12px 14px;
+  border-radius: 12px;
+  font-size: 13.5px;
+  line-height: 1.55;
+}
+
+.opd-slot-hint {
+  border: 1px dashed color-mix(in srgb, var(--default-color), transparent 80%);
+  background: #fbfdff;
+  color: color-mix(in srgb, var(--default-color), transparent 30%);
+}
+
+.opd-slot-empty {
+  border: 1px solid color-mix(in srgb, #f59e0b, transparent 72%);
+  background: color-mix(in srgb, #fef3c7, transparent 45%);
+  color: #92400e;
+}
+
+.opd-field-hint {
+  margin: 6px 0 0;
+  color: var(--accent-color);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.opd-verified-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 14px;
+  margin-bottom: 22px;
+  padding: 16px 18px;
+  border: 1px solid color-mix(in srgb, #22c55e, transparent 68%);
+  border-radius: 14px;
+  background: color-mix(in srgb, #dcfce7, transparent 45%);
+}
+
+.opd-verified-icon {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #16a34a;
+  color: #fff;
+  font-size: 18px;
+}
+
+.opd-verified-text {
+  flex: 1 1 220px;
+  min-width: 0;
+}
+
+.opd-verified-text strong {
+  display: block;
+  margin-bottom: 3px;
+  color: #166534;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.opd-verified-text p {
+  margin: 0;
+  color: #14532d;
+  font-size: 12.5px;
+  line-height: 1.45;
+}
+
+.opd-edit-btn {
+  padding: 8px 14px;
+  border: 1px solid color-mix(in srgb, #16a34a, transparent 55%);
+  border-radius: 999px;
+  background: #fff;
+  color: #166534;
+  font-size: 12.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.opd-edit-btn:hover {
+  background: #f0fdf4;
+  transform: translateY(-1px);
+}
+
+.opd-patient-head {
+  margin-bottom: 16px;
+  padding-top: 4px;
+}
+
+.opd-patient-head h4 {
+  margin: 0;
+  color: var(--heading-color);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.opd-radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.opd-radio {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 82%);
+  border-radius: 999px;
+  background: #f8faff;
+  color: #46566f;
+  font-size: 13.5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    border-color 0.2s ease,
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.opd-radio input {
+  margin: 0;
+  accent-color: var(--accent-color);
+}
+
+.opd-radio.active {
+  border-color: var(--accent-color);
+  background: color-mix(in srgb, var(--accent-color), transparent 92%);
+  color: var(--accent-color);
+  font-weight: 600;
+}
+
+.opd-page .opd-control[readonly] {
+  background: #f1f5f9;
+  color: #475569;
+  cursor: default;
+}
+
+.opd-mobile-row {
+  display: flex;
+  gap: 10px;
+  align-items: stretch;
+}
+
+.opd-mobile-row .opd-control {
+  flex: 1 1 auto;
+}
+
+.opd-otp-button {
+  flex-shrink: 0;
+  padding: 0 20px;
+  border: 1px solid color-mix(in srgb, var(--accent-color), transparent 60%);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--accent-color), transparent 92%);
+  color: var(--accent-color);
+  font-size: 13.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.opd-otp-button:hover {
+  background: var(--accent-color);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+.opd-otp-notice {
+  margin: 8px 0 0;
+  padding: 10px 12px;
+  border: 1px solid color-mix(in srgb, var(--accent-color), transparent 82%);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--accent-color), transparent 95%);
+  color: #334155;
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+
+.opd-submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  margin-top: 6px;
+  padding: 15px 28px;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--accent-color), #3f7ef2);
+  color: #fff;
+  font-size: 15.5px;
+  font-weight: 600;
+  box-shadow: 0 14px 28px
+    color-mix(in srgb, var(--accent-color), transparent 74%);
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    filter 0.2s ease;
+}
+
+.opd-submit:hover:not(:disabled) {
+  box-shadow: 0 18px 34px
+    color-mix(in srgb, var(--accent-color), transparent 66%);
+  filter: brightness(1.04);
+  transform: translateY(-2px);
+}
+
+.opd-submit:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.opd-submit--compact {
+  display: flex;
+  width: fit-content;
+  min-width: 190px;
+  margin: 6px auto 0;
+  padding-right: 42px;
+  padding-left: 42px;
+}
+
+/* Help strip */
+.opd-help-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 24px;
+  margin-top: 26px;
+  padding: 22px 26px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #0b2350 0%, #0b3ea8 65%, #175cdd 100%);
+  color: #fff;
+  box-shadow: 0 18px 40px rgba(11, 63, 168, 0.2);
+}
+
+.opd-help-strip > div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.opd-help-strip strong {
+  font-size: 15.5px;
+  font-weight: 700;
+}
+
+.opd-help-strip span {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+
+.opd-help-call {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 20px;
+  border-radius: 999px;
+  background: #fff;
+  color: #0b3ea8;
+  font-size: 13.5px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.opd-help-call:hover {
+  background: #eff5ff;
+  color: #0b3ea8;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 991px) {
+  .opd-doctor-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .opd-toolbar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .opd-toolbar .opd-field:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 767px) {
+  .opd-page-header {
+    margin-bottom: 26px;
+  }
+
+  .opd-panel {
+    padding: 22px;
+    border-radius: 18px;
+  }
+
+  .opd-panel--form {
+    padding: 0;
+  }
+
+  .opd-form-card {
+    padding: 24px;
+  }
+
+  .opd-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .opd-callback-trio {
+    grid-template-columns: 1fr;
+  }
+
+  .opd-toolbar {
+    grid-template-columns: 1fr;
+  }
+
+  .opd-toolbar .opd-field:last-child {
+    grid-column: auto;
+  }
+
+  .opd-tabs {
+    width: 100%;
+    border-radius: 18px;
+  }
+
+  .opd-tab {
+    flex: 1 1 auto;
+    padding: 11px 14px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 575px) {
+  .opd-panel {
+    padding: 18px;
+  }
+
+  .opd-panel--form {
+    padding: 0;
+  }
+
+  .opd-form-card {
+    padding: 20px;
+    border-radius: 16px;
+  }
+
+  .opd-card-btn {
+    flex: 1 1 100%;
+  }
+
+  .opd-mobile-row {
+    flex-direction: column;
+  }
+
+  .opd-otp-button {
+    height: 46px;
+  }
+
+  .opd-age-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .opd-help-strip {
+    padding: 18px 20px;
+  }
+
+  .opd-help-call {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .opd-page-orb {
+    animation: none;
+  }
+
+  .opd-tab,
+  .opd-toggle-days,
+  .opd-doctor-card,
+  .opd-card-btn,
+  .opd-slot,
+  .opd-otp-button,
+  .opd-submit,
+  .opd-help-call {
+    transition: none;
+  }
+}

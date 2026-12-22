@@ -266,3 +266,45 @@
 .header .topbar .container .social-links a:hover svg {
   color: var(--accent-color);
 }
+
+@media (max-width: 991px) {
+  .header .topbar .container {
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .header .topbar .contact-info {
+    justify-content: center;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .header .topbar .container .social-links {
+    display: none;
+  }
+}
+
+@media (max-width: 575px) {
+  .header .topbar {
+    height: 38px;
+  }
+
+  .header .topbar .contact-info {
+    gap: 0;
+  }
+
+  .header .topbar .contact-info > i:first-child {
+    display: none;
+  }
+
+  .header .topbar .contact-info > i + i {
+    margin-left: 0;
+  }
+
+  .header .topbar .contact-info i a,
+  .header .topbar .contact-info i span {
+    padding-left: 5px;
+    font-size: 12.5px;
+    white-space: nowrap;
+  }
+}

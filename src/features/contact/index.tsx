@@ -1,4 +1,5 @@
 import {
+  ArrowRight,
   Building2,
   Globe,
   Headset,
@@ -127,9 +128,21 @@ export default function ContactPage() {
         backgroundImage="/assets/img/health/facilities-9.webp"
       />
 
-      <section id="contact" className="contact section">
-        <div className="container" data-aos="fade-up" data-aos-delay="100">
-          <div className="flex flex-wrap -mx-6">
+      <section id="contact" className="contact contact-page section">
+        <div className="contact-page-decor" aria-hidden="true">
+          <span className="contact-page-orb contact-page-orb-1" />
+          <span className="contact-page-orb contact-page-orb-2" />
+        </div>
+        <div className="container">
+          <div className="contact-page-header" data-aos="fade-up">
+            <span className="contact-page-eyebrow">Get in touch</span>
+            <h2>How can we help you today?</h2>
+            <p>
+              Call us, send a message or visit the hospital. Our team is ready
+              to help with appointments, reports and patient care.
+            </p>
+          </div>
+          <div className="flex flex-wrap -mx-6 gap-y-8">
             <div className="px-6 w-full lg:w-5/12">
               <div className="contact-info-wrapper">
                 <div
@@ -245,6 +258,11 @@ export default function ContactPage() {
                     </p>
                     <AppLink to="/feedback" className="contact-feedback-link">
                       Go to Feedback
+                      <ArrowRight
+                        className="h-[1em] w-[1em]"
+                        strokeWidth={1.8}
+                        aria-hidden="true"
+                      />
                     </AppLink>
                   </div>
                 </div>
@@ -257,6 +275,7 @@ export default function ContactPage() {
                 data-aos="fade-up"
                 data-aos-delay="200"
               >
+                <span className="contact-form-eyebrow">Send a message</span>
                 <h2>Send us a Message</h2>
                 <p className="mb-6">
                   Have questions about our departments, doctors or services?
@@ -269,28 +288,52 @@ export default function ContactPage() {
           </div>
         </div>
 
-        <div
-          className="container-fluid map-container"
-          data-aos="fade-up"
-          data-aos-delay="200"
-        >
-          <div className="map-overlay"></div>
-          <iframe
-            src={`https://www.google.com/maps?q=${encodeURIComponent(hospitalInfo.mapQuery)}&output=embed`}
-            width="100%"
-            height="500"
-            style={{ border: 0 }}
-            allowFullScreen
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-            title="Sonoscan Hospital location in Malda"
-          ></iframe>
+        <div className="container">
+          <div
+            className="contact-map-card"
+            data-aos="fade-up"
+            data-aos-delay="150"
+          >
+            <div className="contact-map-header">
+              <div>
+                <span className="contact-map-eyebrow">Find us in Malda</span>
+                <h3>Sonoscan Hospital</h3>
+                <p>{hospitalInfo.address}</p>
+              </div>
+              <a
+                className="contact-map-btn"
+                href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(hospitalInfo.mapQuery)}`}
+                target="_blank"
+                rel="noreferrer"
+              >
+                Get Directions
+                <ArrowRight
+                  className="h-[1em] w-[1em]"
+                  strokeWidth={1.8}
+                  aria-hidden="true"
+                />
+              </a>
+            </div>
+            <div className="contact-map-frame">
+              <iframe
+                src={`https://www.google.com/maps?q=${encodeURIComponent(hospitalInfo.mapQuery)}&output=embed`}
+                width="100%"
+                height="440"
+                style={{ border: 0 }}
+                allowFullScreen
+                loading="eager"
+                referrerPolicy="no-referrer-when-downgrade"
+                title="Sonoscan Hospital location in Malda"
+              ></iframe>
+            </div>
+          </div>
         </div>
       </section>
 
       <section id="centres" className="contact-centres section">
         <div className="container">
           <div className="section-title" data-aos="fade-up">
+            <span className="contact-page-eyebrow">Our Network</span>
             <h2>Our Other Centres</h2>
             <p>
               Sonoscan hospital, diagnostic and outdoor facilities across West

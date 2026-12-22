@@ -1,5 +1,6 @@
 import { HeadContent, Outlet, useRouterState } from '@tanstack/react-router'
 
+import { SplashScreen } from '@/components/common/SplashScreen'
 import {
   usePageEffects,
   useTemplateBehavior,
@@ -20,6 +21,7 @@ export function SiteLayout() {
 
   return (
     <>
+      <SplashScreen />
       <HeadContent />
       <Header />
       <Outlet />

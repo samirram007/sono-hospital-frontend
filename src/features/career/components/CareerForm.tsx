@@ -238,7 +238,7 @@ export function CareerForm() {
             required
           ></Textarea>
         </div>
-        <div className="px-3 w-full md:w-1/2">
+        <div className="px-3 w-full">
           <Textarea
             name="permanentAddress"
             rows={3}

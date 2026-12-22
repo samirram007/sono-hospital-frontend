@@ -56,8 +56,8 @@ const staticPages = [
     path: '/test-booking',
     priority: '0.9',
     changefreq: 'monthly',
-    image: '/assets/img/health/facilities-6.webp',
-    imageTitle: 'Diagnostic laboratory at Sonoscan Hospital, Malda',
+    image: '/assets/img/departments/hero-general-medicine.jpg',
+    imageTitle: 'OPD doctor schedule and booking at Sonoscan Hospital, Malda',
   },
   {
     path: '/appointment',

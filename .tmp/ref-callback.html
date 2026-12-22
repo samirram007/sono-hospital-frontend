@@ -1,0 +1,2586 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<link rel="icon" type="image/x-icon" href="./sono_images/favicon.png">
+	<meta http-equiv="Expires" content="0" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+
+	<!--<link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Lora:400,700,400italic|Oswald:400,700" media="screen">-->
+	<link rel="stylesheet" type="text/css"
+      href="https://fonts.googleapis.com/css?family=Open+Sans:400,600,700"
+      media="screen">
+
+	<style>
+		.notifyjs-wrapper {
+			z-index: 9999 !important;
+		}
+
+		.notifyjs-container {
+			z-index: 9999 !important;
+			right: 10px !important;
+			left: unset !important;
+			position: fixed !important;
+			top: 10px !important;
+		}
+		input[type=number]::-webkit-inner-spin-button,
+		input[type=number]::-webkit-outer-spin-button {
+			-webkit-appearance: none;
+			-moz-appearance: none;
+			appearance: none;
+			margin: 0;
+		}
+		#showLoginPopup input#sname {
+			width: 14% !important;
+			font-size: 14px;
+			text-align: center;
+		}
+		html,head,body,div,p,h1,h2{font-family:"PT Sans", Arial, sans-serif; font-size:14px;}
+	</style>
+
+
+<!-------------------------21-MAR-2025------------------------>
+	<style>
+		* {
+			margin: 0;
+			padding: 0;
+		}
+	
+		body {
+			/*font: 300 14px/1.5 "oswald", oswald, sans-serif;*/
+    			font-family: 300 14px/1.5 'Open Sans', Arial, sans-serif;
+			background: #333;
+			margin: 15px;
+		}
+	
+		article {
+			width: 600px;
+			margin: 0 auto;
+			background: #000;
+			color: #fff;
+			border-radius: 5px;
+			box-shadow: 0 0 15px 2px #666;
+		}
+	
+		section {
+			clear: left;
+		}
+	
+		h1 {
+			font-size: 45px;
+			font-weight: 100;
+			letter-spacing: 15px;
+			text-align: center;
+		}
+
+		h1, #main_content, #dog_link {
+			padding: 15px;
+		}
+
+		p {
+			margin: 15px 0;
+		}
+	
+		a {
+			color: #06c;
+		}
+	
+		#main_nav ul {
+			background: #C0C9D1;
+			float: left;
+			-webkit-transition: .5s;
+			transition: .5s;
+		}
+	
+		#main_nav li {
+			float: left;
+			position: relative;
+			width: 100%;
+			list-style: none;
+			-webkit-transition: .5s;
+			transition: .5s;
+		}
+	
+		#main_nav > ul > li > a, h1 {
+			text-transform: uppercase;
+		}
+	
+		#main_nav a {
+			display: block;
+			text-decoration: none;
+			padding: 5px 15px;
+			color: #000;
+		}
+
+		#main_nav ul ul {
+			position: absolute;
+			left: 0;
+			top: 100%;
+			visibility: hidden;
+			opacity: 0;
+		}
+	
+		#main_nav ul ul ul {
+			left: 100%;
+			top: 0;
+		}
+	
+		#main_nav li:hover, #main_nav li:hover li {
+			background: #fff;
+		}
+	
+		#main_nav li li:hover, #main_nav li li:hover li {
+			background: #bbb;
+		}
+	
+		#main_nav li li li:hover {
+			background: #fff;
+		}
+	
+		#main_nav li:hover > ul {
+			visibility: visible;
+			opacity: 1;
+		}
+		/*
+				#main_nav li:hover, #main_nav li:hover li {
+			background: #ddd;
+		}
+	
+		#main_nav li li:hover, #main_nav li li:hover li {
+			background: #bbb;
+		}
+	
+		#main_nav li li li:hover {
+			background: #999;
+		}
+	
+		#main_nav li:hover > ul {
+			visibility: visible;
+			opacity: 1;
+		}*/
+	</style>
+<!--------------------------25-MAR-2025---------  #C0C9D1  --------------->
+
+	<title>Sonoscan Healthcare</title>
+
+	<link rel="stylesheet" href="./sono_assets/sono_css/bootstrap.min.css">
+	<link rel="stylesheet" href="./sono_assets/sono_css/slick-181.min.css">			<!--to be commented-->
+	<link rel="stylesheet" href="./sono_assets/sono_css/slick-theme-181.min.css">	<!--to be commented-->
+	<link rel="stylesheet" href="./sono_assets/sono_css/style.css">
+	<link rel="stylesheet" href="./sono_assets/sono_css/easy-autocomplete.min.css">	<!--to be commented-->
+	<link rel="stylesheet" href="./sono_assets/sono_css/desktop.css">
+
+	<link rel="stylesheet" href="./font-awesome-master/css/font-awesome.min.css"  media="print" onload="this.onload=null;this.removeAttribute('media');">
+	<link rel="stylesheet" href="./font-awesome-master/css/font-awesome.min.css"  media="print" onload="this.onload=null;this.removeAttribute('media');">
+	<!------------------->
+	<link rel="stylesheet" href="./sono_assets/sono_css/stylenew.css">
+	<link rel="stylesheet" href="./stylenewc757.css">	<!--to be commented-->
+	<link rel="stylesheet" href="./sono_assets/sono_css/headers.css">
+
+	<style>
+		section.back_images.mt-3 .row.banneers img {
+			width: 100%;
+		}
+		span.mnb {
+			color: #282730 !important;
+		}
+		[for="flexCheckDefault"] {
+			font-size: 10px;
+			padding-left: 5px;
+			color: #959595;
+		}input.form-check-input.m-0.checks {
+			position: relative;
+			top: 3px;
+			width: 40px;
+		}
+		@media (max-width:767px){
+
+			.topnav.responsive  .desk-head-view1.mobileview {
+				overflow: auto;
+				padding-bottom: 20px;
+			}
+		}
+	</style>
+
+
+	<script defer>
+		var BASEURL = 'https://www.sonoscanhealthcare.net/sono/';
+	</script>
+
+	<!--------------------------for how it works block: start----------------------------------------->
+	<style>
+		.packages-block{
+			background-color: #e7ecfe;
+			display: block;
+			width: 100%
+		}
+		.packages-block .packblock{
+			background-color: #e7ecfe;
+			border-radius: 12px;
+			margin: 0 auto;
+			min-height: 200px;
+			position: relative;
+			width: 96%
+		}
+		@media only screen and (min-width:992px)and (max-width:1400px){
+			.packages-block .packblock{
+				width: 94%
+			}
+		}
+		@media(max-width:991px){
+			.packages-block .packblock{
+				width: 98%
+			}
+		}
+		.packages-block .packblock .free-diet{
+			background-color: #a4ddff;
+			border-radius: 0 10px 0 12px;
+			color: #000;
+			font-size: 13px;
+			font-weight: 600;
+			padding: 5px 10px;
+			position: absolute;
+			right: 0;
+			top: 0
+		}
+		.packages-block .packblock .package-content{
+			left: 0;
+			padding: 20px 0 115px 25px;
+			position: relative;
+			top: 0;
+			width: 70%;
+			z-index: 1
+		}
+		@media only screen and (min-width:992px)and (max-width:1400px){
+			.packages-block .packblock .package-content{
+				width: 65%
+			}
+		}
+		.packages-block .packblock .package-content .off-per{
+			background-color: #979797;
+			border-radius: 5px;
+			color: #fff;
+			display: inline-block;
+			font-size: 13px;
+			padding: 2px 12px
+		}
+		.packages-block .packblock .package-content .packtitle{
+			-webkit-line-clamp: 4;
+			-webkit-box-orient: vertical;
+			color: #373737;
+			display: -webkit-box;
+			font-size: 16px;
+			font-weight: 700;
+			margin-bottom: 5px;
+			margin-top: 12px;
+			min-height: 50px;
+			overflow: hidden;
+			text-overflow: ellipsis;
+			width: 98%
+		}
+		.packages-block .packblock .package-content .packtitle a{
+			color: #373737;
+			text-decoration: none
+		}
+		.packages-block .packblock .package-content .packtitle a:hover{
+			text-decoration: underline
+		}
+		.packages-block .packblock .package-content .packoff{
+			color: #707070;
+			font-size: 13px;
+			padding: 0 0 5px;
+			width: 100%
+		}
+		.packages-block .packblock .package-content .price-button-section{
+			bottom: 0;
+			left: 25px;
+			padding-bottom: 25px;
+			position: absolute;
+			z-index: 2
+		}
+		.packages-block .packblock .package-content .sameday{
+			bottom: 0;
+			font-size: 12px;
+			left: 25px;
+			position: absolute
+		}
+		.packages-block .packblock .img-heignt{
+			border-radius: 0 0 12px 0;
+			bottom: 0;
+			height: 200px;
+			object-fit: cover;
+			position: absolute;
+			right: 0;
+			width: 155px
+		}
+		.packages-block.selected .order-now{
+			background-color: #0000;
+			border-color: #0000;
+			color: #f27d00!important;
+			cursor: default;
+			position: relative
+		}
+		.packages-block.selected .order-now:before{
+			content: "?";
+			font-family: icomoon;
+			font-size: 14px;
+			left: 5px;
+			margin-right: 6px;
+			position: absolute;
+			top: 5px
+		}
+		.packages-block.selected .order-now:hover{
+			background-color: #0000!important
+		}
+		.packages-block.selected.included .order-now{
+			color: #f23300!important;
+			font-size: 11px;
+			min-height: 33px;
+			padding-left: 0;
+			padding-right: 0;
+			position: relative;
+			text-align: left;
+			width: 250px
+		}
+		.packages-block.selected.included .order-now:before{
+			display: none
+		}
+		.best-packages .owl-stage .owl-item:nth-child(3n-1)
+		.item .packages-block .packblock{
+			background-color: #f8e6d5
+		}.best-packages .owl-stage .owl-item:nth-child(3n-1)
+		.item .packages-block .packblock .package-content .off-per{
+			background-color: #fc7070
+		}
+		.best-packages .owl-stage .owl-item:nth-child(3n-2)
+		.item .packages-block .packblock{
+			background-color: #d7e8f8
+		}
+		.best-packages .owl-stage .owl-item:nth-child(3n-2)
+		.item .packages-block .packblock .package-content .off-per{
+			background-color: #6688fc
+		}
+		.best-packages .owl-stage .owl-item:nth-child(3n-3)
+		.item .packages-block .packblock{
+			background-color: #cacaca
+		}
+		.best-packages .owl-stage .owl-item:nth-child(3n-3)
+		.item .packages-block .packblock .package-content .off-per{
+			background-color: #6688fc
+		}
+
+		.order-now{
+			background-color: #fff;
+			border-radius: 20px;
+			font-size: 14px;
+			font-weight: 600;
+			padding: 5px 30px
+		}
+		.order-now:hover{
+			background-color: #173980!important;
+			color: #fff
+		}
+
+		.content-text li,.content-text p{
+			font-size: 12px
+		}.content-text h3,.content-text h5{
+			font-size: 18px
+		}
+		.content-text .textorange{
+			color: #194569;
+			font-size: 13px
+		}
+		.content-text .textdark{
+			color: #010101;
+			display: inline-block;
+			font-size: 13px;
+			margin-right: 5px
+		}
+		.content-text .d-center{
+			align-items: center;
+			margin-bottom: 15px;
+			margin-right: 5px
+		}
+		.content-text .d-center h4,.content-text .d-center p{
+			margin: 0
+		}
+
+		.heading-style{
+			color: #373737;
+			font-size: 24px;
+			font-weight: 400;
+			margin-top: 5px;
+			position: relative
+		}
+		@media(max-width:991px){
+			.heading-style{
+				font-size: 20px
+			}
+		}
+		.heading-style:after{
+			background-color: #373737;
+			bottom: -7px;
+			content: "";
+			display: block;
+			height: 4px;
+			left: 0;
+			position: absolute;
+			width: 85px
+		}
+
+		ul.simple-easy-step{
+			display: inline-block;
+			list-style: none;
+			margin: 0;
+			padding: 0;
+			text-align: center;
+			width: 100%
+		}
+		@media(max-width:767px){
+			ul.simple-easy-step{
+				overflow: auto;
+				text-align: inherit;
+				white-space: nowrap
+			}
+		}
+		ul.simple-easy-step li{
+			counter-increment: step-counter;
+			display: inline-block;
+			margin-bottom: 20px;
+			text-align: center;
+			vertical-align: top;
+			width: 33%
+		}
+		@media(max-width:767px){
+			ul.simple-easy-step li{
+				width: 80%
+			}
+		}
+		ul.simple-easy-step li .step-block{
+			border-radius: 50%;
+			display: inline-block;
+			height: 130px;
+			position: relative;
+			text-align: center;
+			width: 130px
+		}
+		@media(max-width:767px){
+			ul.simple-easy-step li .step-block{
+				height: 100px;
+				width: 100px
+			}
+		}
+		ul.simple-easy-step li .step-block i{
+			color: #373737;
+			font-size: 65px;
+			line-height: 125px
+		}
+		@media(max-width:767px){
+			ul.simple-easy-step li .step-block i{
+				font-size: 55px;
+				line-height: 100px
+			}
+		}
+		ul.simple-easy-step li .step-block:before{
+			background-color: #fff;
+			border-radius: 50%;
+			color: #373737;
+			content: counter(step-counter,decimal-leading-zero);
+			font-size: 13px;
+			font-weight: 600;
+			height: 24px;
+			line-height: 24px;
+			position: absolute;
+			right: 5px;
+			text-align: center;
+			top: 5px;
+			width: 24px;
+			z-index: 1
+		}
+		ul.simple-easy-step li .stap-heading{
+			display: block;
+			font-size: 18px;
+			font-weight: 600;
+			margin-top: 5px;
+			width: 100%
+		}
+		ul.simple-easy-step li .stap-heading span{
+			display: inline-block;
+			position: relative;
+			width: auto
+		}
+		ul.simple-easy-step li .stap-heading span:before{
+			content: counter(step-counter) ".";
+			margin-right: 6px
+		}
+		ul.simple-easy-step li p{
+			margin: 0 auto;
+			width: 70%
+		}
+		@media(max-width:767px){
+			ul.simple-easy-step li p{
+				white-space: normal;
+				width: 90%
+			}
+		}
+		ul.simple-easy-step li:nth-child(6n-5) .step-block{
+			border: 5px solid #f8d7de
+		}
+		ul.simple-easy-step li:nth-child(6n-4) .step-block{
+			border: 5px solid #d7daf8
+		}
+		ul.simple-easy-step li:nth-child(6n-3) .step-block{
+			border: 5px solid #dcf2cd
+		}
+		ul.simple-easy-step li:nth-child(6n-2) .step-block{
+			border: 5px solid #d7e8f8
+		}
+		ul.simple-easy-step li:nth-child(6n-1) .step-block{
+			border: 5px solid #c5efec
+		}
+		ul.simple-easy-step li:nth-child(6n-0) .step-block{
+			border: 5px solid #dcdcdc
+		}
+		ul.equipments{
+			display: flex;
+			flex-wrap: wrap;
+			list-style: none;
+			margin: 10px 0 0;
+			padding: 0;
+			width: 100%
+		}
+		ul.equipments li{
+			padding: 20px;
+		}
+		@media(max-width:768px){
+			ul.equipments{
+				display: block;
+				overflow: auto;
+				white-space: nowrap
+			}
+		}
+		ul.equipments li{
+			display: flex;
+			margin-bottom: 30px;
+			margin-top: 30px;
+			vertical-align: top;
+			width: 50%
+		}
+		@media(max-width:768px){
+			ul.equipments li{
+				display: inline-block;
+				margin-bottom: 10px;
+				margin-top: 10px;
+				padding-left: 10px!important;
+				padding-right: 10px!important;
+				width: 90%
+			}
+		}
+		ul.equipments li .equipment-block{
+			background-color: #ddd;
+			border: 10px solid #fff;
+			border-radius: 10px;
+			box-shadow: 0 16px 39px -17px #858585;
+			display: block;
+			height: 100%;
+			padding-bottom: 50px;
+			position: relative;
+			width: 100%
+		}
+		@media(max-width:768px){
+			ul.equipments li .equipment-block{
+				display: inline-block;
+				height: auto
+			}
+		}
+		ul.equipments li .equipment-block .equipment-img{
+			display: block;
+			float: left;
+			position: absolute;
+			top: -30px;
+			width: 55%
+		}
+		@media(max-width:768px){
+			ul.equipments li .equipment-block .equipment-img{
+				left: 10px!important;
+				position: relative;
+				right: inherit!important;
+				top: 5px
+			}
+		}
+		ul.equipments li .equipment-block .equipment-content{
+			display: block;
+			min-height: 210px;
+			padding-top: 15px;
+			width: 50%
+		}
+		ul.equipments li .equipment-block .equipment-content h3{
+			font-size: 1.25rem
+		}
+		@media(max-width:768px){
+			ul.equipments li .equipment-block .equipment-content{
+				padding: 0 10px 10px!important;
+				text-align: left!important;
+				white-space: normal;
+				width: 100%
+			}
+		}
+		ul.equipments li .equipment-block .btn-equipment{
+			border-radius: 20px;
+			bottom: 20px;
+			color: #fff;
+			font-size: 14px;
+			font-weight: 600;
+			padding: 5px 30px;
+			position: absolute
+		}
+		ul.equipments li .equipment-block .btn-equipment:hover{
+			background-color: #373737!important;
+			color: #fff
+		}ul.equipments li:nth-child(4n-3){
+		}
+		ul.equipments li:nth-child(4n-3) .equipment-block{
+			background-color: #dcf2fa
+		}
+		ul.equipments li:nth-child(4n-3) .equipment-block .equipment-img{
+			left: -30px
+		}
+		ul.equipments li:nth-child(4n-3) .equipment-block .equipment-content{
+			float: right;
+			text-align: right
+		}
+		ul.equipments li:nth-child(4n-3) .equipment-block .btn-equipment{
+			background-color: #6688fc;
+			right: 25px
+		}
+		ul.equipments li:nth-child(4n-2){
+		}ul.equipments li:nth-child(4n-2) .equipment-block{
+			background-color: #c1dcf4
+		}
+		ul.equipments li:nth-child(4n-2) .equipment-block .equipment-img{
+			left: -30px
+		}
+		ul.equipments li:nth-child(4n-2) .equipment-block .equipment-content{
+			float: right;
+			padding-right: 25px;
+			text-align: right
+		}
+		ul.equipments li:nth-child(4n-2) .equipment-block .btn-equipment{
+			background-color: #11b3e2;
+			right: 25px
+		}
+		ul.equipments li:nth-child(4n-1){
+		}
+		ul.equipments li:nth-child(4n-1) .equipment-block{
+			background-color: #cfd9fd
+		}
+		ul.equipments li:nth-child(4n-1) .equipment-block .equipment-img{
+			right: -30px
+		}
+		ul.equipments li:nth-child(4n-1) .equipment-block .equipment-content{
+			float: left;
+			padding-left: 25px;
+			text-align: left
+		}
+		ul.equipments li:nth-child(4n-1) .equipment-block .btn-equipment{
+			background-color: #2e88ff;
+			left: 25px
+		}
+		ul.equipments li:nth-child(4n-0){
+		}ul.equipments li:nth-child(4n-0) .equipment-block{
+			background-color: #f4d9bf
+		}
+		ul.equipments li:nth-child(4n-0) .equipment-block .equipment-img{
+			right: -30px
+		}
+		ul.equipments li:nth-child(4n-0) .equipment-block .equipment-content{
+			float: left;
+			padding-left: 25px;
+			text-align: left
+		}
+		ul.equipments li:nth-child(4n-0) .equipment-block .btn-equipment{
+			background-color: #fb5757;
+			left: 25px
+		}
+
+		.desk-head-view .viewall>a{display:block!important;margin:0 auto;max-width:100px!important;float:none;clear:both;background:#194569;color:#fff!important;border-radius:16px;height:30px;line-height:8px;text-indent:8px;font-size:10px!important}
+		.call-btn a,.knowmore .btn a{display:inline-block;text-decoration:none}
+		.desk-head-view .viewall>a:hover{background:#282730}
+
+		.modal-header .btn-close:focus{outline:0;box-shadow:0 0 0 .25rem #000;opacity:1} 
+
+	</style>
+	<!--------------------------for how it works block: end----------------------------------------->
+
+
+</head>
+
+<body>
+
+<!-------------------------------------Section-Header: Start----------------------------------->
+<section class="header">
+	<div class="mobilenumber">
+		<a  href="tel:7500075111" title="call us">
+			<svg xmlns="http://www.w3.org/2000/svg" class="d-none mnb" width="170.951" height="16" viewBox="0 0 170.951 16">
+				<style>svg{
+						fill: #282730
+					}</style>
+				<g id="Group_9657" data-name="Group 9657" transform="translate(-117.845 -5)">
+					<g id="Group_9603" data-name="Group 9603" transform="translate(131.796 5)">
+						<g id="Group_9597" data-name="Group 9597" transform="translate(0 0)">
+							<text id="Call_Us_Now_75000_75111" data-name="Call Us Now  9775996262" transform="translate(0 12)" fill="#282730" font-size="11" font-family="Poppins-SemiBold, Poppins" font-weight="600" letter-spacing="0.06em">
+								<tspan x="0" y="0" xml:space="preserve" id="brMobile">CALL US NOW  9775996262</tspan>
+							</text>
+						</g>
+					</g>
+					<path id="Icon_awesome-phone" data-name="Icon awesome-phone" d="M.372.492,2.456.011A.484.484,0,0,1,3.007.29l.962,2.244A.48.48,0,0,1,3.83,3.1l-1.214.994A7.426,7.426,0,0,0,6.167,7.64L7.16,6.425a.48.48,0,0,1,.561-.138l2.244.962a.487.487,0,0,1,.281.553L9.765,9.886a.481.481,0,0,1-.469.373A9.3,9.3,0,0,1,0,.961.48.48,0,0,1,.372.492Z" transform="translate(117.846 8.001)"/>
+				</g>
+			</svg>
+		</a>
+	</div>
+	<style>
+       /* Autocomplete Container */
+		/*.search-det {
+		    position: relative;
+		    width: 95%;
+		    max-width: 400px;
+		}
+
+		.search-det input {
+		    width: 95%;
+		    padding: 10px;
+		    border: 1px solid #ccc;
+		    border-radius: 5px;
+		    font-size: 16px;
+		}*/
+		.search-det input,
+		.search-det input:hover,
+		.search-det input:focus {
+		    width: 100%;
+		    padding: 7px;
+		    font-size: 16px;
+		    border: none;
+		}
+		
+		/* Dropdown Styling */
+		.autocomplete-dropdown {
+		    position: absolute;
+		    width: 95%;
+		    background: white;
+		    border: 1px solid #ccc;
+		    border-radius: 5px;
+		    max-height: 200px;
+		    overflow-y: auto;
+		    display: none;
+		    z-index: 10;
+		}
+
+		.autocomplete-item {
+		    padding: 10px;
+		    cursor: pointer;
+		    transition: background 0.2s ease-in-out;
+		}
+
+		.autocomplete-item:hover,
+		.autocomplete-item.active {
+		    background: #f0f0f0;
+		}
+
+		/* Selected Items Styling */
+		.selected-items {
+		    display: flex;
+		    flex-wrap: wrap;
+		    gap: 5px;
+		    margin-top: 10px;
+		}
+
+		.tag {
+		    background: #f8f9fa;
+		    color: #333;
+		    padding: 6px 12px;
+		    border-radius: 5px;
+		    font-size: 14px;
+		    font-weight: bold;
+		    font-family: Arial, sans-serif;
+		    border: 1px solid #ccc;
+		    white-space: nowrap;
+		    display: flex;
+		    align-items: center;
+		}
+
+		.tag-remove {
+		    margin-left: 8px;
+		    cursor: pointer;
+		    font-weight: bold;
+		    color: #d9534f;
+		}
+
+		.tag-remove:hover {
+		    color: #c9302c;
+		}
+
+
+		/* "Book Now" Button */
+		#book-now {
+		    display: none; /* Hidden by default */
+		    padding: 0px 20px;
+		    font-size: 16px;
+		    background: #fff;
+		    color: #194569;
+		    border: none;
+		    border-radius: 5px;
+		    cursor: pointer;
+		    transition: 0.3s;
+		    border: 1px solid #194569; 
+		}
+
+		#book-now:hover {
+		    background: #194569;
+		    color: #fff;
+		}
+
+		/* Responsive Design */
+		@media (max-width: 768px) {
+		    .search-det {
+		        max-width: 100%;
+		    }
+		}
+
+ 
+    </style>
+    <script>
+		            
+		document.addEventListener("DOMContentLoaded", () => {
+		    let selectedItems = [];
+		    let activeIndex = -1;
+			
+			const selectedValuesInput = document.getElementById("selected-values");
+
+		    function updateInputField() {
+		        selectedValuesInput.value = selectedItems.join("| ");
+		    }
+
+		    document.querySelectorAll(".custom-button").forEach(button => {
+		        button.addEventListener("click", function (event) {
+		            const itemValue = button.getAttribute("data-value");
+
+		            // If remove button (?) is clicked
+		            if (event.target.classList.contains("remove-btn")) {
+		                selectedItems = selectedItems.filter(value => value !== itemValue);
+		                button.remove();
+		                updateInputField();
+		            } else {
+		                // Add item to the input field only if it's not already selected
+		                if (!selectedItems.includes(itemValue)) {
+		                    selectedItems.push(itemValue);
+		                    updateInputField();
+		                }
+		            }
+		        });
+		    });
+			
+		    const input = document.getElementById("autocomplete-input");
+		    const dropdown = document.getElementById("autocomplete-dropdown");
+		    const selectedItemsContainer = document.getElementById("selected-items");
+		    const bookNowButton = document.getElementById("book-now");
+
+		    async function fetchAutocompleteData(query,branchx) {
+		        try {
+		            const response = await fetch(`search.php?query=${query}&centre=${branchx}`);
+		            const data = await response.json();
+		            return data;
+		        } catch (error) {
+		            console.error("Error fetching autocomplete data:", error);
+		            return [];
+		        }
+		    }
+
+		    input.addEventListener("input", async () => {
+		        const value = input.value.trim();
+		        if (!value) {
+		            dropdown.style.display = "none";
+		            return;
+		        }
+				
+                let branchx = document.getElementById('txtBranch').value;
+		        const options = await fetchAutocompleteData(value,branchx);
+		        renderDropdown(options);
+		    });
+
+		    function renderDropdown(options) {
+		        dropdown.innerHTML = "";
+		        activeIndex = -1;
+
+		        const filteredOptions = options.filter(option => !selectedItems.includes(option));
+
+		        if (filteredOptions.length > 0) {
+		            dropdown.style.display = "block";
+		            filteredOptions.forEach((option, index) => {
+		                const item = document.createElement("div");
+		                item.classList.add("autocomplete-item");
+		                item.textContent = option;
+		                item.setAttribute("data-index", index);
+		                item.addEventListener("click", () => selectItem(option));
+		                dropdown.appendChild(item);
+		            });
+		        } else {
+		            dropdown.style.display = "none";
+		        }
+		    }
+
+		    function selectItem(option) {
+		        if (!selectedItems.includes(option)) {
+		            selectedItems.push(option);
+		            renderSelectedItems();
+		            input.value = "";
+		            dropdown.style.display = "none";
+		        }
+		    }
+
+		    function removeItem(option) {
+		        selectedItems = selectedItems.filter(item => item !== option);
+		        renderSelectedItems();
+		    }
+
+		    function renderSelectedItems() {
+		        selectedItemsContainer.innerHTML = "";
+		        /*selectedItems.forEach(item => {
+		            const tag = document.createElement("div");
+		            tag.classList.add("tag");
+		            tag.textContent = item;
+
+		            const removeBtn = document.createElement("span");
+		            removeBtn.classList.add("tag-remove");
+		            removeBtn.textContent = "×";
+		            removeBtn.addEventListener("click", () => removeItem(item));
+
+		            tag.appendChild(removeBtn);
+		            selectedItemsContainer.appendChild(tag);
+		        });*/
+		        
+		        selectedItems.forEach(item => {
+				    const tag = document.createElement("div");
+				    tag.classList.add("custom-button");  // Match the existing style
+				    
+				    tag.textContent = item;  // Set text content
+				    
+				    const removeBtn = document.createElement("span");
+				    removeBtn.classList.add("remove-btn");  // Match the existing remove button style
+				    removeBtn.innerHTML = "&times;";  // Use × symbol
+
+				    removeBtn.addEventListener("click", () => removeItem(item));
+
+				    tag.appendChild(removeBtn);
+				    selectedItemsContainer.appendChild(tag);
+				});
+				updateInputField();
+
+		        // Show "Book Now" button if at least one test is selected
+		        if (selectedItems.length > 0) {
+		            bookNowButton.style.display = "block";
+		        } else {
+		            bookNowButton.style.display = "none";
+		        }
+		    }
+
+		    document.addEventListener("click", (event) => {
+		        if (!event.target.closest(".search-det")) {
+		            dropdown.style.display = "none";
+		        }
+		    });
+
+		    input.addEventListener("keydown", (event) => {
+		        const items = dropdown.querySelectorAll(".autocomplete-item");
+		        if (event.key === "ArrowDown") {
+		            event.preventDefault();
+		            activeIndex = (activeIndex + 1) % items.length;
+		        } else if (event.key === "ArrowUp") {
+		            event.preventDefault();
+		            activeIndex = (activeIndex - 1 + items.length) % items.length;
+		        } else if (event.key === "Enter" && activeIndex >= 0) {
+		            event.preventDefault();
+		            items[activeIndex].click();
+		        }
+
+		        items.forEach((item, index) => {
+		            item.classList.toggle("active", index === activeIndex);
+		        });
+		    });
+
+		    // "Book Now" button click event (Get selected items)
+		    bookNowButton.addEventListener("click", () => {
+		        console.log("Selected Tests:", selectedItems);
+		        alert("Selected Tests: " + selectedItems.join(", "));
+		    });
+		});
+		
+		function bookTest(brnch){
+			let selectedValue = document.getElementById('selected-values').value;
+			// Create a form dynamically and submit
+            let form = $("<form action='test-booking.php' method='POST'></form>");
+            form.append(`<input type='hidden' name='name' value='${selectedValue}'>`);
+            form.append(`<input type='hidden' name='brnch' value='${brnch}'>`);
+            $("body").append(form);
+            form.submit();
+		}
+
+	</script>
+	<style>
+		.button-container {
+		    display: flex;
+		    gap: 10px;
+		}
+
+		.custom-button {
+		    padding: 0px 5px;
+		    border: 2px solid #888;
+		    border-radius: 5px;
+		    background-color: white;
+		    color: black;
+		    font-weight: bold;
+		    font-size: 10px;
+		    text-align: center;
+		    cursor: pointer;
+		    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+		    display: flex;
+		    align-items: center;
+		    gap: 8px;
+		    position: relative;
+		}
+
+		.remove-btn {
+		    font-size: 16px;
+		    font-weight: bold;
+		    color: red;
+		    cursor: pointer;
+		    margin-left: 5px;
+		}
+
+	</style>
+	<style>
+		.mobileBranch {
+		  display: none;
+		}
+
+		@media (max-width: 767px) {
+		  .mobileBranch {
+		    display: block; /* or flex, grid, inline-block, depending on your layout */
+		  }
+		}
+	</style>
+	<!-------------------------------------Main Header: Start----------------------------------->
+	<div class="topnav" id="myTopnav">
+		<div class="top">
+			<div class="container">
+				<a href="https://www.sonoscanhealthcare.net/sono" class="logo-mob" id="logo">
+				<img src="./sono_images/sono.png" alt="Sonoscan Logo" width="190" height="40">
+				</a>
+
+				<div class="search-bar " id="hidden-search-box" >
+					<div class="city-searc">
+						<div class="search-sec">
+								<!--<input type="hidden" name="test_location_id" id="city-holder" value="" autocomplete="off" aria-autocomplete="both" aria-haspopup="false" autocapitalize="off" autocorrect="off" autofocus="autofocus" role="combobox" spellcheck="false">-->
+							<div class="search-city" id="lab-location-searchx">Branch</div>
+							<div class="search-det">
+								<!--<input type="text" placeholder="Search for a test" name="search" placeholder="Search for a test" class="search-det test_search_input_field_header autocomplete-input" style="height: 100%;" id="autocomplete-input">
+							    <div id="autocomplete-dropdown" class="autocomplete-dropdown"></div>
+								<i class="fa fa-search" style="display: none;"></i>-->
+								<form action="https://www.sonoscanhealthcare.net/sono/" id="test_location_search_header_formp" method="GET" accept-charset="utf-8" autocomplete="off" data-gtm-form-interact-id="0">
+									<!--<input type="text" placeholder="Search City" name="search city" id="lab-location-search" value="Kolkata" data-bs-toggle="modal" data-bs-target="#selectcity">-->
+									<input type="text" id="lab-location-search" name="city" placeholder="Search City" value="Kolkata" autocomplete="off" data-bs-toggle="modal" data-bs-target="#selectcity">
+
+									<div id="suggestion-box" class="autocomplete-box"></div>
+
+									<script>
+									document.addEventListener("DOMContentLoaded", function() {
+									    const cities = {
+									        "Kolkata": "9876543210",
+									        "Malda": "9876543211",
+									        "Balurghat": "9876543212",
+									        "Gangarampur": "9876543213"
+									    };
+
+									    const input = document.getElementById("lab-location-search");
+									    const suggestionBox = document.getElementById("suggestion-box");
+
+									    input.addEventListener("keyup", function() { // Changed to keyup for better immediate response
+									        let query = this.value.toLowerCase().trim();
+									        suggestionBox.innerHTML = "";
+
+									        if (query.length === 0) {
+									            suggestionBox.style.display = "none";
+									            return;
+									        }
+
+									        let filteredCities = Object.keys(cities).filter(city => city.toLowerCase().includes(query));
+
+									        if (filteredCities.length > 0) {
+									            suggestionBox.style.display = "block";
+									            filteredCities.forEach(city => {
+									                let div = document.createElement("div");
+									                div.textContent = city;
+									                div.classList.add("suggestion-item");
+									                div.onclick = function() {
+									                    input.value = city;
+									                    suggestionBox.style.display = "none";
+									                    currentCity(city, cities[city]); // Call function after selection
+									                };
+									                suggestionBox.appendChild(div);
+									            });
+									        } else {
+									            suggestionBox.style.display = "none";
+									        }
+									    });
+
+									    // Hide the suggestion box when clicking outside
+									    document.addEventListener("click", function(e) {
+									        if (!input.contains(e.target) && !suggestionBox.contains(e.target)) {
+									            suggestionBox.style.display = "none";
+									        }
+									    });
+									});
+
+									// Function to handle city selection
+									/*function currentCity(city, mobile) {
+									    document.getElementById('txtBranch').value = city;
+									    document.getElementById('cityFrm').submit();
+									    // location.reload();
+									    // document.getElementById('brMobile').innerHTML = 'CALL US NOW ' + mobile;
+									}*/
+									</script>
+
+									<style>
+									.autocomplete-box {
+									    position: absolute;
+									    background: white;
+									    border: 1px solid #ccc;
+									    width: 200px;
+									    max-height: 150px;
+									    overflow-y: auto;
+									    display: none;
+									    z-index: 1000;
+									}
+
+									.suggestion-item {
+									    padding: 8px;
+									    cursor: pointer;
+									}
+
+									.suggestion-item:hover {
+									    background: #f0f0f0;
+									}
+									</style>
+
+								</form>
+							</div>
+							<!--<input type="hidden" id="selected-values" placeholder="Selected items appear here..." value="" readonly>
+							<button class="book-now-btn" id="book-now" onClick="bookTest('Kolkata');">Book</button>
+							<div class="">
+							    <div class="selected-items" id="selected-items"></div>
+							    <input type="text" id="autocomplete-input" class="autocomplete-input" placeholder="Type to search...">
+							    <div id="autocomplete-dropdown" class="autocomplete-dropdown"></div>
+							    <button class="book-now-btn" id="book-now">Book Now</button>
+							</div>-->
+						</div>
+						
+						<div class="selected-items button-container" id="selected-items">
+							<!--<div class="button-container">
+						        <div class="custom-button">**CITRATE, 24-HOUR URINE<span class="remove-btn">&times;</span></div>
+						        <div class="custom-button">**FECAL ELATASE<span class="remove-btn">&times;</span></div>
+						        <div class="custom-button">**INSULIN LIKE GROWTH FACTOR BP3<span class="remove-btn">&times;</span></div>
+						    </div>-->
+						</div>
+					</div>
+				</div>
+				
+				<div class="mobileBranch">
+					<div class="search-det" style="border: 0 !important;">
+								<form action="https://www.sonoscanhealthcare.net/sono/" id="test_location_search_header_formp" method="GET" accept-charset="utf-8" autocomplete="off" data-gtm-form-interact-id="0">
+									<input type="text" id="lab-location-search" style="border: 0 !important;" name="city" placeholder="Search City" value="Kolkata" autocomplete="off" data-bs-toggle="modal" data-bs-target="#selectcity">
+
+									<div id="suggestion-box" class="autocomplete-box"></div>
+
+									<script>
+									document.addEventListener("DOMContentLoaded", function() {
+									    const cities = {
+									        "Kolkata": "9876543210",
+									        "Malda": "9876543211",
+									        "Balurghat": "9876543212",
+									        "Gangarampur": "9876543213"
+									    };
+
+									    const input = document.getElementById("lab-location-search");
+									    const suggestionBox = document.getElementById("suggestion-box");
+
+									    input.addEventListener("keyup", function() { // Changed to keyup for better immediate response
+									        let query = this.value.toLowerCase().trim();
+									        suggestionBox.innerHTML = "";
+
+									        if (query.length === 0) {
+									            suggestionBox.style.display = "none";
+									            return;
+									        }
+
+									        let filteredCities = Object.keys(cities).filter(city => city.toLowerCase().includes(query));
+
+									        if (filteredCities.length > 0) {
+									            suggestionBox.style.display = "block";
+									            filteredCities.forEach(city => {
+									                let div = document.createElement("div");
+									                div.textContent = city;
+									                div.classList.add("suggestion-item");
+									                div.onclick = function() {
+									                    input.value = city;
+									                    suggestionBox.style.display = "none";
+									                    currentCity(city, cities[city]); // Call function after selection
+									                };
+									                suggestionBox.appendChild(div);
+									            });
+									        } else {
+									            suggestionBox.style.display = "none";
+									        }
+									    });
+
+									    // Hide the suggestion box when clicking outside
+									    document.addEventListener("click", function(e) {
+									        if (!input.contains(e.target) && !suggestionBox.contains(e.target)) {
+									            suggestionBox.style.display = "none";
+									        }
+									    });
+									});
+									</script>
+
+								</form>
+							</div>
+						</div>
+				
+				
+				<div class="right-head-desk">
+
+					<a class="call-us-desk" href="tel:+91-9775992744" title="call us">
+						<svg xmlns="http://www.w3.org/2000/svg" width="111" height="41" viewBox="0 0 163 41">
+							<style>svg{
+									fill: #282730
+								}tspan {
+									font-family: 'Poppins', sans-serif !important;
+								}</style>
+							<g id="Group_9657" data-name="Group 9657" transform="translate(-1324 -33)">
+								<g id="Group_9597" data-name="Group 9597" transform="translate(1366.659 33.229)">
+									<text id="Call_Us_Now" data-name="Call Us Now" transform="translate(0.34 15.771)" fill="#282730" font-size="15" font-family="Poppins-SemiBold, Poppins" font-weight="600" letter-spacing="0.06em">
+										<tspan x="0" y="0">CALL US NOW</tspan>
+									</text>
+									<text id="_75000_75111" data-name="97759 92744" transform="translate(0.34 34.771)" fill="#282730" font-size="17" font-family="Poppins-SemiBold, Poppins" font-weight="600" letter-spacing="0.06em">
+										<tspan x="0" y="0">9775996262</tspan>
+									</text>
+								</g>
+								<path id="Icon_awesome-phone" data-name="Icon awesome-phone" d="M1.162,1.537l6.5-1.5A1.509,1.509,0,0,1,9.379.906l3,7a1.5,1.5,0,0,1-.431,1.75l-3.787,3.1A23.159,23.159,0,0,0,19.234,23.827l3.1-3.787a1.5,1.5,0,0,1,1.75-.431l7,3a1.518,1.518,0,0,1,.875,1.725l-1.5,6.5a1.5,1.5,0,0,1-1.462,1.162A28.992,28.992,0,0,1,0,3,1.5,1.5,0,0,1,1.162,1.537Z" transform="translate(1324 39.451)"/>
+							</g>
+						</svg>
+					</a>
+					<!--<a href="javascript:void(0);" id="show-search-box" class="ndn">
+					<img src="./sono_images/search.png" width="26" height="26" alt="Test & Packages Search Online">
+					</a>-->
+
+
+					<a href="javascript:void(0);" class="icon ndn" onclick="myFunction()">
+						<!--<img src="./sono_images/br.png" width="25" height="16" alt="Mobile Menu Icon">-->
+						<i class="fa fa-navicon" style="font-size=18px"></i>
+					</a>
+
+				</div> <!---------- <div class="right-head-desk">	----------->
+			</div> <!---------- <div class="container"> -------------->
+		</div> <!---------- <div class="top"> --------------->
+
+		<div class="desk-head-view desktopview" id="carout">
+
+			<div class="container">
+				<a href="javascript:void(0);" data-bs-toggle="modal" data-bs-target="#exampleModal1" class="icon">
+					<i class="fa fa-bars"></i></a>
+				
+				<div class="dropdown">
+					<button onclick="myFunction3()" class="dropbtn">Services
+						<i class="fa fa-angle-down dwn"></i></button>
+					<div class="dropdown-content " id="pat-drop3">
+						<a href="testall.php">Investigations</a>
+						<!--<a href="health-packages.php">Health Check-Up Packages</a>-->
+						<a href="diagnostic-doctor.php">Our Departments</a>
+						<a href="doctor-with-us.php">Doctors With Us</a>
+						<a href="opd-doctor.php">OPD Doctor Consultation</a>
+					</div>
+				</div>
+
+				<div class="dropdown">
+					<a href="testall.php" class="dropbtn">
+						Tests Booking
+					</a>
+				</div>
+				
+				<div class="dropdown">
+					<a href="opd-doctor.php" class="dropbtn">
+						OPD Doctor Appointment
+					</a>
+				</div>
+
+				<div class="dropdown">
+					<button onclick="myFunction3()" class="dropbtn">Online Report
+						<i class="fa fa-angle-down dwn"></i></button>
+					<div class="dropdown-content " id="pat-drop3">
+						<a href="../patient_portal">Patient Login</a>
+						<a href="../centre_portal">Centre Login</a>
+					</div>
+				</div>
+<!------------------------------------20-MAR-2025--------------------------------------->
+<!--<nav id="main_nav">
+			<ul>
+				<li>
+				<div class="dropdown">
+					<button onclick="myFunction3()" class="dropbtn">Services
+					<i class="fa fa-angle-down dwn"></i></button>
+					</div>
+					<ul>
+						<li>
+							<a href="">Services at Kolkata</a>
+							<ul>
+								<li><a href="">Diagnostic</a>
+								<ul>
+									<li><a href="services.php?sid=1&cid=1">Pathology</a></li>
+									<li><a href="services.php?sid=2&cid=1">Radiology</a></li>
+									<li><a href="services.php?sid=3&cid=1">Cardiology</a></li>
+									<li><a href="services.php?sid=4&cid=1">Neurology</a></li>
+									<li><a href="services.php?sid=5&cid=1">ENT</a></li>
+									<li><a href="services.php?sid=6&cid=1">Gastroenterology</a></li>
+									<li><a href="services.php?sid=7&cid=1">Urology</a></li>
+									<li><a href="services-dental-kolkata.php">Dental</a></li>
+									<li><a href="services.php?sid=9&cid=1">Others</a></li>
+								</ul>
+								</li>
+								<li><a href="doctor-with-us-outdoor-kolkata.php">Outdoor</a></li> 
+							</ul>
+						</li>
+						<li>
+							<a href="">Services at Malda</a>
+							<ul>
+								<li><a href="">Diagnostic</a>
+								<ul>
+									<li><a href="services.php?sid=11&cid=2">Pathology</a></li>
+									<li><a href="services.php?sid=12&cid=2">Radiology</a></li>
+									<li><a href="services.php?sid=13&cid=2">Cardiology</a></li>
+									<li><a href="services.php?sid=14&cid=2">Neurology</a></li>
+									<li><a href="services.php?sid=15&cid=2">ENT</a></li>
+									<li><a href="services.php?sid=16&cid=2">Gastroenterology</a></li>
+									<li><a href="services.php?sid=17&cid=2">Urology</a></li>
+									<li><a href="services-dental-malda.php">Dental</a></li>
+									<li><a href="services.php?sid=19&cid=2">Others</a></li>
+								</ul>
+								</li>
+									<li><a href="services.php?sid=20&cid=2">Indoor</a></li> 
+									<li><a href="doctor-with-us-outdoor-malda.php">Outdoor</a></li> 
+							</ul>
+						</li>
+						<li>
+							<a href="">Services at Balurghat</a>
+							<ul>
+								<li><a href="">Diagnostic</a>
+								<ul>
+									<li><a href="services.php?sid=22&cid=3">Pathology</a></li>
+									<li><a href="services.php?sid=23&cid=3">Radiology</a></li>
+									<li><a href="services.php?sid=24&cid=3">Cardiology</a></li>
+									<li><a href="services.php?sid=25&cid=3">Neurology</a></li>
+									<li><a href="services.php?sid=26&cid=3">Urology</a></li>
+									<li><a href="services.php?sid=30&cid=3">ENT</a></li>
+									<li><a href="services.php?sid=31&cid=3">Gastroenterology</a></li>
+									<li><a href="services.php?sid=28&cid=3">Others</a></li>
+								</ul>
+								</li>
+									<li><a href="doctor-with-us-outdoor-balurghat.php">Outdoor</a></li>  
+							</ul>
+						</li>
+						<li>
+							<a href="">Services at Gangarampur</a>
+							<ul>
+								<li><a href="">Diagnostic</a>
+								<ul>
+									<li><a href="services.php?sid=42&cid=7">Pathology</a></li>
+									<li><a href="services.php?sid=43&cid=7">Radiology</a></li>
+									<li><a href="services.php?sid=44&cid=7">Cardiology</a></li>
+									<li><a href="services.php?sid=45&cid=7">Neurology</a></li>
+									<li><a href="services.php?sid=46&cid=7">ENT</a></li>
+									<li><a href="services.php?sid=47&cid=7">Gastroenterology</a></li>
+									<li><a href="services.php?sid=48&cid=7">Urology</a></li>
+									<li><a href="services-dental-gangarampur.php">Dental</a></li>
+									<li><a href="services.php?sid=50&cid=7">Others</a></li>
+								</ul>
+								</li>
+									<li><a href="doctor-with-us-outdoor-gangarampur.php">Outdoor</a></li> 
+							</ul>
+						</li>
+					</ul>
+				</li>
+			</ul>
+		</nav>-->
+<!------------------------------------20-MAR-2025--------------------------------------->
+				<div class="dropdown">
+				<a href="career.php" class="dropbtn">
+					Career
+				</a>
+				</div>
+
+				<div class="dropdown">
+				<a href="academic.php" class="dropbtn">
+					Academic
+				</a>
+				</div>
+
+				<div class="dropdown">
+				<a href="feedback.php" class="dropbtn">
+					Feedback
+				</a>
+				</div>
+
+				<div class="dropdown">
+				<a href="contact.php" target="_blank" class="dropbtn">
+					Contact Us
+				</a>
+				</div>
+
+			</div> <!---------------- <div class="container"> --------------->
+		</div> <!---------------- <div class="desk-head-view desktopview" id="carout"> ----------------->
+		<!---------------------------------------------Menu-Section: End---------------------------------------------->
+		<div class="desk-head-view1 mobileview" id="carout">
+	<div class="locations">
+		<a href="https://sonoscanhealthcare.net/sono/">
+			<i class="fa fa-map-marker" aria-hidden="true"></i> Kolkata</a>
+		<a href="#" data-bs-toggle="modal" data-bs-target="#selectcity"> change</a>
+	</div>
+
+	<a href="https://sonoscanhealthcare.net/sono/">
+		<i class="fa fa-home" aria-hidden="true"></i> Home</a>
+
+	<div class='sidebar-1'>
+		<div class='sidebar-menu open'><span class="fa fa-users"></span> Patients
+			<div class='expand'></div></div>
+		<div class='sub-menu open' style="display:block;">
+			<ul>
+				<a href="testall.php" class="" title="Test Booking">Book a test</a>
+				<a href="../patient_portal" target="_blank">Download Report</a>
+				<a href="opd-doctor.php" target="_blank">OPD Doctor Appointment</a>
+				<!--<a href="https://www.sonoscanhealthcare.com/upload-prescription" class="" title="Upload Prescription">Upload Prescription</a>-->
+			</ul>
+		</div>
+	</div>
+<!---------------------------------20MAR2025------------------------------->
+	<div class='sidebar-1'>
+		<div class='sidebar-menu open'><span class="fa fa-snowflake-o"></span> Services<div class='expand'></div></div>
+		<div class='sub-menu open' style="display:block;">
+			<ul>
+				<a href="testall.php">Investigations</a>
+				<!--<a href="health-packages.php">Health Check-Up Packages</a>-->
+				<a href="diagnostic-doctor.php">Our Departments</a>
+				<a href="doctor-with-us.php">Doctors With Us</a>
+				<a href="opd-doctor.php">OPD Doctor Consultation</a>
+			</ul>
+		</div>
+	</div>
+<!---------------------------------20MAR2025------------------------------->
+	<div class='sidebar-1'>
+		<div class='sidebar-menu'>
+			<span class="fa fa-building" aria-hidden="true"></span>Company
+			<div class='expand'></div>
+		</div>
+		<div class='sub-menu'>
+			<ul>
+				<a href="aboutus.php"  title="About Us">About Us</a>
+				<a href="academic.php" class="" title="Academic">Academic</a>
+				<a href="career.php" class="" title="Career">Career</a>
+			</ul>
+		</div>
+	</div>
+
+	<a href="contact.php" class="new-tab home-link" title="Contact Us">
+		<i class="fa fa-phone-square" aria-hidden="true"></i> Get in touch</a>
+	<!--<a href="https://www.sonoscanhealthcare.com/blog" class="" title="Blogs">
+		<i class="fa fa-pencil-square" aria-hidden="true"></i> Blogs</a>-->
+	<a href="career.php" class="new-tab home-link" title="Career">
+		<i class="fa fa-book" aria-hidden="true"></i>Career</a>
+	<a href="whychoosesonoscan.php" class="new-tab home-link" rel="nofollow" title="Why Choose Sonoscan">
+		<i class="fa fa-question-circle-o" aria-hidden="true"></i>Why Choose Sonoscan</a>
+	<a href="feedback.php" class="new-tab home-link" rel="nofollow" title="Feed Back">
+		<i class="fa fa-superpowers" aria-hidden="true"></i>Feedback</a>
+</div>
+
+
+<script>
+
+	$(document).ready(function () {
+
+		$('.sidebar-menu').mouseenter(function() {
+			$(this).children('.expand').addClass('turn');
+		});
+
+		$('.sidebar-menu').mouseleave(function() {
+			if ($(this).hasClass('open')) {
+			} else {
+				$(this).children('.expand').removeClass('turn');
+			}
+		});
+
+		$('.sidebar-menu').click(function () {
+			var $this = $(this);
+			if ($this.hasClass('open')) {
+				$('.sidebar-menu').removeClass('open');
+				$('.sub-menu').stop(true).hide();
+				$('.expand').removeClass('turn');
+				$this.removeClass('open');
+				$this.children('.expand').removeClass('turn');
+				$this.next().stop(true).hide();
+			} else {
+				$('.sidebar-menu').removeClass('open');
+				$('.sub-menu').stop(true).hide();
+				$('.expand').removeClass('turn');
+
+				$this.addClass('open');
+				$this.children('.expand').addClass('turn');
+				$this.next().stop(true).show();
+			}
+		});
+	});
+</script>
+	</div>
+
+	<!-------------------------------------Main Header: End----------------------------------->
+</section>
+<!-------------------------------------Section-Header: End----------------------------------->
+<!-------------------------------------Modal-Side-Menu: Start----------------------------------->
+<div class="modal fade true sidemenu" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+	<div class="modal-dialog modal-fullscreen">
+		<div class="modal-content">
+			<div class="modal-header">
+				<img src="./sono_images/sono.png" alt="Sonoscan Labs Logo">
+				<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+			</div>
+			<div class="modal-body">
+				<ul class="list-group list-group-flush">
+					<!--    <a class="login-mob" id="login-open" href="javascript:void(0)"><i class="fa fa-sign-in" aria-hidden="true"></i> Login / Sign Up</a>
+					<?php// endif ?>-->
+					<a href="https://www.sonoscanhealthcare.net/sono/" class="home-link">
+						<i class="fa fa-home" aria-hidden="true"></i>Home</a>
+
+					<div class='sidebar-1'>
+						<div class='sidebar-menu open'>
+							<span class="fa fa-users"></span>Patients
+							<i class="fa fa-angle-down"></i>
+							<div class='expand'></div>
+						</div>
+						<div class='sub-menu open' style="display:block;">
+							<ul>
+								<a href="testall.php" class="" title="Test Booking" target="_blank">Book a test</a>
+								<a href="../patient_portal" title="Download Report" class="">Download Report</a>
+								<a href="opd-doctor.php" title="OPD Doctor Appointment" class="">OPD Doctor Appointment</a>
+					        </ul>
+						</div>
+					</div>
+<!---------------------------------20MAR2025------------------------------->
+	<div class='sidebar-1'>
+		<div class='sidebar-menu open'><span class="fa fa-snowflake-o"></span> Services<i class="fa fa-angle-down"></i>
+		<div class='expand'></div></div>
+		<div class='sub-menu open' style="display:block;">
+			<ul>
+				<a href="testall.php">Investigations</a>
+				<!--<a href="health-packages.php">Health Check-Up Packages</a>-->
+				<a href="diagnostic-doctor.php">Our Departments</a>
+				<a href="doctor-with-us.php">Doctors With Us</a>
+				<a href="opd-doctor.php">OPD Doctor Consultation</a>
+			</ul>
+		</div>
+	</div>
+<!---------------------------------20MAR2025------------------------------->
+					<div class='sidebar-1'>
+						<div class='sidebar-menu'>
+							<span class="fa fa-building" aria-hidden="true"></span>Company
+							<i class="fa fa-angle-down"></i>
+							<div class='expand'></div>
+						</div>
+						<div class='sub-menu'>
+							<ul>
+								<a href="aboutus.php"  title="About Us" target="_blank">About Us</a>
+								<a href="academic.php" class="" title="Academic" target="_blank">Academic</a>
+								<a href="career.php" class="" title="Career" target="_blank">Career</a>
+							</ul>
+						</div>
+					</div>
+
+					<a href="contact.php" class="new-tab home-link" title="Contact Us" target="_blank">
+						<i class="fa fa-phone-square" aria-hidden="true"></i>Get in touch</a>
+					<a href="career.php"  class="new-tab home-link" title="Career" target="_blank">
+						<i class="fa fa-book" aria-hidden="true"></i>Career</a>
+					<a href="whychoosesonoscan.php" class="new-tab home-link" rel="nofollow" title="Whychoose Sonoscan" target="_blank">
+						<i class="fa fa-question-circle-o" aria-hidden="true"></i>Why Choose Sonoscan</a>
+					<a href="feedback.php" class="new-tab home-link" rel="nofollow" title="Feed Back" target="_blank">
+						<i class="fa fa-superpowers" aria-hidden="true"></i>Feedback</a>
+				</ul>
+			</div>
+
+		</div>
+	</div>
+</div>
+<!-------------------------------------Modal-Side-Menu: End----------------------------------->
+
+
+<script>
+
+	$(document).ready(function () {
+
+		$('.sidebar-menu').mouseenter(function() {
+			$(this).children('.expand').addClass('turn');
+		});
+
+		$('.sidebar-menu').mouseleave(function() {
+			if ($(this).hasClass('open')) {
+			} else {
+				$(this).children('.expand').removeClass('turn');
+			}
+		});
+
+		$('.sidebar-menu').click(function () {
+			var $this = $(this);
+			if ($this.hasClass('open')) {
+				$('.sidebar-menu').removeClass('open');
+				$('.sub-menu').stop(true).hide();
+				$('.expand').removeClass('turn');
+				$this.removeClass('open');
+				$this.children('.expand').removeClass('turn');
+				$this.next().stop(true).hide();
+			} else {
+				$('.sidebar-menu').removeClass('open');
+				$('.sub-menu').stop(true).hide();
+				$('.expand').removeClass('turn');
+
+				$this.addClass('open');
+				$this.children('.expand').addClass('turn');
+				$this.next().stop(true).show();
+			}
+		});
+	});
+</script>
+
+<!-------------------------------------Login-Card: Start----------------------------------->
+<div id="loggedIncard">
+	<div class="side-login">
+		<a href="javascript:void(0);" class="close-login" id="login-close">
+		<img src="./sono_images/desktop/close.png" alt="close" class="img-fluid"></a>
+		<div class="side-login-inner">
+			<div class="header"><img src="./sono_images/sono.png" alt="logo"></div>
+			<div class="login-card">
+				<p><img src="./sono_images/desktop/mobile.png" alt="mobile" class="img-fluid"></p>
+				<h3 class="heading-small">Login</h3>
+				<p>Enter your mobile no. An OTP will be sent to this no.</p>
+				<form action="https://www.sonoscanhealthcare.com/api/v1/home-collection-booking/resend-otp" class="schedule-home-form" id="user-login-form" method="post" accept-charset="utf-8">
+					<input type="hidden" name="csrf_test_name" value="4e9b5a80c59b9f135ab8fccaaaf4a85e" />
+					<input type="hidden" name="origin" value="https://www.sonoscanhealthcare.com/" />
+					<input type="hidden" class="_download_reports_login_" name="" value="">
+					<div class="form-group pb-0 mb-0">
+						<input class="custom-form-control number_only" name="mobile" id="mobile" maxlength="10" type="text" placeholder="Mobile No.">
+						<span class="form-error"></span>
+					</div>
+					<button class="custom-form-btn" id="custom-form-btn" type="submit">Get OTP</button>
+				</form>
+				<small>By continuing, you agree to Sonoscan's <a href="#">Terms of Use</a> and <a href="#">Privacy Policy</a>.</small>
+			</div>
+		</div>
+	</div>
+</div>
+
+<!--------------------------------------City-Modal: Start------------------------------------------>
+<div class="modal fade" id="selectcity" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+	<div class="modal-dialog modal-dialog-centered modal-xl mt-1">
+		<div class="modal-content">
+
+			<div class="modal-body">
+				<form name="cityFrm" id="cityFrm" action="/sono/opd-request-callback.php" method="post">
+				    <input type="hidden" name="txtBranch" id="txtBranch" value="Kolkata">
+				</form>
+				<div class="row">
+					<div class="col-md-12 justify-content-center align-item-center d-flex">
+						<ul class="citys">
+							<li>
+								<a href="javascript:void(0);" onclick="currentCity('Kolkata','9775996262');">
+									<span  style="background:lightblue !important;" >
+									<img src="./sono_images/KOLKATA.png" alt="Kolkata" width="100" height="100" class="img-fluid">
+									</span>
+									<p>Kolkata</p>
+								</a>
+							</li>
+							<li>
+								<a href="javascript:void(0);" onclick="currentCity('Malda','9775992733');">
+									<span >
+									<img src="./sono_images/MALDA.png" alt="Malda" width="100" height="100" class="img-fluid">
+									</span>
+									<p>Malda</p>
+								</a>
+							</li>
+							<li>
+								<a href="javascript:void(0);" onclick="currentCity('Balurghat','9775990500');">
+									<span >
+									<img src="./sono_images/BALURGHAT.png" alt="Balurghat" width="100" height="100" class="img-fluid">
+									</span>
+									<p>Balurghat</p>
+								</a>
+							</li>
+							<li>
+								<a href="javascript:void(0);" onclick="currentCity('Gangarampur','9775990800');">
+									<span >
+									<img src="./sono_images/GANGARAMPUR.png" alt="Gangarampur" width="100" height="100" class="img-fluid">
+									</span>
+									<p>Gangarampur</p>
+								</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+
+				<div class="row">
+					<div class="col-md-12">
+						<!-- <h4 class="cityheadeing">Other Cities</h4> -->
+					</div>
+				</div>
+				<div class="row citys collapse show"  id="_getallcityname_">
+
+				</div>
+				<div class="row">
+					<div class="col-md-12">
+						<div class="ctmbtn">
+
+
+							<a class="btn btn-primary" onClick="closeModalL();" data-bs-toggle="collapse" href="#_getallcityname_" role="button" aria-expanded="false" aria-controls="_getallcityname_">
+							Hide all Cities </a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<!--------------------------------------City-Modal: End------------------------------------------>
+
+
+<style>
+	#selectcity .modal-header.titlehead {
+		display: flex;
+		align-items: center;
+	}
+
+	#selectcity .modal-header.titlehead .easy-autocomplete{
+		position: relative;
+		width: unset !important;
+	}
+	#selectcity .titlehead{
+		background: #eeeeee
+	}
+	#selectcity ul.citys {
+		padding: 0px;
+		display: flex;
+		gap: 40px;
+		margin-top: 15px;
+		list-style: none;
+	}#selectcity ul.citys span {
+		background: #eee;
+		width: 60px;
+		height: 60px;
+		justify-content: center;
+		align-items: center;
+		display: flex;
+		border-radius: 50px;
+		margin-bottom: 10px;
+		padding: 7px;
+	}
+	#selectcity ul.citys li a p {
+		text-align: center;
+	}
+
+	#selectcity h4.cityheadeing {
+		text-align: center;
+		font-size: 20px;
+		font-weight: 400;
+	}
+	#selectcity ul.citys li a{
+		color: #2B3E60;
+		text-decoration: none;
+		font-size: 14px;
+	}
+	#selectcity .ctmbtn {
+		text-align: center;
+	}#selectcity .titlehead button.btn-close {
+		position: absolute;
+		background-color: transparent;
+		right: 10px;
+		top: 10px;
+		background-size: 12px;
+	}
+	#selectcity .citys ul {
+		padding: 0px;
+		list-style: none;
+	}
+	#selectcity .citys ul li svg path {
+		stroke: #fecc00 !important;
+	}
+	#selectcity .citys ul li {
+		font-size: 13px;
+		margin-bottom: 3px;
+		color: #2B3E60;
+		text-transform: uppercase;
+		cursor: pointer;
+	}
+	#selectcity .citys ul li svg {
+		width: 18px;
+		margin-right: 8px;
+	}
+	#selectcity .titlehead {
+		background: #eeeeee;
+		justify-content: center;
+		gap: 20px;
+	}
+	#selectcity .titlehead button.btn.btn-primary {
+		border-color: #FFCC29;
+		background: #FFCC29;
+		color: #282730;
+		font-size: 15px;
+		padding: 0.375rem 0.75rem;
+		border-radius: 0.25rem;
+		text-transform: capitalize;
+
+	}
+	#selectcity .titlehead button.btn.btn-primary svg {
+		margin-right: 7px;
+	}
+	#selectcity input.search_city.form-control {
+		max-width: 200px;
+		background-image: linear-gradient(178deg, #f1f1f1, #f9f9f9);
+		font-size: 15px;
+	}
+	#selectcity input.search_city.form-control::placeholder{
+		color: #282730;
+
+	}
+	#selectcity .ctmbtn a.btn.btn-primary {
+		background: #fff;
+		color: #282730;
+		border: solid 1px #282730;
+		border-radius: 30px;
+		font-size: 13px;
+		padding: 8px 15px;
+		margin-top: 20px;
+
+	}
+	#selectcity .modal-body {
+		position: relative;
+		flex: 1 1 auto;
+		padding-left: 2rem;
+		padding-right: 2rem;
+	}
+	#selectcity ul.citys li a p {
+		text-align: center;
+		color: #000000;
+		font-weight: 300;
+		text-transform: uppercase;
+		font-size: 13px;
+	}
+
+	/* #selectcity .ctmbtn a.btn.btn-primary[aria-expanded="true"]{ font-size: 0px;}
+	#selectcity .ctmbtn a.btn.btn-primary[aria-expanded="true"]:after {
+	content: "Show all Cities";
+	font-size: 13px;
+	} */
+
+	#selectcity .ctmbtn a.btn.btn-primary.collapsed[aria-expanded=false]{
+		font-size: 0px;
+	}
+
+	#selectcity .ctmbtn a.btn.btn-primary.collapsed[aria-expanded=false]:after {
+		content: "Show all Cities";
+		font-size: 13px;
+	}
+
+	@media (max-width:767px){
+		a.call-us-desk.mr-5.p-3.d-block {
+			display: block !important;
+			font-size: 0pc !important;
+			padding: 0px !important;
+		}
+		#selectcity .titlehead button.btn.btn-primary {
+			width: 100%;
+			text-align: left;
+		}
+		#selectcity .modal-header.titlehead {
+			display: flex;
+			align-items: center;
+			flex-direction: column;
+			gap: 6px;
+			padding-top: 40px;
+		}
+		#selectcity input.search_city.form-control {
+			max-width: 100%;
+		}
+		#selectcity ul.citys {
+			gap: 30px;
+		}
+		#selectcity ul.citys {
+			overflow: auto;
+		}
+		#selectcity .modal-body {
+			padding-left: 1rem;
+			padding-right: 1rem;
+		}
+		#selectcity .row.citys .col.col-xs-6 {
+			width: 50%;
+			max-width: 50%;
+			min-width: 50%;
+			margin: 0px;
+		}
+		#selectcity .row.citys {
+			min-height: 240px;
+			overflow: auto;
+			max-height: 240px;
+		}#selectcity .modal-header.titlehead .easy-autocomplete {
+			width: 100% !important;
+		}
+	}
+
+</style>
+
+
+<!-- show login popup -->
+<div class="modal fade" id="showLoginPopup" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+	<div class="modal-dialog modal-dialog-centered">
+		<div class="modal-content">
+			<div class="modal-body">
+				<div class="logitio">
+					<button type="button" class="btn-close btn " data-bs-dismiss="modal" aria-label="Close"></button>
+				</div>
+				<div class="login-card" id="login-card">&nbsp;</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<!-------------------------------JS-START---------------------------------------------------->
+
+<!--------------------------------------------------------------------------->
+<script>
+	$('.box1 ').slick({
+		centerMode: true,
+		arrows: true,
+		autoplay: true,
+		//autoplaySpeed: 2000,
+		centerPadding: '0px',
+		slidesToShow: 3,
+		responsive: [{
+				breakpoint: 768,
+				settings: {
+					arrows: true,
+					centerMode: true,
+					centerPadding: '0px',
+					slidesToShow: 3
+				}
+			},
+			{
+				breakpoint: 480,
+				settings: {
+					arrows: true,
+					centerMode: true,
+					centerPadding: '0px',
+					slidesToShow: 1
+				}
+			}
+		]
+	});
+</script>
+
+
+<script>
+
+	jQuery(window).on("scroll", onScroll);
+
+	function onScroll(event)
+	{
+		var scrollPos = jQuery(document).scrollTop();
+		jQuery("#menu-center a").each(function () {
+			var currLink = jQuery(this);
+			var refElement = jQuery(currLink.attr("href"));
+			if
+				refElement.offset().top - 200 <= scrollPos &&
+			refElement.offset().top + refElement.height() > scrollPos
+			) {
+				jQuery("#menu-center ul li a").removeClass("current");
+				currLink.addClass("current");
+			} else {
+				currLink.removeClass("current");
+			}
+		});
+	}
+
+</script>
+<!-- Load Bootstrap and Popper.js with defer ---------->
+<!-------------------------------------------------------------------------------------------------->
+<script defer src="./sono_assets/sono_js/popper.min.js"> </script>
+<script defer src="./sono_assets/sono_js/bootstrap.bundle.min.js"> </script>
+<script defer type="text/javascript" src="./sono_assets/sono_js/customs.js"> </script>
+<script  type="text/javascript" src="./sono_assets/sono_js/jquery.easy-autocomplete.min.js"> </script>
+<!--------------------------------------------------------------------------------------------------->
+
+<script defer>
+	$(document).ready(function () {
+		$(".dropdown.ctm").click(function() {
+			$(".dropdown-content.part-desk").toggleClass("main");
+			$(".dropbtn").toggleClass("actionopen");
+		});
+	});
+	
+	function closeModalL(){
+		$('#cityFrm').submit();
+	}
+</script>
+
+<script defer>
+	(function() {
+
+		var shareButtons = document.querySelectorAll(".share-btn");
+
+		if (shareButtons) {
+			[].forEach.call(shareButtons, function(button) {
+				button.addEventListener("click", function(event) {
+					var width = 650,
+					height = 450;
+
+					event.preventDefault();
+
+					window.open(this.href, 'Share Dialog', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,width='+width+',height='+height+',top='+(screen.height/2-height/2)+',left='+(screen.width/2-width/2));
+				});
+			});
+		}
+
+	})();
+
+</script>
+
+
+<script type="text/javascript" defer>
+	function getCookie(cname)
+	{
+		let name = cname + "=";
+		let decodedCookie = decodeURIComponent(document.cookie);
+		let ca = decodedCookie.split(";");
+		for (let i = 0; i < ca.length; i++) {
+			let c = ca[i];
+			while (c.charAt(0) == " ") {
+				c = c.substring(1);
+			}
+			if (c.indexOf(name) == 0) {
+				return c.substring(name.length, c.length);
+			}
+		}
+		return "";
+	}
+
+</script>
+<script>
+	function hideCard()
+	{
+		var card = document.getElementById('closeable-card');
+		card.style.display = 'none';
+	}
+
+	$(document).ready(function() {
+		//alert();
+		$(window).scroll(function() {
+			if ($(this).scrollTop() > 500) {
+				//alert();
+				$("#scroll").show();
+			} else {
+				$("#scroll").hide();
+			}
+		});
+
+		$("#scroll").click(function() {
+			$("html, body").animate({ scrollTop: 0 }, 1080);
+			return false;
+		});
+	});
+	
+	
+	
+</script>
+
+<style>
+	.itembox.col a {
+		color: #000;
+		text-decoration: none;
+	}
+	a#scroll {
+		border: 1px solid #194569;
+		width: 40px;
+		height: 40px;
+		background-color: #fff;
+		display: inline-block;
+		position: fixed;
+		right: 15px;
+		bottom: 15px;
+		border-radius: 50%;
+		text-align: center;
+		line-height: 35px;
+		font-size: 24px;
+		color: #194569;
+		z-index: 99;
+	}
+	div#showHomeCollectionThankYouMessage .modal-dialog.modal-dialog-centered {
+		max-width: 300px;
+	}
+	div#showHomeCollectionThankYouMessage .modal-dialog.modal-dialog-centered .modal-content {
+		border-radius: 19px;
+		text-align: center;
+		padding: 22px 20px;
+	}
+	div#showHomeCollectionThankYouMessage .modal-footer {
+		justify-content: center;
+	}div#showHomeCollectionThankYouMessage .modal-footer button.btn.btn-secondary {
+		background: #194569;
+	}
+	div#showHomeCollectionThankYouMessage .modal-dialog.modal-dialog-centered .modal-content .modal-body {
+		font-size: 14px;
+		color: #1c1c1c;
+	}
+</style>
+
+<a href="#" id="scroll" style="display: none;">
+	<span>
+		<i class="fa fa-angle-up dwn"></i></span></a>
+
+<script>
+	$(document).ready(function() {
+		$("#show-search-box").click(function() {
+			$("#myTopnav").removeClass("responsive");
+			$("#hidden-search-box").toggleClass("addshow");
+			// Toggle visibility of search bar
+		});
+	});
+	
+	function currentCity(city, mobile)
+	{
+		$('#txtBranch').val(city);
+		$('#cityFrm').submit();
+		//location.reload();
+		//$('#brMobile').html('CALL US NOW  '+mobile);
+		//$('#lab-location-search').html(city);
+	}
+</script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+ <script>
+ 		
+        /*$(document).ready(function(){
+            // AJAX search
+            $("#Search").on("keyup", function(){
+                let query = $(this).val();
+                let branchx = document.getElementById('txtBranch').value;
+                if(query.length > 1) {
+                    $.ajax({
+                        url: "search.php",
+                        method: "POST",
+                        data: {query: query,centre: branchx},
+                        dataType: "json",
+                        success: function(data) {
+                            console.log("Suggestions:", data);
+                            let suggestionBox = $("#suggestions");
+                            suggestionBox.empty().fadeIn();
+                            if (data.length > 0) {
+                                data.forEach(function(item) {
+                                    suggestionBox.append(`<div class='autocomplete-item' data-name='${item}'>${item}</div>`);
+                                });
+                            } else {
+                                suggestionBox.append("<div class='autocomplete-item'>No results found</div>");
+                            }
+                        },
+                        error: function(xhr, status, error) {
+                            console.error("AJAX Error:", xhr.responseText);
+                        }
+                    });
+                } else {
+                    $("#suggestions").fadeOut();
+                }
+            });
+
+            // Handle selection from autocomplete
+            $(document).on("click", ".autocomplete-item", function(){
+                let selectedValue = $(this).data("name") || $(this).text().trim();
+                let brnch = document.getElementById('txtBranch').value;
+
+                console.log("Selected Value:", selectedValue);
+                console.log("Branch Value:", brnch);
+
+                if (!selectedValue) {
+                    alert("No value selected. Check if 'data-name' is set.");
+                    return;
+                }
+
+                // Create a form dynamically and submit
+                let form = $("<form action='test-booking.php' method='POST'></form>");
+                form.append(`<input type='hidden' name='name' value='${selectedValue}'>`);
+                form.append(`<input type='hidden' name='brnch' value='${brnch}'>`);
+                $("body").append(form);
+                form.submit();
+            });
+
+            // Hide suggestions when clicking outside
+            $(document).click(function(e){
+                if (!$(e.target).closest("#search, #suggestions").length) {
+                    $("#suggestions").fadeOut();
+                }
+            });
+        });*/
+    </script>
+
+	<style>
+		.desk-head-view.desktopview .dropdown i, .itembox {
+		    margin-top: 5px;
+		}
+	</style>
+<link rel="stylesheet" href="style-other.css">
+<section class="hero-banner">
+</section>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"> </script>
+<style>
+	.button-container {
+	    display: flex;
+	    gap: 10px;
+	}
+
+	.custom-buttonxx {
+	    padding: 0px 5px;
+	    border: 2px solid #888;
+	    border-radius: 5px;
+	    background-color: white;
+	    color: black;
+	    font-weight: bold;
+	    font-size: 10px;
+	    text-align: center;
+	    cursor: pointer;
+	    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+	    display: flex;
+	    align-items: center;
+	    gap: 8px;
+	    position: relative;
+	}
+
+	.remove-btnxx {
+	    font-size: 16px;
+	    font-weight: bold;
+	    color: red;
+	    cursor: pointer;
+	    margin-left: 5px;
+	}
+
+</style>
+<section class="container mt-5 mb-5 shadow-lg rounded bg-white">
+	<div class="onlinereportbox">
+		<form method="post" class="row needs-validation" novalidate>
+			<div class="col-lg-12 mb-3">
+			    
+			    <input class="form-check-input" type="hidden" name="flexRadioDefaultTest" value="Kolkata">
+			</div>
+			<div class="col-lg-6 col-md-12 mb-6">
+				<label for="test">Doctor Name : </label>
+							</div>
+			<h3>&nbsp;</h3>
+			<h3 style="align-content: center;">Patient Details</h3>
+			<div class="col-lg-6 mb-3">
+				<label class="form-label">First Name <span class="text-danger">*</span></label>
+				<input name="firstname" type="text" class="form-control" placeholder="Enter First Name" value="" required>
+				<input name="bkTyp" type="hidden" value="">
+			</div>
+			<div class="col-lg-6 mb-3">
+				<label class="form-label">Last Name <span class="text-danger">*</span></label>
+				<input name="lastname" type="text" class="form-control" placeholder="Enter Last Name" value="" required>
+			</div>
+			<div class="col-lg-4 mb-3">
+				<label class="form-label">Gender <span class="text-danger">*</span></label>
+				<select class="form-select" name="gender" required>
+					<option value="">Select Gender</option>
+					<option value="M">Male</option>
+					<option value="F">Female</option>
+				</select>
+			</div>
+			<div class="col-lg-4 mb-3">
+				<label class="form-label">Mobile Number <span class="text-danger">*</span></label>
+				<input name="mobileno" type="tel" pattern="[0-9]{10}" class="form-control" placeholder="Enter 10-digit Mobile Number" value="" required>
+			</div>
+			<div class="col-lg-4 mb-3">
+				<label class="form-label">Desire Date <span class="text-danger">*</span></label>
+				<input name="desiredate" type="date" class="form-control" value="" required>
+			</div>
+			<div class="col-lg-12 mb-3">
+				<label class="form-label">Address <span class="text-danger">*</span></label>
+				<textarea name="address" class="form-control" placeholder="Patient's Address" required></textarea>
+			</div>
+			<div class="col-lg-2 mb-3">
+				<label class="form-label">Age (Years) <span class="text-danger">*</span></label>
+				<input name="ageYYYY" maxlength="4" type="text" class="form-control" placeholder="YYYY" value="0" required>
+			</div>
+			<div class="col-lg-2 mb-3">
+				<label class="form-label">Age (Months) <span class="text-danger">*</span></label>
+				<input name="ageMM" maxlength="2" type="text" class="form-control" placeholder="MM" value="0" required>
+			</div>
+			<div class="col-lg-2 mb-3">
+				<label class="form-label">Age (Days)<span class="text-danger">*</span></label>
+				<input name="ageDD" maxlength="2" type="text" class="form-control" placeholder="DD" value="0" required>
+			</div>
+			<h1>&nbsp;</h1>
+			<div class="col-lg-12 text-center">
+				<button class="btn custom-btn px-4" type="submit" name="submit">Submit</button>
+			</div>
+			<h1>&nbsp;</h1>
+		</form>
+	</div>
+</section>
+<!------------------------------------------------Get in Touch: Start---------------------------------------------------->
+<section class="bottomfooter" style="background: rgb(211,211,211) !important;">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-9">
+				<div class="get">
+					<h2>Get in Touch</h2>
+					<div class="bottommenu">
+						<!--<ul class="pd-0">
+							<li><a href="https://www.sonoscanhealthcare.com/terms-use" class="" title="Terms of Use">Terms of Use</a></li>
+							<li><a href="https://www.sonoscanhealthcare.com/disclaimer" class="" title="Disclaimer">Disclaimer</a></li>
+							<li><a href="https://www.sonoscanhealthcare.com/privacy-policy.php" class="" title="Privacy Policy">Privacy Policy</a></li>
+							<li><a href="https://www.sonoscanhealthcare.com/blog" class="" title="Blogs">Blogs</a></li>
+							<li><a href="https://www.sonoscanhealthcare.com/covid-19-video" class="" title="video">Video</a></li>
+							<li><a class="new-tab" href="https://edos.sonoscanhealthcare.com/" rel="nofollow" title="EDOS" target="_blank">EDOS</a></li>
+						</ul>-->
+					</div>
+					<ul class="d-unset">
+						<li>
+							<strong><a href="privacy-policy.php" class="" title="Privacy Policy">Privacy Policy</a></strong>
+						</li>
+						<li>
+							<strong><a href="terms-condition.php" class="" title="Privacy Policy">Terms and Condition</a></strong>
+						</li>
+					</ul>
+					<ul class="d-unset">
+						<li>
+							<strong>Call Us:</strong> <a href="tel:9775996262">9775996262</a></li>
+						<li>
+							<strong>Mail Us:</strong> <span>info@sonoscanhealthcare.com</span></li>
+					</ul>
+				</div>
+				<div class="copy-r">
+					<p>Â© 2026 Sonoscan Healthcare All Rights Reserved.</p>
+				</div>
+			</div>
+
+			<div class="col-md-3">
+				<div class="social-media-menu">
+					<h3>Follow us</h3>
+					<ul>
+						<li><a href="https://www.facebook.com/SonoscanDiagnostic/" rel="nofollow" class="" target="_blank" title="facebook">
+							<img src="./socialimg/fb.png" width="35" height="35" alt="facebook Icon"></a></li>
+
+						<li><a href="https://x.com/SonoscanC" rel="nofollow" class="" target="_blank" title="twitter">
+							<img src="./socialimg/x-icon.png" width="35" height="35"  alt="twitter Icon"></a></li>
+
+						<li><a href="https://www.linkedin.com/in/sonoscan-healthcare-diagnostic-centre-093a60223/" rel="nofollow" class="" target="_blank" title="linkedin">
+							<img src="./socialimg/in.png" width="35" height="35" alt="linkedin Icon"></a></li>
+
+						<li><a href="https://instagram.com/sonoscan_diagnostic?utm_medium=copy_link" rel="nofollow" class="" target="_blank" title="Instagram">
+							<img src="./socialimg/insta.png" width="35" height="35" alt="Instagram Icon"></a></li>
+
+						<li><a href="https://youtube.com/@sonoscanair?si=aTCoEE3gTGemQTxW" rel="nofollow" class="" target="_blank" title="youtube">
+							<img src="./socialimg/ytb.png" width="35" height="35"  alt="youtube Icon"></a></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+	</div>
+</section>
+</body>
+</html>
+<!------------------------------------------------Get in Touch: End---------------------------------------------------->
+<link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/2.2.0/css/dataTables.dataTables.min.css"/>
+<script type="text/javascript" src="//cdn.datatables.net/2.2.0/js/dataTables.min.js"> </script>
+<script>
+	$('#example3').DataTable({
+		"paging": true,
+		"lengthChange": true,
+		"searching": true,
+		"ordering": true,
+		"info": true,
+		"autoWidth": true,
+		"responsive": true,
+	});
+</script>
+
+
+
+<style>
+	
+	.cardx {
+        width: 100%;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+        text-align: center;
+        font-family: Arial, sans-serif;
+        background-color: #f8f9fa;
+    }
+    .doctor-namex {
+        font-size: 20px;
+        font-weight: bold;
+        color: #194569;
+    }
+    .qualificationx {
+        font-size: 16px;
+        color: #555;
+    }
+	
+	
+	/* Hero Banner */
+	.hero-banner {
+		position: relative;
+		width: 100%;
+		height: 350px;
+		background: url('adminpanel/serviceImages/1626783770_113.jpg') no-repeat center center;
+		background-size: cover;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+	
+	
+	/* Hero Banner */
+	.hero-banner {
+		position: relative;
+		width: 100%;
+		height: 350px;
+		background: url('adminpanel/serviceImages/1626783770_113.jpg') no-repeat center center;
+		background-size: cover;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+
+	/* Responsive Banner */
+	@media (max-width: 768px) {
+		.hero-banner {
+			height: 250px; /* Reduce height for tablets */
+			background-position: center top;
+		}
+	}
+
+	@media (max-width: 480px) {
+		.hero-banner {
+			height: 180px; /* Reduce height further for mobile */
+			background-position: center top;
+		}
+	}
+
+</style>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/css/select2.min.css" rel="stylesheet" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/js/select2.min.js"> </script>
+<style>
+	#testFieldContainer {
+		display: none; /* Initially hidden */
+		margin-top: 10px;
+	}
+	
+	
+</style>
+
+<script>
+	(function() {
+		'use strict';
+		var forms = document.querySelectorAll('.needs-validation');
+		Array.prototype.slice.call(forms).forEach(function(form) {
+			form.addEventListener('submit', function(event) {
+				if (!form.checkValidity()) {
+					event.preventDefault();
+					event.stopPropagation();
+				}
+				form.classList.add('was-validated');
+			}, false);
+		});
+	})();
+
+	
+	document.addEventListener("DOMContentLoaded", () => {
+	    const selectedValuesInputx = document.getElementById("docSel");
+	    const selectedItemsContainer = document.getElementById("selected-itemsxx");
+
+	    selectedItemsContainer.addEventListener("click", function (event) {
+	        if (event.target.classList.contains("remove-btnxx")) {
+	            const button = event.target.parentElement; // Get parent div
+	            let itemValue = button.getAttribute("data-value").trim(); // Trim spaces
+
+	            console.log("Removing:", itemValue); // Debugging
+
+	            // Fix: Normalize input values before filtering
+	            let updatedString = selectedValuesInputx.value
+	                .split("|") // Split by '|'
+	                .map(item => item.trim()) // Trim each item
+	                .filter(item => item !== itemValue) // Remove clicked item
+	                .join(" | "); // Join back with '|'
+
+	            console.log("Updated String:", updatedString); // Debugging output
+
+	            selectedValuesInputx.value = updatedString; // Update input field
+	            button.remove(); // Remove from DOM
+	        }
+	    });
+	});
+
+
+
+</script>
+<!---------------------------------Java-Script for Side-Bar Menu : Start------------------------------------->
+<script src="./sono_assets/sono_js/jquery_364.js"></script>
+<script defer src="./sono_assets/sono_js/bootstrap.bundle.min.js"></script>
+
+<script>     
+$(document).ready(function () {
+  
+  $('.sidebar-menu').mouseenter(function(){
+    $(this).children('.expand').addClass('turn');
+  });
+
+  $('.sidebar-menu').mouseleave(function(){
+    if ($(this).hasClass('open')) {
+    } else {
+      $(this).children('.expand').removeClass('turn');
+    }
+  });
+  
+  $('.sidebar-menu').click(function () {
+    var $this = $(this);
+    if ($this.hasClass('open')) {
+      $('.sidebar-menu').removeClass('open');
+      $('.sub-menu').stop(true).hide();
+      $('.expand').removeClass('turn');        
+      $this.removeClass('open');
+      $this.children('.expand').removeClass('turn');
+      $this.next().stop(true).hide();
+    }    
+    else {
+      $('.sidebar-menu').removeClass('open');
+      $('.sub-menu').stop(true).hide();
+      $('.expand').removeClass('turn');
+      
+      $this.addClass('open');
+      $this.children('.expand').addClass('turn');
+      $this.next().stop(true).show();
+      }
+  });
+});
+</script>
+<!---------------------------------Java-Script for Side-Bar Menu : End------------------------------------->

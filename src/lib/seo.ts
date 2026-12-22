@@ -99,14 +99,14 @@ export const pageMeta = {
     schemaType: 'CollectionPage',
   },
   testBooking: {
-    title: 'Test Booking | Sonoscan Hospital, Malda',
+    title: 'OPD Doctor Schedule & Booking | Sonoscan Hospital, Malda',
     description:
-      'Book pathology, radiology and diagnostic tests at Sonoscan. Home sample collection in Malda, Kolkata, Balurghat and Gangarampur.',
+      'View OPD doctor schedules at Sonoscan Hospital, Malda. Check timings by date and department, request a callback or book an advance consultation slot.',
     path: '/test-booking',
     keywords:
-      'diagnostic test booking Malda, pathology test Malda, home sample collection Malda, radiology Malda, blood test Malda',
-    image: '/assets/img/health/facilities-6.webp',
-    imageAlt: 'Laboratory team processing samples at Sonoscan Hospital',
+      'OPD doctor schedule Malda, doctor appointment Malda, OPD booking Malda, doctor callback Malda, Sonoscan OPD timings',
+    image: '/assets/img/departments/hero-general-medicine.jpg',
+    imageAlt: 'Doctor consulting a patient at Sonoscan Hospital, Malda',
     schemaType: 'WebPage',
   },
   career: {

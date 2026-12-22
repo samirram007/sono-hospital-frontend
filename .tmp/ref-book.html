@@ -1,0 +1,978 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<link rel="icon" type="image/png" href="favicon.png">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>SONOSCAN || ADVANCE DOCTOR BOOKING</title>
+	<!--===================================PWA Code 230123_RM===============================================-->
+	<link rel="manifest" href="/manifest.json">
+	<link rel="icon" href="favicon.ico" type="image/x-icon" />
+	<link rel="apple-touch-icon" href="favicon.png">
+	<meta name="theme-color" content="white"/>
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<meta name="apple-mobile-web-app-status-bar-style" content="black">
+	<meta name="apple-mobile-web-app-title" content="SONOSCAN || ADVANCE DOCTOR BOOKING">
+	<meta name="msapplication-TileImage" content="favicon.png">
+	<meta name="msapplication-TileColor" content="#FFFFFF">
+	<!--===============================================================================================-->
+	<!-- Google Font: Source Sans Pro -->
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback">
+	<!-- Font Awesome -->
+	<link rel="stylesheet" href="plugins/fontawesome-free/css/all.min.css">
+	<!-- DataTables -->
+	<link rel="stylesheet" href="plugins/datatables-bs4/css/dataTables.bootstrap4.min.css">
+	<link rel="stylesheet" href="plugins/datatables-responsive/css/responsive.bootstrap4.min.css">
+	<link rel="stylesheet" href="plugins/datatables-buttons/css/buttons.bootstrap4.min.css">
+	<!-- Theme style -->
+	<link rel="stylesheet" href="dist/css/adminlte.min.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jquery-confirm/3.3.2/jquery-confirm.min.css">
+	<style>
+		@charset "UTF-8";
+		/*font Variables*/
+		/*Color Variables*/
+		@import url("https://fonts.googleapis.com/css?family=Roboto:300i,400,400i,500,700,900");
+		body {
+			background-color: #ddd;
+			color: #888;
+			font: 80% 'Helvetica Neue', Helvetica, Arial, sans-serif;
+		}
+
+		/*Container*/
+		.container {
+			height: 100vh;
+		}
+		.box {
+			background: #fff;
+			margin: 20px;
+		}
+
+		/*==================================================
+		* shadow 1
+		* ===============================================*/
+		.shadow1 {
+			margin-top: 5px;
+			-webkit-box-shadow: 0 10px 6px -6px #555;
+			-moz-box-shadow: 0 10px 6px -6px #555;
+			box-shadow: 0 10px 6px -6px #555;
+		}
+		
+		button {
+			width: 100px;
+			padding: 5px;
+			font-size: 20px;
+			font-weight: 400;
+			cursor: pointer;
+			border: none;
+		}
+		.nineteen {
+			border-radius: 4px;
+			background: linear-gradient(to right, #67b26b, #4ca2cb);
+			color: #fff;
+			padding: 5px 0;
+			text-transform: uppercase;
+			font-weight: 600;
+			font-size: 15px;
+		}
+
+		.nineteen span {
+			position: relative;
+			transition: 400ms;
+		}
+
+		.nineteen span::after {
+			content: '\00bb';
+			position: absolute;
+			opacity: 0;
+			top: 0;
+			right: -15px;
+			transition: 500ms;
+		}
+
+		.nineteen:hover span {
+			padding-right: 10px;
+		}
+
+		.nineteen:hover span::after {
+			opacity: 1;
+			right: 0;
+		}
+		
+		.field {
+			display: flex;
+			position: realtive;
+			flex-direction: row;
+			-moz-box-shadow: 0px 0px 2px 0px rgba(0,0,0,0.2);
+			-webkit-box-shadow: 0px 0px 2px 0px rgba(0,0,0,0.2);
+			box-shadow: 0px 0px 2px 0px rgba(0,0,0,0.2);
+		}
+
+		.field>button {
+			background-color: #819090;
+			color: #fff;
+			border: none;
+			font-size: 10px;
+		}
+		
+		.swal2-title {
+			font-size: 1em !important;
+		}
+		
+
+		/* STYLE 6
+		----------------------------- */
+		.six h1 {
+			text-align: center;
+			color: #222;
+			font-size: 30px;
+			font-weight: 400;
+			text-transform: uppercase;
+			word-spacing: 1px;
+			letter-spacing: 2px;
+			color: #c50000;
+		}
+		.six h1 span {
+			line-height: 2em;
+			padding-bottom: 15px;
+			text-transform: none;
+			font-size: .7em;
+			font-weight: normal;
+			font-style: italic;
+			font-family: "Playfair Display","Bookman",serif;
+			color: #999;
+			letter-spacing: -0.005em;
+			word-spacing: 1px;
+			letter-spacing: none;
+		}
+		.six h1:after, .six h1:before {
+			position: absolute;
+			left: 0;
+			bottom: 0;
+			width: 45px;
+			height: 4px;
+			content: "";
+			right: 45px;
+			margin: auto;
+			background-color: #ccc;
+		}
+		.six h1:before {
+			background-color: #d78b8b;
+			left: 45px;
+			width: 90px;
+		}
+		
+
+		.eleven h1 {
+			font-size: 30px;
+			text-align: center;
+			line-height: 1.5em;
+			padding-bottom: 30px;
+			font-family: "Playfair Display", serif;
+			text-transform: uppercase;
+			letter-spacing: 2px;
+			color: #111;
+		}
+
+
+		.eleven h1:before {
+			position: absolute;
+			left: 0;
+			bottom: 20px;
+			width: 60%;
+			left: 50%;
+			margin-left: -30%;
+			height: 1px;
+			content: "";
+			background-color: #777;
+			z-index: 4;
+		}
+		.eleven h1:after {
+			position: absolute;
+			width: 40px;
+			height: 40px;
+			left: 50%;
+			margin-left: -20px;
+			bottom: 0px;
+			content: '\00a7';
+			font-size: 30px;
+			line-height: 40px;
+			color: #003297;
+			font-weight: 400;
+			z-index: 5;
+			display: block;
+			background-color: #f8f8f8;
+		}
+	</style>
+	
+</head>
+<body>
+	<div class="wrapper" style="height: 100vh !important;">
+		<section id="wrapper">
+			<div class="container">
+				<div class="row box shadow1">
+					<div class="col-md-12">
+						<div style="text-align: center;padding: 10px;">
+							<a href="https://www.sonoscanhealthcare.com/" style="text-align: center;">
+							<img src="dist/img/sono.png" alt="" alt="sonoscanLogo" height="80">
+							</a>
+						</div>
+					</div>
+				</div>
+				<div class="row box shadow1" style="padding: 10px;">
+					<!-- left column -->
+					<div class="col-md-12">
+						<a href="index.php" title="Back"><i class="fa fa-arrow-left" style="float: left;"></i></a>
+						<div class="eleven">
+							<h1 align="center" style="color: #003297;font-size: 15px;font-weight: bold;">Book your consultation with</br>Dr. </h1>
+						</div>
+					</div><!-- end of col-md-12 -->
+					<!-- left column -->
+					<div class="col-md-12">
+							<table width="100%">
+								<tr>
+									<td style="color: #000;">Select Time Slot</td>
+								</tr>
+								<tr>
+									<td>
+										<form name="docForm" id="docForm">
+										<input type="hidden" name="txtSDoctor" id="txtSDoctor" value="">
+										<input type="hidden" name="txtSWeek" id="txtSWeek" value="Thursday">
+										<input type="hidden" name="txtOtp" id="txtOtp" value="">
+										<select class="form-control" name="txtSelectDate" id="txtSelectDate">
+																					</select>
+
+										</form>
+									</td>
+								</tr>
+								<tr class="mInput">
+									<td style="color: #000;">Enter Patient's Mobile Number</td>
+								</tr>
+								<tr class="mInput">
+									<td>
+										<div class="field" id="searchform">
+											<input type="tel" class="form-control data-mandatory" name="txtSrMobile" id="txtSrMobile" value="" pattern="[0-9]{10}" minlength="10" maxlength="10" oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..*?)\..*/g, '$1').replace(/^0[^.]/, '0');" class="patMobile">
+											<button class="nineteen" onClick="checkMob();"><span id="otpSendBtn">Send OTP</span></button>
+										</div>
+									</td>
+								</tr>
+								<tr class="totp" style="display: none;">
+									<td style="color: #000;">OTP</td>
+								</tr>
+								<tr class="totp" style="display: none;">
+									<td>
+										<input name="otp" id="otp" type="number" class="form-control data-mandatory" maxlength=4 >
+									</td>
+								</tr>
+								<tr align="center" id="verfMob" style="display: none;">
+									<td>
+										<div class="button-box">
+											<button class="nineteen" onClick="verifyMob();"><span>Submit</span></button>
+										</div>
+									</td>
+								</tr>
+							</table>
+						<form name="patForm" id="patForm">
+
+							<input type="hidden" name="txtBranch" id="txtBranch" value="">
+							<input type="hidden" name="txtCentre" id="txtCentre" value="Inhouse">
+							<table width="100%" id="patDet" style="display: none;">
+							<tr id="npheader" style="display: none;">
+								<td align="center" colspan="3"><h4 align="center" style="color: #003297;font-size: 13px;font-weight: bold;">New Patient</br>Enter patient's details</h4></td>
+							</tr>
+							<tr>
+								<td align="left" colspan="3" style="color: #000;">Name</td>
+							</tr>
+							<tr>
+								<td>
+									<input type="hidden" class="form-control" name="txtPaId" id="txtPaId" value="">
+																		<select class="form-control" name="txtPaTitle" id="txtPaTitle" onChange="getSex();">
+																			</select>
+								</td>
+								<td colspan="2">
+									<input type="text" class="form-control data-mandatory" name="txtPaName" id="txtPaName" value="" onChange="initCapName();">
+								</td>
+							</tr>
+							<tr>
+								<td align="left" colspan="3" style="color: #000;">Age</td>
+							</tr>
+							<tr>
+								<td>
+									<input type="number" class="form-control" name="txtPaAgeY" id="txtPaAgeY" value="" maxlength="2">
+								</td>
+								<td>
+									<input type="number" class="form-control" name="txtPaAgeM" id="txtPaAgeM" value="" maxlength="2">
+								</td>
+								<td>
+									<input type="number" class="form-control" name="txtPaAgeD" id="txtPaAgeD" value="" maxlength="2">
+								</td>
+							</tr>
+							<tr>
+								<td align="left" colspan="3" style="color: #000;">Sex</td>
+							</tr>
+							<tr>
+								<td>
+									<input class="" type="radio" name="txtPaSex" id="txtPaSexM" value="M" checked> Male
+								</td>
+								<td>
+									<input class="" type="radio" name="txtPaSex" id="txtPaSexF" value="F"> Female
+								</td>
+								<td>
+									<input class="" type="radio" name="txtPaSex" id="txtPaSexT" value="T"> Others
+								</td>
+							</tr>
+							<tr>
+								<td align="left" colspan="3" style="color: #000;">Religion</td>
+							</tr>
+							<tr>
+								<td colspan="3">
+																		<!--<label class="control-label" for="rg-from">Religion</label>-->
+									<select class="form-control" name="txtPaReligion" id="txtPaReligion">
+																			</select>
+								</td>
+							</tr>
+							<tr>
+								<td align="left" colspan="3" style="color: #000;">Mobile</td>
+							</tr>
+							<tr>
+								<td colspan="3">
+									<input type="tel" class="form-control data-mandatory" name="txtPaPhone" id="txtPaPhone" value="" pattern="[0-9]{10}" minlength="10" maxlength="10" oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..*?)\..*/g, '$1').replace(/^0[^.]/, '0');" class="patMobile">
+								</td>
+							</tr>
+							<tr>
+								<td align="left" colspan="3" style="color: #000;">Phone</td>
+							</tr>
+							<tr>
+								<td colspan="3">
+									<input type="tel" class="form-control" name="txtPaPhone2" id="txtPaPhone2" value="" pattern="[0-9]{10}"  minlength="10" maxlength="10">
+								</td>
+							</tr>
+							<tr>
+								<td align="left" colspan="3" style="color: #000;">Address</td>
+							</tr>
+							<tr>
+								<td colspan="3">
+									<textarea class="form-control data-mandatory" name="txtPaAddress" id="txtPaAddress" rows="1"></textarea>
+								</td>
+							</tr>
+							<tr>
+								<td align="left" colspan="3" style="color: #000;">Landmark</td>
+							</tr>
+							<tr>
+								<td colspan="3">
+									<input type="text" class="form-control" name="txtPaLandmark" id="txtPaLandmark" value="">
+								</td>
+							</tr>
+							<tr>
+								<td align="left" colspan="3" style="color: #000;">Pin</td>
+							</tr>
+							<tr>
+								<td colspan="3">
+									<input type="text" class="form-control data-mandatory psAutoComplete" name="txtPaPin" id="txtPaPin" value="">
+								</td>
+							</tr>
+							<tr>
+								<td align="left" colspan="3" style="color: #000;">District</td>
+							</tr>
+							<tr>
+								<td colspan="3">
+									<input type="search" class="form-control data-mandatory distAutoComplete" name="txtPaDistrict" id="txtPaDistrict" value="" autocomplete="off" onChange="getAddress();">
+								</td>
+							</tr>
+							<tr>
+								<td align="left" colspan="3" style="color: #000;">State</td>
+							</tr>
+							<tr>
+								<td colspan="3">
+									<input type="text" class="form-control data-mandatory stateAutoComplete" name="txtPaState" id="txtPaState" onChange="getAddress();" value="">
+								</td>
+							</tr>
+							<tr>
+								<td align="left" colspan="3" style="color: #000;">Country</td>
+							</tr>
+							<tr>
+								<td colspan="3">
+									<input type="text" class="form-control data-mandatory countryAutoComplete" name="txtPaCountry" id="txtPaCountry" onChange="getAddress();" value="">
+								</td>
+							</tr>
+							<tr>
+								<td colspan="3" align="center">
+									<div class="button-box">
+										<!--<button class="nineteen" onClick="doctorBooking();"><span>Confirm</span></button>-->
+										<input style="padding: 10px;border: 0;" type="button" class="nineteen" onClick="doctorBooking();" name="confirmBtn" id="confirmBtn" value="Submit">
+									</div>
+								</td>
+							</tr>
+						</table>
+						</form>
+					</div>
+				</div>
+			</div>
+		</section>
+	<!-- Modal -->
+	<div class="modal fade" id="modalBox" role="dialog">
+		<div class="modal-dialog">
+
+			<!-- Modal content-->
+			<div class="modal-content">
+				<!--<div class="modal-header">
+					<h4 class="modal-title" align="center" id="modal-title" style="text-decoration-line: underline;font-size: 1rem;font-weight:bold;">&nbsp;</h4>
+					<button type="button" class="close" data-dismiss="modal" style="display: none;">&times;</button>
+
+				</div>-->
+				<div class="modal-body" id="modal-body">&nbsp;</div>
+			</div>
+
+		</div>
+	</div>
+	<!-- /.Modal -->
+	<!--<footer class="main-footer" style="margin: 0;">
+		<div class="float-right d-none d-sm-block">
+			Page loaded in 0.000128 seconds			<b>Version</b> 1.1.0
+		</div>
+		<strong>Copyright &copy; 2025 <a target="_blank" href="https://www.sonoscanhealthcare.com">SONOSCAN</a>.</strong> All rights reserved.
+	</footer>-->
+
+	</div><!-- ./wrapper -->
+</body>
+
+<!-- jQuery -->
+<script src="plugins/jquery/jquery.min.js"> </script>
+<!-- jQuery UI-->
+<script src="plugins/jquery-ui/jquery-ui.min.js"> </script>
+<link rel="stylesheet" href="plugins/jquery-ui/jquery-ui.min.css">
+<!-- Bootstrap 4 -->
+<script src="plugins/bootstrap/js/bootstrap.bundle.min.js"> </script>
+<!-- DataTables  & Plugins -->
+<script src="plugins/datatables/jquery.dataTables.min.js"> </script>
+<script src="plugins/datatables-bs4/js/dataTables.bootstrap4.min.js"> </script>
+<script src="plugins/datatables-responsive/js/dataTables.responsive.min.js"> </script>
+<script src="plugins/datatables-responsive/js/responsive.bootstrap4.min.js"> </script>
+<script src="plugins/datatables-buttons/js/dataTables.buttons.min.js"> </script>
+<script src="plugins/datatables-buttons/js/buttons.bootstrap4.min.js"> </script>
+<script src="plugins/jszip/jszip.min.js"> </script>
+<script src="plugins/pdfmake/pdfmake.min.js"> </script>
+<script src="plugins/pdfmake/vfs_fonts.js"> </script>
+<script src="plugins/datatables-buttons/js/buttons.html5.min.js"> </script>
+<script src="plugins/datatables-buttons/js/buttons.print.min.js"> </script>
+<script src="plugins/datatables-buttons/js/buttons.colVis.min.js"> </script>
+<!-- AdminLTE App -->
+<script src="dist/js/adminlte.min.js"> </script>
+<!-- AdminLTE for demo purposes -->
+<script src="dist/js/demo.js"> </script>
+
+
+<!-- jQuery UI -->
+<link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/themes/smoothness/jquery-ui.css">
+<script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"> </script>
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"> </script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+<style>
+	.modal-header {
+		display: inline;
+	}
+	.ui-widget {
+		font-size: 0.8em;
+		width: min-content;
+		max-height: 250px;
+		overflow: scroll;
+	}
+	.show-read-more .more-text{
+		display: none;
+	}
+	.show-read-more {
+		word-break: break-all;
+	}
+</style>
+<script>
+		/*
+	  IMPORTANT: in production you shouldn't hardcode the key in client-side JS.
+	  This is only for demo / internal trusted usage.
+	*/
+	const SECRET_KEY = "sonoscanHealthcare"; // keep secret in production!
+
+	function encryptMessage(plainText) {
+	  // derive 32-byte key (same method must be used in PHP)
+	  const key = CryptoJS.SHA256(SECRET_KEY);
+	  const iv = CryptoJS.lib.WordArray.random(16);
+
+	  const encrypted = CryptoJS.AES.encrypt(
+	    plainText,
+	    key,
+	    { iv: iv, mode: CryptoJS.mode.CBC, padding: CryptoJS.pad.Pkcs7 }
+	  );
+
+	  // Combine IV + ciphertext and Base64 encode — PHP will decode and split iv (first 16 bytes)
+	  const combined = iv.concat(encrypted.ciphertext);
+	  return CryptoJS.enc.Base64.stringify(combined);
+	}
+	
+
+	function checkMob()
+	{
+		var mob = document.getElementById('txtSrMobile').value;
+		var dr  = document.getElementById('txtSDoctor').value;
+		var dt  = document.getElementById('txtSelectDate').value;
+		var strArray = dt.split("--");
+		$.ajax({
+			url: "checkBook.php",
+			type: "POST",
+			data:  {
+				'mob' : mob,
+				'dr'  : dr,
+				'dt'  : dt
+			},
+			success: function(data) {
+				if(data.trim()=='Y'){
+					// generate 4-digit OTP
+				  const otp = Math.floor(1000 + Math.random() * 9000);
+
+				  // store SHA-256 hash of OTP in hidden field
+				  const otpHash = CryptoJS.SHA256(String(otp)).toString();
+				  const txtOtp = document.getElementById("txtOtp");
+				  if (txtOtp) {
+				    txtOtp.value = otpHash;
+				  }
+
+				  // get mobile number
+				  var mob = document.getElementById('txtSrMobile').value;
+
+				  if (mob.length === 10) {
+				    const payload = `${otp}~${mob}`;
+				    const encrypted = encryptMessage(payload);
+
+				    $.ajax({
+				      url: "sendSms.php",
+			    	  method: "POST",
+			    	  data: { msg: encrypted },
+				      success: function (data) {
+						$('.totp').show();
+						$('#otpSendBtn').html('Resend OTP');
+						$('#chkMob').hide();
+						$('#verfMob').show();
+				      },
+				      error: function (xhr, status, err) {
+				        console.error("SMS API error:", err);
+				        Swal.fire("Failed to send OTP. Try again!");
+				      }
+				    });
+				  } else {
+				    Swal.fire("Please enter mobile number properly!");
+				  }
+				}else{
+					Swal.fire({
+						title: "Are you sure?",
+						text: "You already have a booking on "+strArray[0],
+						icon: "warning",
+						showCancelButton: true,
+						confirmButtonColor: "#3085d6",
+						cancelButtonColor: "#d33",
+						confirmButtonText: "Book"
+					}).then((result) => {
+						if (result.isConfirmed) {
+							var otp = Math.floor(1000 + Math.random() * 9000);
+							document.getElementById('txtOtp').value = otp;
+							if (mob.length=='10') {
+								$.ajax({
+									url: "sendSms.php?msg="+otp+"~"+mob,
+									type: "POST",
+									data:  {},
+									success: function(data) {
+										$('.totp').show();
+										$('#otpSendBtn').html('Resend OTP');
+										$('#chkMob').hide();
+										$('#verfMob').show();
+									}
+								});
+							} else {
+								Swal.fire("Please enter mobile number properly!");
+							}
+						}
+					});
+				}
+			}
+		});	
+	}
+	
+	
+    function verifyMob()
+	{
+		var otp = document.getElementById('txtOtp').value;
+		var otpxy = document.getElementById('otp').value;
+		var otpx = CryptoJS.SHA256(otpxy).toString();
+		var mobile_ = document.getElementById('txtSrMobile').value;
+		if (otp==otpx) {
+			
+			$.ajax({
+				url: "patient_det.php",
+				type: 'post',
+				data: {
+					'mobile': mobile_,
+					'branch': ''
+				},
+				success: function( data ) {
+					
+					if (data.trim()=='FAILURE') {
+						$('#patDet').show();
+						$('.mInput').hide();
+						$('.totp').hide();
+						$('#verfMob').hide();
+						$('#npheader').show();
+					}else{
+						// Add response in Modal body
+						$('.modal-body').html(data);
+
+						// Display Modal
+						$('#modalBox').modal('show');
+						//$('.modal-title').html('Patient Details');
+					}
+				},
+				error: function (jqXHR, textStatus, errorThrown) {
+					console.log(textStatus, errorThrown);
+				}
+			});
+			
+			
+			
+			//let elements = document.getElementsByClassName("step3");
+			//for (let i = 0; i < elements.length; i++) {
+			//    elements[i].classList.remove("hidden");
+			//}
+			//document.getElementById('mobileno').value=mobile_;
+        	//$('#txtSrMobile').hide();
+        	//$('#otpSendBtn').hide();
+			//$('#otp').hide();
+			//$('#otpVerifyBtn').hide();
+		}else{
+			Swal.fire("Please enter valid otp!");
+		}
+	}
+
+	// ----------------------------------------------
+
+	// doctor booking function
+	function doctorBooking()
+	{
+		var ptNm = document.getElementById('txtPaName').value;
+		var dr   = document.getElementById('txtSDoctor').value;
+		var dt   = document.getElementById('txtSelectDate').value;
+		var wk  = document.getElementById('txtSWeek').value;
+		var strArray = dt.split("--");
+		Swal.fire({
+			title: "<h3 style='color:#003297;'><b>CONFIRM!</b></h3>",
+			html: "Consultation of <b>"+ptNm+"</b> with <b>Dr. "+dr+"</b> on <b>"+strArray[0]+", "+wk+"</b>",
+			icon: "warning",
+			showCancelButton: true,
+			confirmButtonColor: "#3085d6",
+			cancelButtonColor: "#d33",
+			confirmButtonText: "Yes"
+		}).then((result) => {
+			if (result.isConfirmed) {
+					var valid = true;
+					var errorT = '0';
+					var txtPatName = document.getElementById('txtPaName').value;
+					var txtPatSex = document.getElementsByClassName('txtPaSex').value;
+					var txtPatAgeY = document.getElementById('txtPaAgeY').value;
+					var txtPatAgeM = document.getElementById('txtPaAgeM').value;
+					var txtPatAgeD = document.getElementById('txtPaAgeD').value;
+					var txtPatMobile = document.getElementById('txtPaPhone').value;
+					var txtPatPhone = document.getElementById('txtPaPhone2').value;
+					var txtReligion = document.getElementById('txtPaReligion').value;
+					var txtPatAddress = document.getElementById('txtPaAddress').value;
+					var txtPatDistrict = document.getElementById('txtPaDistrict').value;
+
+					$(".data-mandatory").each(function() {
+						console.log(this.value);
+						//add only if the value is number
+						if (this.value=='') {
+							//totAmt =parseFloat(totAmt)+parseFloat(this.value);
+							this.style.borderColor = "red";
+							this.scrollIntoView();
+							this.style.WebkitAnimation = "shake .5s";
+							this.style.animation = "shake .5s";
+							console.log(this.placeholder);
+							
+						} else {
+							console.log('K');
+							this.style.borderColor = "#d8e1e7";
+						}
+					});
+
+					if ((txtPatAgeY=='' || txtPatAgeY==0) && (txtPatAgeM=='' || txtPatAgeM==0) && (txtPatAgeD=='' || txtPatAgeD==0)) {
+						document.getElementById("txtPaAgeY").style.borderColor = "red";
+						document.getElementById("txtPaAgeM").style.borderColor = "red";
+						document.getElementById("txtPaAgeD").style.borderColor = "red";
+					} else {
+						document.getElementById("txtPaAgeY").style.borderColor = "#d8e1e7";
+						document.getElementById("txtPaAgeM").style.borderColor = "#d8e1e7";
+						document.getElementById("txtPaAgeD").style.borderColor = "#d8e1e7";
+					}
+
+					if (txtPatName=='' || txtPatSex=='' || txtPatMobile=='' || txtReligion=='' || txtPatAddress=='' || txtPatDistrict=='' || (txtPatAgeY=='' && txtPatAgeM=='' && txtPatAgeD=='')) {
+						Swal.fire("Please write patient's details properly.");
+						valid = false;
+						errorT = 1;
+					} else {
+						//$('#loadingSaveBtn').show();
+						if (errorT!='1') {
+							$('#loadingSaveBtn').show();
+							// AJAX request
+							$.ajax({
+								url: 'doctorBooking.php',
+								type: 'post',
+								data: $('#patForm,#docForm').serialize(),
+								success: function(data) {
+									$('#loadingSaveBtn').hide();
+									var datax = data.trim();
+									var str = datax.split("@");
+									var billN = str[1].split("/");
+									var billNo = billN[0]+'/'+billN[1].substring(0, 4);
+									let x = Math.floor((Math.random() * 10000000000) + 1);
+									var billNoxx = billN[0]+'_'+billN[1].substring(0, 4)+'_'+x;
+									if (str[0]=='SUCCESS') {
+										Swal.fire({
+											title: "Your Temporary Reg. No. is "+billNo+" for appointment with "+str[3]+" on "+str[4]+", "+str[5]+". Please pay to confirm your booking.",
+											showCancelButton: true,
+											confirmButtonText: "Pay"
+										}).then((result) => {
+											/* Read more about isConfirmed, isDenied below */
+											if (result.isConfirmed) {
+												var txtBranch = document.getElementById('txtBranch').value;
+												if (txtBranch=='Kolkata') {
+													window.open('https://sonoscanhealthcare.net/hdfc_api/php-kit/initiatePayment.php?txnAmount='+str[2]+'&vid=2K'+billNoxx, '_blank', 'location=yes,height=570,width=520,scrollbars=yes,status=yes');
+													window.location = 'index.php';
+												}else if(txtBranch=='Malda'){
+													window.open('https://sonoscanhealthcare.net/hdfc_api_M/php-kit/initiatePayment.php?txnAmount='+str[2]+'&vid=2M'+billNoxx, '_blank', 'location=yes,height=570,width=520,scrollbars=yes,status=yes');
+													window.location = 'index.php';
+												}else if (txtBranch=='Balurghat') {
+													window.open('https://sonoscanhealthcare.net/hdfc_api_B/php-kit/initiatePayment.php?txnAmount='+str[2]+'&vid=2B'+billNoxx, '_blank', 'location=yes,height=570,width=520,scrollbars=yes,status=yes');
+													window.location = 'index.php';
+												}else if (txtBranch=='Gangarampur') {
+													window.open('https://sonoscanhealthcare.net/hdfc_api_G/php-kit/initiatePayment.php?txnAmount='+str[2]+'&vid=2G'+billNoxx, '_blank', 'location=yes,height=570,width=520,scrollbars=yes,status=yes');
+													window.location = 'https://www.sonoscanhealthcare.net/sono/index.php';
+												}
+											} else {
+												window.location = 'https://www.sonoscanhealthcare.net/sono/index.php';
+											}
+										});
+									}
+								}
+							});
+							//document.forms['addPatientFrm'].submit();
+						}
+					}// if(errorT!='1')
+			}
+		});
+	}
+	// ------------------------------------------------------------------------
+	function getSex()
+	{
+		var title_ = document.getElementById('txtPaTitle').value;
+		$.ajax({
+			url: "get_sex.php",
+			type: "POST",
+			data:  {'title': title_},
+			success: function(data) {
+				var str=data.trim();
+				document.getElementById('txtPaSex'+str).checked = true;
+			}
+		});
+	}
+	// ------------------------------------------------------------------------
+	function getAddress()
+	{
+	/*var pin_     = document.getElementById('txtPaPin').value;
+	var dist_    = document.getElementById('txtPaDistrict').value;
+	var state_   = document.getElementById('txtPaState').value;
+	var country_ = document.getElementById('txtPaCountry').value;
+	$.ajax({
+	url: "get_address.php",
+	type: "POST",
+	data:  {'txtPaPin': pin_,'txtPaDistrict': dist_,'txtPaState': state_,'txtPaCountry':country_},
+	success: function(data) {
+	// Add response in Modal body
+	$('.modal-body').html(data);
+
+	// Display Modal
+	$('#modalBox').modal('show');
+	//$('.modal-title').html('');
+	}
+	});*/
+	}
+
+	// ------------------------------------------------------------------------
+	// onchange of name
+	// function to define initcap
+	function initCapName()
+	{
+		var mySentence = document.getElementById('txtPaName').value;
+
+		mySentence = mySentence.trim();
+		const words = mySentence.split(" ");
+
+		var newSentence = '';
+		for (let i = 0; i < words.length; i++) {
+			words[i] = words[i][0].toUpperCase() + words[i].substr(1);
+			newSentence = newSentence+words[i]+' ';
+		}
+		let result = newSentence.trim();
+		document.getElementById('txtPaName').value=result;
+	}
+	// ------------------------------------------------------------------------
+
+
+	$(document).ready(function() {
+
+		// ------------------------------------------------------------------------
+		// address autocomplete
+		// Single Select
+		$( ".stateAutoComplete" ).autocomplete({
+
+			source: function( request, response ) {
+				// Fetch data
+				$.ajax({
+					url: "stateAutocomplete.php",
+					type: "post",
+					dataType: "json",
+					minLength: 2,
+					delay: 3000,
+					data: {
+						txtPatSTATE: request.term,
+						branch: document.getElementById('txtBranch').value,
+						centre: document.getElementById('txtCentre').value
+					},
+					success: function( data ) {
+						response( data );
+					}
+				});
+			},
+			select: function (event, ui) {
+				$('.psAutoComplete').click();
+				$('.psAutoComplete').val(ui.item.ps);
+				$('.stateAutoComplete').click();
+				$('.stateAutoComplete').val(ui.item.state);
+				$('.countryAutoComplete').click();
+				$('.countryAutoComplete').val(ui.item.country);
+				$('.distAutoComplete').click();
+				$('.distAutoComplete').html(ui.item.dist);
+			},
+			focus: function(event, ui) {
+
+			},
+		});
+		// ------------------------------------------------------------------------
+
+
+		// ------------------------------------------------------------------------
+		// address autocomplete
+		// Single Select
+		$( ".psAutoComplete" ).autocomplete({
+
+			source: function( request, response ) {
+				// Fetch data
+				$.ajax({
+					url: "psAutocomplete.php",
+					type: "post",
+					dataType: "json",
+					minLength: 2,
+					delay: 3000,
+					data: {
+						txtPatPS: request.term,
+						branch: document.getElementById('txtBranch').value,
+						centre: document.getElementById('txtCentre').value
+					},
+					success: function( data ) {
+						response( data );
+					}
+				});
+			},
+			select: function (event, ui) {
+				$('.psAutoComplete').focus();
+				$('.psAutoComplete').val(ui.item.ps);
+				$('.stateAutoComplete').focus();
+				$('.stateAutoComplete').val(ui.item.state);
+				$('.countryAutoComplete').focus();
+				$('.countryAutoComplete').val(ui.item.country);
+				$('.distAutoComplete').focus();
+				$('.distAutoComplete').val(ui.item.dist);
+			},
+			focus: function(event, ui) {
+
+			},
+		});
+		// ------------------------------------------------------------------------
+
+		// ------------------------------------------------------------------------
+		// address autocomplete
+		// Single Select
+		$( ".distAutoComplete" ).autocomplete({
+
+			source: function( request, response ) {
+				// Fetch data
+				$.ajax({
+					url: "distAutocomplete.php",
+					type: "post",
+					dataType: "json",
+					minLength: 2,
+					delay: 3000,
+					data: {
+						txtPatDIST: request.term,
+						branch: document.getElementById('txtBranch').value,
+						centre: document.getElementById('txtCentre').value
+					},
+					success: function( data ) {
+						response( data );
+					}
+				});
+			},
+			select: function (event, ui) {
+				$('.stateAutoComplete').focus();
+				$('.stateAutoComplete').val(ui.item.state);
+				$('.countryAutoComplete').focus();
+				$('.countryAutoComplete').val(ui.item.country);
+				$('.distAutoComplete').focus();
+				$('.distAutoComplete').val(ui.item.dist);
+			},
+			focus: function(event, ui) {
+
+			},
+		});
+		// ------------------------------------------------------------------------
+
+		// ------------------------------------------------------------------------
+		// address autocomplete
+		// Single Select
+		$( ".countryAutoComplete" ).autocomplete({
+
+			source: function( request, response ) {
+				// Fetch data
+				$.ajax({
+					url: "countryAutocomplete.php",
+					type: "post",
+					dataType: "json",
+					minLength: 2,
+					delay: 3000,
+					data: {
+						txtPatCOUNTRY: request.term,
+						branch: document.getElementById('txtBranch').value,
+						centre: document.getElementById('txtCentre').value
+					},
+					success: function( data ) {
+						response( data );
+					}
+				});
+			},
+			select: function (event, ui) {
+				$('.countryAutoComplete').focus();
+				$('.countryAutoComplete').val(ui.item.country);
+			},
+			focus: function(event, ui) {
+
+			},
+		});
+		// ------------------------------------------------------------------------
+
+	})
+
+</script>

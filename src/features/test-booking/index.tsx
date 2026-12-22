@@ -1,118 +1,149 @@
-import { CalendarCheck, FlaskConical, House } from 'lucide-react'
+import { useState } from 'react'
+import { CalendarDays, Clock, Phone } from 'lucide-react'
 
 import { PageTitle } from '@/components/common/PageTitle'
 import { hospitalInfo } from '@/data/hospital'
-import { TestBookingForm } from '@/features/test-booking/components/TestBookingForm'
-import { cities, popularTests } from '@/features/test-booking/data/tests'
+import { DoctorScheduleExplorer } from '@/features/test-booking/components/DoctorScheduleExplorer'
+import { OpdBookingForm } from '@/features/test-booking/components/OpdBookingForm'
+import { OpdCallbackForm } from '@/features/test-booking/components/OpdCallbackForm'
+import '@/styles/opd-booking.css'
+
+type TabKey = 'schedule' | 'callback' | 'booking'
+
+const tabs: Array<{
+  key: TabKey
+  label: string
+  icon: typeof CalendarDays
+}> = [
+  { key: 'schedule', label: 'Doctor Schedule', icon: CalendarDays },
+  { key: 'callback', label: 'Request Callback', icon: Phone },
+  { key: 'booking', label: 'Book with OTP', icon: Clock },
+]
+
+function getInitialTab(): TabKey {
+  const tab = new URLSearchParams(window.location.search).get('tab')
+  return tab === 'callback' || tab === 'booking' ? tab : 'schedule'
+}
 
 export default function TestBookingPage() {
+  const [activeTab, setActiveTab] = useState<TabKey>(getInitialTab)
+  const [selection, setSelection] = useState({ doctorId: '', date: '' })
+
+  const openCallback = (doctorId: string, date: string) => {
+    setSelection({ doctorId, date })
+    setActiveTab('callback')
+  }
+
+  const openBooking = (doctorId: string, date: string) => {
+    setSelection({ doctorId, date })
+    setActiveTab('booking')
+  }
+
   return (
     <main className="main">
       <PageTitle
-        heading="Test Booking"
+        heading="OPD Doctor Schedule & Booking"
         current="Test Booking"
-        backgroundImage="/assets/img/health/facilities-6.webp"
+        description="View OPD doctor schedules by date and department, request a callback or book an advance consultation slot."
+        backgroundImage="/assets/img/departments/hero-general-medicine.jpg"
       />
 
-      <section id="test-booking" className="appointmnet section">
-        <div className="container" data-aos="fade-up" data-aos-delay="100">
-          <div className="flex flex-wrap -mx-3">
-            <div className="px-3 w-full lg:w-2/3 lg:mx-auto">
-              <div className="booking-wrapper">
-                <div
-                  className="booking-header text-center"
-                  data-aos="fade-up"
-                  data-aos-delay="200"
-                >
-                  <h2>Book a Diagnostic Test</h2>
-                  <p>
-                    Book pathology, radiology and other diagnostic tests at
-                    Sonoscan. Choose home collection in {cities.join(', ')}, or
-                    visit the laboratory. Our team will call you to confirm the
-                    date and the price.
-                  </p>
-                </div>
+      <section id="opd-booking" className="opd-page section">
+        <div className="opd-page-decor" aria-hidden="true">
+          <span className="opd-page-orb opd-page-orb-1" />
+          <span className="opd-page-orb opd-page-orb-2" />
+        </div>
 
-                <div
-                  className="booking-steps"
-                  data-aos="fade-up"
-                  data-aos-delay="300"
-                >
-                  <div className="step">
-                    <div className="step-icon">
-                      <i>
-                        <FlaskConical
-                          className="h-[1em] w-[1em]"
-                          strokeWidth={1.8}
-                          aria-hidden="true"
-                        />
-                      </i>
-                    </div>
-                    <div className="step-content">
-                      <h4>Select Your Test</h4>
-                      <p>Choose a test or package from the list</p>
-                    </div>
-                  </div>
-                  <div className="step">
-                    <div className="step-icon">
-                      <i>
-                        <CalendarCheck
-                          className="h-[1em] w-[1em]"
-                          strokeWidth={1.8}
-                          aria-hidden="true"
-                        />
-                      </i>
-                    </div>
-                    <div className="step-content">
-                      <h4>Schedule Collection</h4>
-                      <p>Pick a date and a time that suits you</p>
-                    </div>
-                  </div>
-                  <div className="step">
-                    <div className="step-icon">
-                      <i>
-                        <House
-                          className="h-[1em] w-[1em]"
-                          strokeWidth={1.8}
-                          aria-hidden="true"
-                        />
-                      </i>
-                    </div>
-                    <div className="step-content">
-                      <h4>Lab Visit or Home</h4>
-                      <p>Visit the laboratory or request home collection</p>
-                    </div>
-                  </div>
-                </div>
+        <div className="container">
+          <div className="opd-page-header" data-aos="fade-up">
+            <span className="opd-page-eyebrow">OPD Appointments</span>
+            <h2>Plan your visit with our OPD team</h2>
+            <p>
+              Check doctor schedules by date and department, request a callback
+              or book a consultation slot with OTP.
+            </p>
+          </div>
 
-                <div
-                  className="appointment-form"
-                  data-aos="fade-up"
-                  data-aos-delay="400"
+          <div
+            className="opd-tabs"
+            role="tablist"
+            aria-label="OPD booking options"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            {tabs.map((tab) => {
+              const Icon = tab.icon
+              const selected = activeTab === tab.key
+              return (
+                <button
+                  key={tab.key}
+                  id={`opd-tab-${tab.key}`}
+                  type="button"
+                  role="tab"
+                  aria-selected={selected}
+                  aria-controls="opd-tab-panel"
+                  className={`opd-tab${selected ? ' active' : ''}`}
+                  onClick={() => setActiveTab(tab.key)}
                 >
-                  <TestBookingForm />
-                </div>
+                  <Icon
+                    className="h-[1em] w-[1em]"
+                    strokeWidth={1.8}
+                    aria-hidden="true"
+                  />
+                  {tab.label}
+                </button>
+              )
+            })}
+          </div>
 
-                <div
-                  className="emergency-info"
-                  data-aos="fade-up"
-                  data-aos-delay="500"
-                >
-                  <p>
-                    Popular tests:{' '}
-                    {popularTests.map((test) => test.name).join(', ')}.
-                  </p>
-                  <p>
-                    For help with a booking, call{' '}
-                    <strong>{hospitalInfo.phone}</strong> or email{' '}
-                    <a href={`mailto:${hospitalInfo.email}`}>
-                      {hospitalInfo.email}
-                    </a>
-                    .
-                  </p>
-                </div>
-              </div>
+          <div
+            id="opd-tab-panel"
+            className={`opd-panel${
+              activeTab === 'schedule' ? ' opd-panel--schedule' : ' opd-panel--form'
+            }`}
+            role="tabpanel"
+            aria-labelledby={`opd-tab-${activeTab}`}
+            data-aos="fade-up"
+            data-aos-delay="150"
+          >
+            {activeTab === 'schedule' && (
+              <DoctorScheduleExplorer
+                onRequestCallback={openCallback}
+                onBookSlot={openBooking}
+              />
+            )}
+            {activeTab === 'callback' && (
+              <OpdCallbackForm
+                key={`callback-${selection.doctorId}-${selection.date}`}
+                initialDoctorId={selection.doctorId}
+                initialDate={selection.date}
+              />
+            )}
+            {activeTab === 'booking' && (
+              <OpdBookingForm
+                key={`booking-${selection.doctorId}-${selection.date}`}
+                initialDoctorId={selection.doctorId}
+                initialDate={selection.date}
+              />
+            )}
+          </div>
+
+          <div className="opd-help-strip" data-aos="fade-up">
+            <div>
+              <strong>Need help with an OPD booking?</strong>
+              <span>
+                Call our help desk at {hospitalInfo.phone} or{' '}
+                {hospitalInfo.phoneAlt}.
+              </span>
             </div>
+            <a href={hospitalInfo.phoneHref} className="opd-help-call">
+              <Phone
+                className="h-[1em] w-[1em]"
+                strokeWidth={1.8}
+                aria-hidden="true"
+              />
+              Call Now
+            </a>
           </div>
         </div>
       </section>

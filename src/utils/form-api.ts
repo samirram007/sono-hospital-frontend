@@ -27,6 +27,45 @@ export type TestBookingPayload = {
   message: string
 }
 
+export type OpdCallbackPayload = {
+  doctorId: string
+  doctorName: string
+  centre: string
+  firstName: string
+  lastName: string
+  gender: string
+  mobile: string
+  desiredDate: string
+  address: string
+  ageYears: string
+  ageMonths: string
+  ageDays: string
+}
+
+export type OpdBookingPayload = {
+  doctorId: string
+  doctorName: string
+  centre: string
+  date: string
+  slot: string
+  mobile: string
+  otp: string
+  title: string
+  patientName: string
+  ageYears: string
+  ageMonths: string
+  ageDays: string
+  gender: string
+  religion: string
+  phone: string
+  address: string
+  landmark: string
+  pin: string
+  district: string
+  state: string
+  country: string
+}
+
 export type FeedbackPayload = {
   name: string
   email: string
@@ -77,6 +116,7 @@ const careerEndpoint = import.meta.env.VITE_CAREER_ENDPOINT as
 const feedbackEndpoint = import.meta.env.VITE_FEEDBACK_ENDPOINT as
   | string
   | undefined
+const opdEndpoint = import.meta.env.VITE_OPD_ENDPOINT as string | undefined
 
 async function postJson(endpoint: string, payload: unknown) {
   const response = await fetch(endpoint, {
@@ -123,4 +163,18 @@ export async function submitFeedback(payload: FeedbackPayload) {
     throw new FormBackendUnavailableError()
   }
   await postJson(feedbackEndpoint, payload)
+}
+
+export async function submitOpdCallback(payload: OpdCallbackPayload) {
+  if (!opdEndpoint) {
+    throw new FormBackendUnavailableError()
+  }
+  await postJson(opdEndpoint, { requestType: 'callback', ...payload })
+}
+
+export async function submitOpdBooking(payload: OpdBookingPayload) {
+  if (!opdEndpoint) {
+    throw new FormBackendUnavailableError()
+  }
+  await postJson(opdEndpoint, { requestType: 'booking', ...payload })
 }
