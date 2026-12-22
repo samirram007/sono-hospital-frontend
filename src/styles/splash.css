@@ -49,6 +49,14 @@ body.splash-active {
   pointer-events: none;
 }
 
+.splash-bubbles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  overflow: hidden;
+}
+
 .splash-grid {
   position: absolute;
   inset: 0;
@@ -320,6 +328,101 @@ body.splash-active {
   }
 }
 
+@keyframes splash-progress {
+  from {
+    transform: scaleX(0);
+  }
+
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.bubble {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.9), rgba(147, 197, 253, 0.4) 60%, rgba(59, 130, 246, 0.2));
+  box-shadow: 
+    0 4px 20px rgba(59, 130, 246, 0.4),
+    0 0 40px rgba(147, 197, 253, 0.3),
+    inset 0 2px 4px rgba(255, 255, 255, 0.5),
+    inset 0 -2px 4px rgba(59, 130, 246, 0.3);
+  animation: bubble-float 8s ease-in-out infinite;
+  pointer-events: none;
+  transform-style: preserve-3d;
+  perspective: 1000px;
+}
+
+@keyframes bubble-float {
+  0%,
+  100% {
+    transform: translateY(0) translateX(0) rotateX(0deg) rotateY(0deg) scale(1);
+    opacity: var(--bubble-opacity, 0.6);
+  }
+  25% {
+    transform: translateY(-20px) translateX(15px) rotateX(5deg) rotateY(5deg) scale(1.02);
+  }
+  50% {
+    transform: translateY(-50px) translateX(30px) rotateX(10deg) rotateY(10deg) scale(1.05);
+    opacity: 0.3;
+  }
+  75% {
+    transform: translateY(-30px) translateX(20px) rotateX(5deg) rotateY(5deg) scale(1.02);
+  }
+}
+
+.bubble {
+  --bubble-opacity: 0.1;
+}
+
+.bubble.burst {
+  animation: bubble-burst 0.3s ease-out forwards !important;
+  pointer-events: none;
+}
+
+@keyframes bubble-burst {
+  0% {
+    transform: scale(1);
+    opacity: 0.8;
+    filter: brightness(1.5);
+  }
+  30% {
+    transform: scale(1.8);
+    opacity: 0.5;
+    filter: brightness(2);
+  }
+  100% {
+    transform: scale(2.5);
+    opacity: 0;
+    filter: blur(4px);
+  }
+}
+
+/* Burst particle ring */
+.bubble.burst::after {
+  content: '';
+  position: absolute;
+  inset: -20%;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.8) 0%,
+    rgba(147, 197, 253, 0.4) 40%,
+    transparent 70%
+  );
+  animation: burst-ring 0.3s ease-out forwards;
+}
+
+@keyframes burst-ring {
+  0% {
+    transform: scale(0.5);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
 .splash-footnote {
   position: absolute;
   bottom: 28px;
@@ -384,6 +487,8 @@ body.splash-active {
   .splash-orb,
   .splash-logo-glow,
   .splash-ring,
+  .splash-bubbles > *,
+  .bubble,
   .splash-logo,
   .splash-tagline,
   .splash-subtitle,

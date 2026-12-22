@@ -11,8 +11,8 @@ export function SplashScreen() {
   useEffect(() => {
     document.body.classList.add('splash-active')
 
-    const hideTimer = window.setTimeout(() => setPhase('hiding'), 2100)
-    const removeTimer = window.setTimeout(() => setPhase('hidden'), 2650)
+    const hideTimer = window.setTimeout(() => setPhase('hiding'), 3000)
+    const removeTimer = window.setTimeout(() => setPhase('hidden'), 3500)
 
     return () => {
       document.body.classList.remove('splash-active')
@@ -25,6 +25,51 @@ export function SplashScreen() {
     if (phase === 'hidden') return
     document.body.classList.add('splash-active')
     return () => document.body.classList.remove('splash-active')
+  }, [phase])
+
+  useEffect(() => {
+    const scene = document.querySelector('.splash-scene')
+    if (!scene) return
+    const count = 12
+    const bubbles = document.createElement('div')
+    bubbles.className = 'splash-bubbles'
+    bubbles.setAttribute('role', 'presentation')
+    bubbles.setAttribute('aria-hidden', 'true')
+    for (let i = 0; i < count; i++) {
+      const bubble = document.createElement('div')
+      bubble.className = 'bubble'
+      const size = Math.random() * 90 + 50
+      const left = Math.random() * 100
+      const top = Math.random() * 100
+      const duration = Math.random() * 12 + 8
+      const delay = Math.random() * 6
+      const opacity = Math.random() * 0.2 + 0.08
+      bubble.style.width = `${size}px`
+      bubble.style.height = `${size}px`
+      bubble.style.left = `${left}%`
+      bubble.style.top = `${top}%`
+      bubble.style.opacity = `${opacity}`
+      bubble.style.animation = `bubble-float ${duration}s ease-in-out infinite ${delay}s`
+      bubble.style.cursor = 'pointer'
+      bubble.style.pointerEvents = 'auto'
+      bubble.addEventListener('click', () => {
+        bubble.classList.add('burst')
+        setTimeout(() => bubble.remove(), 300)
+      })
+      bubble.addEventListener('touchstart', (e) => {
+        e.preventDefault()
+        bubble.classList.add('burst')
+        setTimeout(() => bubble.remove(), 300)
+      })
+      bubble.addEventListener('mousemove', () => {
+        if (bubble.classList.contains('burst')) return
+        bubble.classList.add('burst')
+        setTimeout(() => bubble.remove(), 300)
+      })
+      bubbles.appendChild(bubble)
+    }
+    scene.appendChild(bubbles)
+    return () => bubbles.remove()
   }, [phase])
 
   if (phase === 'hidden') return null
@@ -41,6 +86,7 @@ export function SplashScreen() {
         <span className="splash-orb splash-orb-1" />
         <span className="splash-orb splash-orb-2" />
         <span className="splash-orb splash-orb-3" />
+        <div className="splash-bubbles" aria-hidden="true" />
       </div>
 
       <div className="splash-content">

@@ -40,6 +40,8 @@ const initialValues: FeedbackFormValues = {
   message: '',
 }
 
+const clearFormText = 'All fields will be reset. Are you sure?'
+
 const ratingValues = ['1', '2', '3', '4', '5'] as const
 
 export function FeedbackForm() {
@@ -54,6 +56,12 @@ export function FeedbackForm() {
 
   const setRating = (value: string) => {
     form.update('rating')({ target: { value } })
+  }
+
+  const handleClearForm = () => {
+    if (window.confirm(clearFormText)) {
+      form.reset()
+    }
   }
 
   const handleRemove = (id: string) => {
@@ -275,7 +283,9 @@ export function FeedbackForm() {
               maxLength={FEEDBACK_MESSAGE_MAX}
               required
             />
-            <p className="feedback-char-count">
+            <p className={
+  `feedback-char-count ${form.values.message.length > FEEDBACK_MESSAGE_MAX * 0.9 ? 'error' : form.values.message.length > FEEDBACK_MESSAGE_MAX * 0.8 ? 'warning' : ''}`
+  }>
               {form.values.message.length} / {FEEDBACK_MESSAGE_MAX} characters
             </p>
           </div>
@@ -294,6 +304,20 @@ export function FeedbackForm() {
           </div>
 
           <div className="px-3 w-full">
+            <Button
+              type="button"
+              variant="ghost"
+              className="clear-form-btn"
+              onClick={handleClearForm}
+              disabled={form.pending}
+            >
+              Clear
+              <Trash2
+                className="h-[0.8em] w-[0.8em]"
+                strokeWidth={1.8}
+                aria-hidden="true"
+              />
+            </Button>
             <Button
               type="submit"
               variant="ghost"

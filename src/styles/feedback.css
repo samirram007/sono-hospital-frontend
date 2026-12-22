@@ -109,11 +109,42 @@
   text-align: right;
 }
 
+.feedback-char-count.warning {
+  color: #f59e0b;
+}
+
+.feedback-char-count.error {
+  color: #dc3545;
+}
+
 .feedback-page .feedback-submit {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 10px;
+}
+
+.clear-form-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-right: 12px;
+  padding: 10px 20px;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 80%);
+  border-radius: 8px;
+  background: transparent;
+  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.clear-form-btn:hover {
+  border-color: #dc3545;
+  color: #dc3545;
+  background-color: color-mix(in srgb, #dc3545, transparent 92%);
 }
 
 .feedback-form-wrap {

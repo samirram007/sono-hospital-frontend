@@ -102,7 +102,7 @@ function DoctorCard({ doctor }: { doctor: Doctor }) {
             <span>{doctor.department}</span>
           </div>
         </div>
-        <AppLink to="/appointment" className="btn-appointment">
+        <AppLink to="/test-booking" search={{ tab: 'booking', doctor: doctor.id }} className="btn-appointment">
           Book Appointment
         </AppLink>
       </div>

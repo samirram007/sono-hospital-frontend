@@ -25,9 +25,16 @@ function getInitialTab(): TabKey {
   return tab === 'callback' || tab === 'booking' ? tab : 'schedule'
 }
 
+function getInitialDoctorId(): string {
+  return new URLSearchParams(window.location.search).get('doctor') ?? ''
+}
+
 export default function TestBookingPage() {
   const [activeTab, setActiveTab] = useState<TabKey>(getInitialTab)
-  const [selection, setSelection] = useState({ doctorId: '', date: '' })
+  const [selection, setSelection] = useState({
+    doctorId: getInitialDoctorId(),
+    date: '',
+  })
 
   const openCallback = (doctorId: string, date: string) => {
     setSelection({ doctorId, date })
@@ -55,7 +62,7 @@ export default function TestBookingPage() {
         </div>
 
         <div className="container">
-          <div className="opd-page-header" data-aos="fade-up">
+          <div className="opd-page-header">
             <span className="opd-page-eyebrow">OPD Appointments</span>
             <h2>Plan your visit with our OPD team</h2>
             <p>
@@ -68,8 +75,6 @@ export default function TestBookingPage() {
             className="opd-tabs"
             role="tablist"
             aria-label="OPD booking options"
-            data-aos="fade-up"
-            data-aos-delay="100"
           >
             {tabs.map((tab) => {
               const Icon = tab.icon
@@ -97,14 +102,15 @@ export default function TestBookingPage() {
           </div>
 
           <div
+            key={activeTab}
             id="opd-tab-panel"
-            className={`opd-panel${
-              activeTab === 'schedule' ? ' opd-panel--schedule' : ' opd-panel--form'
-            }`}
+            className={
+  activeTab === 'schedule'
+    ? 'opd-panel opd-panel--schedule'
+    : 'opd-panel opd-panel--form'
+}
             role="tabpanel"
             aria-labelledby={`opd-tab-${activeTab}`}
-            data-aos="fade-up"
-            data-aos-delay="150"
           >
             {activeTab === 'schedule' && (
               <DoctorScheduleExplorer
@@ -128,7 +134,7 @@ export default function TestBookingPage() {
             )}
           </div>
 
-          <div className="opd-help-strip" data-aos="fade-up">
+          <div className="opd-help-strip">
             <div>
               <strong>Need help with an OPD booking?</strong>
               <span>
