@@ -1,7 +1,7 @@
 import { AppLink } from './AppLink'
 
 const DEFAULT_DESCRIPTION =
-  'Sonoscan Hospital (SHPL), Malda — quality healthcare at an affordable cost, with hospital, multispecialty outdoor and diagnostic services since 1990.'
+  'Sonoscan Hospital (SHPL), Malda — quality healthcare at an affordable cost, with hospital, multispecialty outdoor and diagnostic services Since 2008.'
 
 type PageTitleProps = {
   heading: string

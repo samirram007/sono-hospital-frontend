@@ -77,7 +77,7 @@ export function Footer() {
                 <p className="brand-description">
                   A unit of Sonoscan Healthcare Pvt Ltd, serving Malda and the
                   wider region with hospital, multispecialty outdoor and
-                  diagnostic services since 1990 — quality healthcare at an
+                  diagnostic services Since 2008 — quality healthcare at an
                   affordable cost.
                 </p>
 

@@ -5,6 +5,8 @@ import { SearchField } from './SearchField'
 import { useSearch } from '@/core/contexts/search-context'
 import { popularSearches } from '@/features/search/data/search'
 
+
+
 export function HomeSearchSection() {
   const navigate = useNavigate()
   const { query: value, setQuery: setValue } = useSearch()
@@ -17,6 +19,7 @@ export function HomeSearchSection() {
   }
 
   return (
+    
     <section
       id="home-search"
       className="home-search section"
@@ -70,5 +73,6 @@ export function HomeSearchSection() {
         </div>
       </div>
     </section>
-  )
+  
+)
 }

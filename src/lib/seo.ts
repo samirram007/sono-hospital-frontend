@@ -17,13 +17,13 @@ export const pageMeta = {
   home: {
     title: 'Sonoscan Hospital, Malda | Your Health, Our Mission',
     description:
-      'Sonoscan Hospital (SHPL), Malda. Multispecialty hospital with outdoor and diagnostic services, 24x7 emergency care, orthopaedics, neurosurgery, ENT, ICU and dialysis since 1990.',
+      'Sonoscan Hospital (SHPL), Malda. Multispecialty hospital with outdoor and diagnostic services, 24x7 emergency care, orthopaedics, neurosurgery, ENT, ICU and dialysis Since 2008.',
     path: '/',
   },
   about: {
     title: 'About Sonoscan Hospital, Malda',
     description:
-      'Learn about Sonoscan Hospital: a unit of Sonoscan Healthcare Pvt Ltd, serving Malda and North Bengal with hospital, outdoor and diagnostic care since 1990.',
+      'Learn about Sonoscan Hospital: a unit of Sonoscan Healthcare Pvt Ltd, serving Malda and North Bengal with hospital, outdoor and diagnostic care Since 2008.',
     path: '/about',
   },
   departments: {

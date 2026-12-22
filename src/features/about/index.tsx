@@ -31,7 +31,7 @@ export default function AboutPage() {
 
                 <p>
                   It initiated state-of-the-art diagnostic and multispecialty
-                  services in 1990 at Malda, with a full-time panel of reputed
+                  services in 2008 at Malda, with a full-time panel of reputed
                   radiologists, pathologists and highly experienced paramedics.
                   With the growth of medical demand, inpatient admissions for
                   neurosurgery, critical care and dialysis began in 2007,

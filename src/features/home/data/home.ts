@@ -11,7 +11,7 @@ export type HomeCta = {
   to: string
 }
 
-type HomeJson = {
+export type HomeJson = {
   hero: {
     badges: Array<{ icon: string; label: string }>
     heading: string

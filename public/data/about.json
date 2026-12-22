@@ -22,7 +22,7 @@
     }
   ],
   "stats": [
-    { "value": 1990, "label": "Started in Malda" },
+    { "value": 2008, "label": "Started in Malda" },
     { "value": 100000, "label": "Patients Per Month" },
     { "value": 5, "label": "Locations" }
   ]

@@ -13,7 +13,6 @@ import {
 import { useEffect, useState } from 'react'
 import { Link, useRouterState } from '@tanstack/react-router'
 
-import { NavSearch } from '@/features/search/components/NavSearch'
 import { departments, hospitalInfo } from '@/data/hospital'
 import '@/styles/search.css'
 
@@ -182,10 +181,8 @@ export function Header() {
             <h1 className="sitename">{hospitalInfo.name}</h1>
           </Link>
 
-          <NavSearch />
-
-          <nav id="navmenu" className="navmenu">
-            <ul>
+          <nav id="navmenu" className="navmenu xl:flex-1">
+            <ul className="xl:justify-end">
               {primaryLinks.map((link) => (
                 <li key={link.to}>
                   <Link

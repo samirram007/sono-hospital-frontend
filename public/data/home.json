@@ -1,7 +1,7 @@
 {
   "hero": {
     "badges": [
-      { "icon": "shield-check", "label": "Since 1990" },
+      { "icon": "shield-check", "label": "Since 2008" },
       { "icon": "clock", "label": "24/7 Emergency" },
       { "icon": "star-fill", "label": "Quality Care" }
     ],
@@ -24,18 +24,18 @@
       "note": "Accident & Emergency"
     },
     "sinceCard": {
-      "title": "Since 1990",
+      "title": "Since 2008",
       "text": "Your Health, Our Mission"
     }
   },
   "about": {
     "heading": "Quality Healthcare at an Affordable Cost",
-    "lead": "Sonoscan began its journey in 1990 with a mission to provide quality healthcare at an affordable cost for society.",
+    "lead": "Sonoscan began its journey in 2008 with a mission to provide quality healthcare at an affordable cost for society.",
     "paragraphs": [
       "From state-of-the-art diagnostic and multispecialty services in Malda, Sonoscan has grown to reach more than one lakh patients per month across hospital, multispecialty outdoor and diagnostic facilities in Kolkata, Malda, Balurghat and Gangarampur. Inpatient admissions for neurosurgery, critical care and dialysis began in 2007, and for general medicine, general surgery, ENT and orthopaedic surgery in 2018."
     ],
     "stats": [
-      { "value": 1990, "label": "Serving Since" },
+      { "value": 2008, "label": "Serving Since" },
       { "value": 100000, "label": "Patients Per Month" },
       { "value": 5, "label": "Locations" }
     ],
