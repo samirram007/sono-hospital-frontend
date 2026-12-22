@@ -8,7 +8,11 @@ import { services } from '@/data/hospital'
 export default function ServicesPage() {
   return (
     <main className="main">
-      <PageTitle heading="Services" current="Services" />
+      <PageTitle
+        heading="Services"
+        current="Services"
+        backgroundImage="/assets/img/health/surgery-2.webp"
+      />
 
       <section id="services" className="services section">
         <div className="container" data-aos="fade-up" data-aos-delay="100">

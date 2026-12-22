@@ -36,6 +36,7 @@ export function useFormState<T extends Record<string, string>>(
     setValues((current) => ({ ...current, [field]: value }))
     setErrors((current) => ({ ...current, [field]: undefined }))
     setMessage('')
+    setSuccess(false)
   }
 
   const fieldClass = (field: keyof T) =>

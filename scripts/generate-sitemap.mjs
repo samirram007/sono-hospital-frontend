@@ -14,6 +14,7 @@ const staticPages = [
   { path: '/departments', priority: '0.9', changefreq: 'monthly' },
   { path: '/services', priority: '0.9', changefreq: 'monthly' },
   { path: '/doctors', priority: '0.8', changefreq: 'monthly' },
+  { path: '/feedback', priority: '0.6', changefreq: 'monthly' },
   { path: '/test-booking', priority: '0.9', changefreq: 'monthly' },
   { path: '/appointment', priority: '0.8', changefreq: 'monthly' },
   { path: '/career', priority: '0.6', changefreq: 'monthly' },

@@ -13,44 +13,44 @@ import {
 import { useEffect, useState } from 'react'
 import { Link, useRouterState } from '@tanstack/react-router'
 
-import { departments, hospitalInfo } from '@/data/hospital'
+import DataIcon from '@/components/common/DataIcon'
+import { departments, doctors, hospitalInfo } from '@/data/hospital'
 import '@/styles/search.css'
 import '@/styles/header.css'
 
-const morePages = [
-  { label: 'Departments', to: '/departments' },
-  { label: 'Career', to: '/career' },
-  { label: 'Appointment', to: '/appointment' },
-  { label: 'Testimonials', to: '/testimonials' },
-  { label: 'Frequently Asked Questions', to: '/faq' },
-  { label: 'Gallery', to: '/gallery' },
-  { label: 'Terms', to: '/terms' },
-  { label: 'Privacy', to: '/privacy' },
-  { label: '404', to: '/404' },
-] as const
-
-const primaryLinks = [
+const primaryLinksBeforeSpecialities = [
   { label: 'Home', to: '/' },
   { label: 'About', to: '/about' },
   { label: 'Test Booking', to: '/test-booking' },
-  { label: 'Services', to: '/services' },
-  { label: 'Doctors', to: '/doctors' },
 ] as const
 
-type DropdownKey = 'more' | 'specialities' | 'departments'
+const primaryLinksAfterSpecialities = [
+  { label: 'Doctors', to: '/doctors' },
+  { label: 'Gallery', to: '/gallery' },
+  { label: 'Career', to: '/career' },
+] as const
+
+const specialityDescriptions: Record<string, string> = {
+  'general-medicine':
+    'OPD consultation, health checks and long-term care for diabetes and blood pressure.',
+  icu: '24x7 critical care, life support and close monitoring for serious patients.',
+  orthopaedic:
+    'Joint replacement, arthroscopy and fracture care for bone and joint problems.',
+  ent: 'Complete ear, nose and throat care, from OPD visits to surgery.',
+  neurosurgery: 'Brain and spine surgery backed by a dedicated ICU team.',
+  dialysis: '20 dialysis machines and about 50 sessions each day.',
+}
+
+function getDoctorCount(departmentId: string) {
+  return doctors.filter((doctor) => doctor.departmentId === departmentId).length
+}
 
 export function Header() {
   const pathname = useRouterState({
     select: (state) => state.location.pathname,
   })
   const [mobileOpen, setMobileOpen] = useState(false)
-  const [openDropdowns, setOpenDropdowns] = useState<
-    Record<DropdownKey, boolean>
-  >({
-    more: false,
-    specialities: false,
-    departments: false,
-  })
+  const [specialitiesOpen, setSpecialitiesOpen] = useState(false)
 
   useEffect(() => {
     document.body.classList.toggle('mobile-nav-active', mobileOpen)
@@ -60,10 +60,6 @@ export function Header() {
   useEffect(() => {
     setMobileOpen(false)
   }, [pathname])
-
-  const toggleDropdown = (key: DropdownKey) => {
-    setOpenDropdowns((current) => ({ ...current, [key]: !current[key] }))
-  }
 
   const closeMobile = () => setMobileOpen(false)
   const isActive = (to: string) => pathname === to
@@ -184,7 +180,7 @@ export function Header() {
 
           <nav id="navmenu" className="navmenu xl:flex-1">
             <ul className="xl:justify-end">
-              {primaryLinks.map((link) => (
+              {primaryLinksBeforeSpecialities.map((link) => (
                 <li key={link.to}>
                   <Link
                     to={link.to}
@@ -197,7 +193,7 @@ export function Header() {
               ))}
 
               <li
-                className={`dropdown${openDropdowns.specialities ? ' active' : ''}`}
+                className={`dropdown specialities-dropdown${specialitiesOpen ? ' active' : ''}`}
               >
                 <a href="#" onClick={(event) => event.preventDefault()}>
                   <span>Specialities</span>{' '}
@@ -208,7 +204,7 @@ export function Header() {
                     onClick={(event) => {
                       event.preventDefault()
                       event.stopPropagation()
-                      toggleDropdown('specialities')
+                      setSpecialitiesOpen((open) => !open)
                     }}
                   >
                     <ChevronDown
@@ -218,112 +214,55 @@ export function Header() {
                     />
                   </i>
                 </a>
-                <ul
-                  className={
-                    openDropdowns.specialities ? 'dropdown-active' : undefined
-                  }
-                >
-                  <li
-                    className={`dropdown${openDropdowns.departments ? ' active' : ''}`}
-                  >
-                    <a href="#" onClick={(event) => event.preventDefault()}>
-                      <span>Departments</span>{' '}
-                      <i
-                        className="toggle-dropdown"
-                        role="button"
-                        aria-label="Toggle Departments menu"
-                        onClick={(event) => {
-                          event.preventDefault()
-                          event.stopPropagation()
-                          toggleDropdown('departments')
-                        }}
-                      >
-                        <ChevronDown
-                          className="h-[1em] w-[1em]"
-                          strokeWidth={1.8}
-                          aria-hidden="true"
-                        />
-                      </i>
-                    </a>
-                    <ul
-                      className={
-                        openDropdowns.departments
-                          ? 'dropdown-active'
-                          : undefined
-                      }
-                    >
-                      {departments.map((department) => (
-                        <li key={department.id}>
-                          <Link
-                            to="/departments/$departmentId"
-                            params={{ departmentId: department.id }}
-                            onClick={closeMobile}
-                          >
-                            {department.name}
-                          </Link>
-                        </li>
-                      ))}
-                    </ul>
-                  </li>
-                  <li>
-                    <Link to="/departments" onClick={closeMobile}>
-                      All Departments
-                    </Link>
-                  </li>
-                  <li>
-                    <Link to="/services" onClick={closeMobile}>
-                      All Services
-                    </Link>
-                  </li>
-                  <li>
-                    <Link to="/doctors" onClick={closeMobile}>
-                      Our Doctors
-                    </Link>
-                  </li>
-                  <li>
-                    <Link to="/appointment" onClick={closeMobile}>
-                      Book Appointment
-                    </Link>
-                  </li>
+                <ul className={specialitiesOpen ? 'dropdown-active' : undefined}>
+                  {departments.map((department) => {
+                    const doctorCount = getDoctorCount(department.id)
+                    return (
+                      <li key={department.id}>
+                        <Link
+                          to="/departments/$departmentId"
+                          params={{ departmentId: department.id }}
+                          className="speciality-menu-card"
+                          onClick={closeMobile}
+                        >
+                          <span className="speciality-menu-icon-box">
+                            <DataIcon
+                              name={department.icon}
+                              className="speciality-menu-icon"
+                            />
+                          </span>
+                          <span className="speciality-menu-text">
+                            <span className="speciality-menu-title">
+                              {department.name}
+                            </span>
+                            <span className="speciality-menu-desc">
+                              {specialityDescriptions[department.id] ??
+                                department.summary}
+                            </span>
+                            <span className="speciality-menu-meta">
+                              {doctorCount}{' '}
+                              {doctorCount === 1 ? 'Doctor' : 'Doctors'} ·
+                              View department
+                            </span>
+                          </span>
+                        </Link>
+                      </li>
+                    )
+                  })}
                 </ul>
               </li>
 
-              <li className={`dropdown${openDropdowns.more ? ' active' : ''}`}>
-                <a href="#" onClick={(event) => event.preventDefault()}>
-                  <span>Hospital</span>{' '}
-                  <i
-                    className="toggle-dropdown"
-                    role="button"
-                    aria-label="Toggle Hospital menu"
-                    onClick={(event) => {
-                      event.preventDefault()
-                      event.stopPropagation()
-                      toggleDropdown('more')
-                    }}
+              {primaryLinksAfterSpecialities.map((link) => (
+                <li key={link.to}>
+                  <Link
+                    to={link.to}
+                    className={isActive(link.to) ? 'active' : undefined}
+                    onClick={closeMobile}
                   >
-                    <ChevronDown
-                      className="h-[1em] w-[1em]"
-                      strokeWidth={1.8}
-                      aria-hidden="true"
-                    />
-                  </i>
-                </a>
-                <ul
-                  className={openDropdowns.more ? 'dropdown-active' : undefined}
-                >
-                  {morePages.map((page) => (
-                    <li key={page.to}>
-                      <Link
-                        to={page.to}
-                        className={isActive(page.to) ? 'active' : undefined}
-                        onClick={closeMobile}
-                      >
-                        {page.label}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </li>
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
 
               <li>
                 <Link

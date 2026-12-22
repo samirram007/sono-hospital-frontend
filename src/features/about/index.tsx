@@ -9,7 +9,11 @@ import '@/styles/about.css'
 export default function AboutPage() {
   return (
     <main className="main">
-      <PageTitle heading="About Sonoscan" current="About" />
+      <PageTitle
+        heading="About Sonoscan"
+        current="About"
+        backgroundImage="/assets/img/health/facilities-9.webp"
+      />
 
       <section id="about" className="about section">
         <div className="container" data-aos="fade-up" data-aos-delay="100">

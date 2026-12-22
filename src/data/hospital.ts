@@ -22,6 +22,17 @@ export type Branch = {
   detail: string
 }
 
+export type Centre = {
+  id: string
+  name: string
+  type?: string
+  address: string
+  phones: Array<string>
+  email?: string
+  website?: string
+  note?: string
+}
+
 export type HospitalService = {
   title: string
   description: string
@@ -34,6 +45,8 @@ export type Department = {
   shortName: string
   icon: string
   image: string
+  specialityImage: string
+  heroImage: string
   badge: string
   title: string
   intro: string
@@ -43,13 +56,26 @@ export type Department = {
   services: Array<HospitalService>
 }
 
+export type DoctorSlot = {
+  day: string
+  time: string
+}
+
 export type Doctor = {
   id: string
   name: string
   qualification: string
   specialty: string
   department: string
+  departmentId: string
   branch: string
+  schedule: Array<DoctorSlot>
+}
+
+export type DoctorDepartmentGroup = {
+  id: string
+  name: string
+  doctors: Array<Doctor>
 }
 
 export type ServiceItem = {
@@ -72,6 +98,8 @@ export type TechnologyItem = {
 type HospitalJson = {
   info: HospitalInfo
   branches: Array<Branch>
+  centres: Array<Centre>
+  otherUnits: Array<Centre>
   departments: Array<Department>
   doctors: Array<Doctor>
   services: Array<ServiceItem>
@@ -81,6 +109,8 @@ type HospitalJson = {
 
 export let hospitalInfo = {} as HospitalInfo
 export let branches: Array<Branch> = []
+export let centres: Array<Centre> = []
+export let otherUnits: Array<Centre> = []
 export let departments: Array<Department> = []
 export let doctors: Array<Doctor> = []
 export let services: Array<ServiceItem> = []
@@ -91,6 +121,8 @@ export async function initHospitalData() {
   const data = await loadJson<HospitalJson>('hospital.json')
   hospitalInfo = data.info
   branches = data.branches
+  centres = data.centres
+  otherUnits = data.otherUnits
   departments = data.departments
   doctors = data.doctors
   services = data.services
@@ -108,4 +140,22 @@ export function findService(id: string | undefined) {
 
 export function getDepartment(id: string | undefined) {
   return findDepartment(id) ?? departments[0]
+}
+
+export function groupDoctorsByDepartment(
+  list: Array<Doctor> = doctors,
+): Array<DoctorDepartmentGroup> {
+  const groups = new Map<string, DoctorDepartmentGroup>()
+
+  for (const doctor of list) {
+    const group = groups.get(doctor.departmentId) ?? {
+      id: doctor.departmentId,
+      name: doctor.department,
+      doctors: [],
+    }
+    group.doctors.push(doctor)
+    groups.set(doctor.departmentId, group)
+  }
+
+  return Array.from(groups.values())
 }

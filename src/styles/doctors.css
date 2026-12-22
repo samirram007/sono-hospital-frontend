@@ -1,0 +1,249 @@
+/*--------------------------------------------------------------
+# Doctors directory
+--------------------------------------------------------------*/
+.doctors .doctor-directory-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 20px;
+  margin-bottom: 20px;
+  background: var(--surface-color, #fff);
+  border-radius: 15px;
+  box-shadow: 0 5px 20px color-mix(in srgb, var(--default-color), transparent 90%);
+}
+
+.doctors .doctor-directory-search,
+.doctors .doctor-directory-select {
+  position: relative;
+  flex: 1 1 260px;
+}
+
+.doctors .doctor-directory-search i,
+.doctors .doctor-directory-select i {
+  position: absolute;
+  top: 50%;
+  left: 15px;
+  z-index: 1;
+  display: flex;
+  color: var(--accent-color);
+  font-size: 16px;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.doctors .doctor-directory-toolbar .form-control,
+.doctors .doctor-directory-toolbar .form-select {
+  min-height: 48px;
+  padding-left: 44px;
+  border-color: color-mix(in srgb, var(--default-color), transparent 80%);
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.doctors .doctor-directory-toolbar .form-control:focus,
+.doctors .doctor-directory-toolbar .form-select:focus {
+  border-color: var(--accent-color);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-color), transparent 80%);
+}
+
+.doctors .doctor-department-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.doctors .doctor-department-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border: 1px solid color-mix(in srgb, var(--accent-color), transparent 70%);
+  border-radius: 999px;
+  background: var(--surface-color, #fff);
+  color: var(--heading-color);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.doctors .doctor-department-chip span {
+  color: color-mix(in srgb, var(--default-color), transparent 35%);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.doctors .doctor-department-chip:hover,
+.doctors .doctor-department-chip.active {
+  border-color: var(--accent-color);
+  background: var(--accent-color);
+  color: var(--contrast-color, #fff);
+}
+
+.doctors .doctor-department-chip:hover span,
+.doctors .doctor-department-chip.active span {
+  color: color-mix(in srgb, var(--contrast-color, #fff), transparent 15%);
+}
+
+.doctors .doctor-directory-summary {
+  margin-bottom: 24px;
+  color: color-mix(in srgb, var(--default-color), transparent 20%);
+  font-size: 14px;
+}
+
+.doctors .doctor-directory-summary strong {
+  color: var(--heading-color);
+}
+
+.doctors .doctor-department {
+  margin-bottom: 48px;
+  scroll-margin-top: 100px;
+}
+
+.doctors .doctor-department:last-child {
+  margin-bottom: 0;
+}
+
+.doctors .doctor-department-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 12px;
+  margin-bottom: 24px;
+  border-bottom: 2px solid color-mix(in srgb, var(--accent-color), transparent 85%);
+}
+
+.doctors .doctor-department-header h2 {
+  margin-bottom: 4px;
+  color: var(--heading-color);
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.doctors .doctor-department-header p {
+  margin-bottom: 0;
+  color: color-mix(in srgb, var(--default-color), transparent 25%);
+  font-size: 13px;
+}
+
+.doctors .doctor-department-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 38px;
+  height: 38px;
+  padding: 0 10px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--accent-color), transparent 90%);
+  color: var(--accent-color);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.doctors .doctor-schedule {
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--accent-color), transparent 94%);
+  text-align: left;
+}
+
+.doctors .doctor-schedule-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+  color: var(--accent-color);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.doctors .doctor-schedule-list {
+  display: grid;
+  gap: 5px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.doctors .doctor-schedule-list li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12.5px;
+  line-height: 1.4;
+}
+
+.doctors .doctor-schedule-list .schedule-day {
+  flex: 0 0 38px;
+  color: var(--heading-color);
+  font-weight: 700;
+}
+
+.doctors .doctor-schedule-list .schedule-time {
+  color: color-mix(in srgb, var(--default-color), transparent 10%);
+  text-align: right;
+}
+
+.doctors .doctor-schedule-empty {
+  margin-bottom: 0;
+  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  font-size: 12.5px;
+}
+
+.doctors .doctor-empty-state {
+  padding: 48px 24px;
+  border-radius: 15px;
+  background: var(--surface-color, #fff);
+  text-align: center;
+  box-shadow: 0 5px 20px color-mix(in srgb, var(--default-color), transparent 90%);
+}
+
+.doctors .doctor-empty-state h3 {
+  margin-bottom: 8px;
+  color: var(--heading-color);
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.doctors .doctor-empty-state p {
+  margin-bottom: 20px;
+  color: color-mix(in srgb, var(--default-color), transparent 25%);
+  font-size: 14px;
+}
+
+.doctors .doctor-clear-filters {
+  padding: 10px 24px;
+  border: 0;
+  border-radius: 25px;
+  background: var(--accent-color);
+  color: var(--contrast-color, #fff);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.doctors .doctor-clear-filters:hover {
+  background: color-mix(in srgb, var(--accent-color) 90%, black 15%);
+}
+
+@media (max-width: 768px) {
+  .doctors .doctor-directory-toolbar {
+    padding: 16px;
+  }
+
+  .doctors .doctor-department-header h2 {
+    font-size: 20px;
+  }
+
+  .doctors .doctor-schedule {
+    padding: 10px 12px;
+  }
+}

@@ -27,6 +27,17 @@ export type TestBookingPayload = {
   message: string
 }
 
+export type FeedbackPayload = {
+  name: string
+  email: string
+  phone: string
+  centre: string
+  type: string
+  department: string
+  rating: string
+  message: string
+}
+
 export type CareerPayload = {
   post: string
   centre: string
@@ -61,6 +72,9 @@ const testBookingEndpoint = import.meta.env.VITE_TEST_BOOKING_ENDPOINT as
   | string
   | undefined
 const careerEndpoint = import.meta.env.VITE_CAREER_ENDPOINT as
+  | string
+  | undefined
+const feedbackEndpoint = import.meta.env.VITE_FEEDBACK_ENDPOINT as
   | string
   | undefined
 
@@ -102,4 +116,11 @@ export async function submitCareerApplication(payload: CareerPayload) {
     throw new FormBackendUnavailableError()
   }
   await postJson(careerEndpoint, payload)
+}
+
+export async function submitFeedback(payload: FeedbackPayload) {
+  if (!feedbackEndpoint) {
+    throw new FormBackendUnavailableError()
+  }
+  await postJson(feedbackEndpoint, payload)
 }

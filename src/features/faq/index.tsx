@@ -9,6 +9,7 @@ export default function FaqPage() {
         heading="Frequently Asked Questions"
         current="Faq"
         description="Answers about Sonoscan Hospital, its specialities, emergency services and appointments."
+        backgroundImage="/assets/img/health/neurology-4.webp"
       />
 
       <section id="faq" className="faq section">

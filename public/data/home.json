@@ -1,20 +1,47 @@
 {
   "hero": {
     "badges": [
-      { "icon": "shield-check", "label": "Since 2008" },
-      { "icon": "clock", "label": "24/7 Emergency" },
-      { "icon": "star-fill", "label": "Quality Care" }
+      {
+        "icon": "shield-check",
+        "label": "Since 2008"
+      },
+      {
+        "icon": "clock",
+        "label": "24/7 Emergency"
+      },
+      {
+        "icon": "star-fill",
+        "label": "Quality Care"
+      }
     ],
     "heading": "Your Health, Our ",
     "headingHighlight": "Mission",
     "description": "Sonoscan Hospital (SHPL), Malda brings state-of-the-art medical technology and facilities closer to you, with hospital, multispecialty outdoor and diagnostic services for the people of North Bengal and South Bengal.",
     "stats": [
-      { "value": 36, "suffix": "+", "label": "Years of Service" },
-      { "value": 100000, "suffix": "+", "label": "Patients Every Month" },
-      { "value": 5, "suffix": "", "label": "Locations Served" }
+      {
+        "value": 36,
+        "suffix": "+",
+        "label": "Years of Service"
+      },
+      {
+        "value": 100000,
+        "suffix": "+",
+        "label": "Patients Every Month"
+      },
+      {
+        "value": 5,
+        "suffix": "",
+        "label": "Locations Served"
+      }
     ],
-    "primaryCta": { "label": "Book Appointment", "to": "/appointment" },
-    "secondaryCta": { "label": "Find a Doctor", "to": "/doctors" },
+    "primaryCta": {
+      "label": "Book Appointment",
+      "to": "/appointment"
+    },
+    "secondaryCta": {
+      "label": "Find a Doctor",
+      "to": "/doctors"
+    },
     "emergencyLabel": "24x7 Emergency Support",
     "image": "/assets/img/health/staff-10.webp",
     "imageAlt": "Care team at Sonoscan Hospital",
@@ -35,11 +62,23 @@
       "From state-of-the-art diagnostic and multispecialty services in Malda, Sonoscan has grown to reach more than one lakh patients per month across hospital, multispecialty outdoor and diagnostic facilities in Kolkata, Malda, Balurghat and Gangarampur. Inpatient admissions for neurosurgery, critical care and dialysis began in 2007, and for general medicine, general surgery, ENT and orthopaedic surgery in 2018."
     ],
     "stats": [
-      { "value": 2008, "label": "Serving Since" },
-      { "value": 100000, "label": "Patients Per Month" },
-      { "value": 5, "label": "Locations" }
+      {
+        "value": 2008,
+        "label": "Serving Since"
+      },
+      {
+        "value": 100000,
+        "label": "Patients Per Month"
+      },
+      {
+        "value": 5,
+        "label": "Locations"
+      }
     ],
-    "cta": { "label": "Learn More About Us", "to": "/about" },
+    "cta": {
+      "label": "Learn More About Us",
+      "to": "/about"
+    },
     "image": "/assets/img/health/facilities-9.webp",
     "imageAlt": "Sonoscan Hospital facilities",
     "floatingCard": {
@@ -47,14 +86,17 @@
       "text": "Accident, ambulance and emergency services",
       "icon": "heart-pulse"
     },
-    "experienceBadge": { "years": "36+", "text": "Years of Trusted Care" }
+    "experienceBadge": {
+      "years": "36+",
+      "text": "Years of Trusted Care"
+    }
   },
   "featuredDoctors": [
     "ujjwal-kumar-biswas",
     "sanjay-saha",
-    "kurshid-pervej",
-    "dhruba-jyoti-satiar",
-    "bapilal-bala",
-    "priyanka-ghosh"
+    "md-khurshid-pervej",
+    "arun-kumar-saha",
+    "priyanka-ghosh",
+    "debanjan-sinha"
   ]
 }

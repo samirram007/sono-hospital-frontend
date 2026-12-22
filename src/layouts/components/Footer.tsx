@@ -55,6 +55,7 @@ const columns: Array<FooterColumn> = [
     title: 'Connect',
     links: [
       { label: 'Find a Doctor', to: '/doctors' },
+      { label: 'Feedback', to: '/feedback' },
       { label: 'Emergency Contact', to: '/contact' },
       { label: 'Privacy Policy', to: '/privacy' },
       { label: 'Terms & Conditions', to: '/terms' },

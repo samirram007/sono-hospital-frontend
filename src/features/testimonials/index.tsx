@@ -9,6 +9,7 @@ export default function TestimonialsPage() {
         heading="Patient Stories"
         current="Patient Stories"
         description="Verified patient testimonials are not published on this site. Here are the commitments that guide care at Sonoscan Hospital."
+        backgroundImage="/assets/img/health/pediatrics-3.webp"
       />
 
       <section

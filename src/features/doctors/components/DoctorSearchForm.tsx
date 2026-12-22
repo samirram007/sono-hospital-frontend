@@ -4,14 +4,25 @@ import type { FormEvent } from 'react'
 
 import { Input } from '@/components/ui/input'
 import { Select } from '@/components/ui/select'
-import { departments } from '@/data/hospital'
+import { groupDoctorsByDepartment } from '@/data/hospital'
 
 export function DoctorSearchForm() {
   const navigate = useNavigate()
+  const departmentGroups = groupDoctorsByDepartment()
 
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault()
-    void navigate({ to: '/doctors' })
+    const formData = new FormData(event.currentTarget)
+    const doctorName = String(formData.get('doctor_name') ?? '').trim()
+    const department = String(formData.get('specialty') ?? '')
+
+    void navigate({
+      to: '/doctors',
+      search: {
+        q: doctorName.length > 0 ? doctorName : undefined,
+        department: department.length > 0 ? department : undefined,
+      },
+    })
   }
 
   return (
@@ -42,9 +53,9 @@ export function DoctorSearchForm() {
           </i>
           <Select name="specialty" aria-label="Specialty">
             <option value="">All Specialties</option>
-            {departments.map((department) => (
-              <option key={department.id} value={department.id}>
-                {department.name}
+            {departmentGroups.map((group) => (
+              <option key={group.id} value={group.id}>
+                {group.name}
               </option>
             ))}
           </Select>

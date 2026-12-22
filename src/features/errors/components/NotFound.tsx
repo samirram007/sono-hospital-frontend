@@ -15,7 +15,11 @@ import { PageTitle } from '@/components/common/PageTitle'
 export default function NotFoundPage() {
   return (
     <main className="main">
-      <PageTitle heading="404" current="404" />
+      <PageTitle
+        heading="404"
+        current="404"
+        backgroundImage="/assets/img/health/facilities-9.webp"
+      />
 
       <section id="error-404" className="error-404 section">
         <div className="container" data-aos="fade-up" data-aos-delay="100">

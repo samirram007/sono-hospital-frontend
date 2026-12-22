@@ -96,6 +96,7 @@ export default function SearchPage() {
         heading="Search"
         current="Search"
         description="Search doctors, departments, services, treatments and answers from across the Sonoscan Hospital website."
+        backgroundImage="/assets/img/health/neurology-3.webp"
       />
 
       <section className="search-page-section section">

@@ -1,0 +1,106 @@
+.departments-tabs,
+#departments.departments {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      1000px 520px at 8% 0%,
+      rgba(23, 92, 221, 0.08),
+      transparent 60%
+    ),
+    radial-gradient(
+      800px 460px at 100% 100%,
+      rgba(23, 92, 221, 0.06),
+      transparent 60%
+    );
+}
+
+.departments-tabs::before,
+.departments-tabs::after,
+#departments.departments::before,
+#departments.departments::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(20px);
+  pointer-events: none;
+  will-change: transform;
+}
+
+.departments-tabs::before {
+  width: 420px;
+  height: 420px;
+  top: -160px;
+  right: -120px;
+  background: radial-gradient(
+    circle,
+    rgba(23, 92, 221, 0.14),
+    transparent 70%
+  );
+  animation: departments-bg-float 16s ease-in-out infinite alternate;
+}
+
+.departments-tabs::after {
+  width: 320px;
+  height: 320px;
+  bottom: -150px;
+  left: -100px;
+  background: radial-gradient(
+    circle,
+    rgba(23, 92, 221, 0.12),
+    transparent 70%
+  );
+  animation: departments-bg-float 20s ease-in-out infinite alternate-reverse;
+}
+
+#departments.departments::before {
+  width: 360px;
+  height: 360px;
+  top: 15%;
+  left: -140px;
+  background: radial-gradient(
+    circle,
+    rgba(23, 92, 221, 0.12),
+    transparent 70%
+  );
+  animation: departments-bg-float 18s ease-in-out infinite alternate;
+  animation-delay: -5s;
+}
+
+#departments.departments::after {
+  width: 400px;
+  height: 400px;
+  bottom: -160px;
+  right: -120px;
+  background: radial-gradient(
+    circle,
+    rgba(72, 149, 255, 0.12),
+    transparent 70%
+  );
+  animation: departments-bg-float 22s ease-in-out infinite alternate-reverse;
+  animation-delay: -9s;
+}
+
+.departments-tabs .container,
+#departments.departments .container {
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes departments-bg-float {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  100% {
+    transform: translate3d(-30px, 40px, 0) scale(1.12);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .departments-tabs::before,
+  .departments-tabs::after,
+  #departments.departments::before,
+  #departments.departments::after {
+    animation: none;
+  }
+}

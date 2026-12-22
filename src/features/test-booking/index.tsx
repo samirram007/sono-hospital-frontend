@@ -8,7 +8,11 @@ import { cities, popularTests } from '@/features/test-booking/data/tests'
 export default function TestBookingPage() {
   return (
     <main className="main">
-      <PageTitle heading="Test Booking" current="Test Booking" />
+      <PageTitle
+        heading="Test Booking"
+        current="Test Booking"
+        backgroundImage="/assets/img/health/facilities-6.webp"
+      />
 
       <section id="test-booking" className="appointmnet section">
         <div className="container" data-aos="fade-up" data-aos-delay="100">

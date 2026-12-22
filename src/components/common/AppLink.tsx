@@ -9,6 +9,7 @@ export type RoutePath =
   | '/services'
   | '/services/$serviceId'
   | '/doctors'
+  | '/feedback'
   | '/test-booking'
   | '/career'
   | '/appointment'

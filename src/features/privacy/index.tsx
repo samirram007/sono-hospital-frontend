@@ -4,7 +4,11 @@ import { hospitalInfo } from '@/data/hospital'
 export default function PrivacyPage() {
   return (
     <main className="main">
-      <PageTitle heading="Privacy" current="Privacy" />
+      <PageTitle
+        heading="Privacy"
+        current="Privacy"
+        backgroundImage="/assets/img/health/facilities-9.webp"
+      />
 
       <section id="privacy" className="privacy section">
         <div className="container" data-aos="fade-up">

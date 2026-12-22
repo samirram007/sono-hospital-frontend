@@ -5,7 +5,11 @@ import { PageTitle } from '@/components/common/PageTitle'
 export default function TermsPage() {
   return (
     <main className="main">
-      <PageTitle heading="Terms" current="Terms" />
+      <PageTitle
+        heading="Terms"
+        current="Terms"
+        backgroundImage="/assets/img/health/facilities-9.webp"
+      />
 
       <section id="terms-of-service" className="terms-of-service section">
         <div className="container" data-aos="fade-up">

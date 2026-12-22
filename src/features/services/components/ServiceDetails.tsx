@@ -25,7 +25,11 @@ export default function ServiceDetailsPage() {
 
   return (
     <main className="main">
-      <PageTitle heading="Service Details" current={service.name} />
+      <PageTitle
+        heading="Service Details"
+        current={service.name}
+        backgroundImage={department.heroImage}
+      />
 
       <section id="service-details-2" className="service-details-2 section">
         <div className="container" data-aos="fade-up" data-aos-delay="100">

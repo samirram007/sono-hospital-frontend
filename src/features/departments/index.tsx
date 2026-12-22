@@ -4,11 +4,17 @@ import { Link } from '@tanstack/react-router'
 import DataIcon from '@/components/common/DataIcon'
 import { PageTitle } from '@/components/common/PageTitle'
 import { departments } from '@/data/hospital'
+import '@/styles/departments.css'
 
 export default function DepartmentsPage() {
   return (
     <main className="main">
-      <PageTitle heading="Departments" current="Departments" />
+      <PageTitle
+        heading="Departments"
+        current="Departments"
+        description="General Medicine, Critical Care, Orthopaedics, ENT, Neurosurgery and Dialysis under one roof"
+        backgroundImage="/assets/img/departments/hero-general-medicine.jpg"
+      />
 
       <section id="departments-tabs" className="departments-tabs section">
         <div className="container" data-aos="fade-up" data-aos-delay="100">

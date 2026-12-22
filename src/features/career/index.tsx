@@ -8,7 +8,11 @@ import { centres, reasonsToJoin } from '@/features/career/data/content'
 export default function CareerPage() {
   return (
     <main className="main">
-      <PageTitle heading="Career" current="Career" />
+      <PageTitle
+        heading="Career"
+        current="Career"
+        backgroundImage="/assets/img/health/staff-10.webp"
+      />
 
       <section id="career" className="contact section">
         <div className="container" data-aos="fade-up" data-aos-delay="100">

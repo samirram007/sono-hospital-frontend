@@ -5,7 +5,11 @@ import { PageTitle } from '@/components/common/PageTitle'
 export default function AppointmentPage() {
   return (
     <main className="main">
-      <PageTitle heading="Appointment" current="Appointment" />
+      <PageTitle
+        heading="Appointment"
+        current="Appointment"
+        backgroundImage="/assets/img/health/consultation-4.webp"
+      />
 
       <section id="appointmnet" className="appointmnet section">
         <div className="container" data-aos="fade-up" data-aos-delay="100">

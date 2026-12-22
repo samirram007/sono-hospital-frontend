@@ -6,6 +6,7 @@ import DataIcon from '@/components/common/DataIcon'
 import { PageTitle } from '@/components/common/PageTitle'
 import { findDepartment, hospitalInfo } from '@/data/hospital'
 import NotFoundPage from '@/features/errors'
+import '@/styles/department-details.css'
 
 export default function DepartmentDetailsPage() {
   const { departmentId } = useParams({ from: '/departments/$departmentId' })
@@ -15,9 +16,19 @@ export default function DepartmentDetailsPage() {
 
   return (
     <main className="main">
-      <PageTitle heading="Department Details" current={department.name} />
+      <PageTitle
+        heading={department.title}
+        current={department.name}
+        description="Expert Care - Advanced Technology - Trusted Doctors"
+        backgroundImage={department.heroImage}
+      />
 
       <section id="department-details" className="department-details section">
+        <div className="department-bg-decor" aria-hidden="true">
+          <span className="department-bg-orb department-bg-orb-1" />
+          <span className="department-bg-orb department-bg-orb-2" />
+          <span className="department-bg-orb department-bg-orb-3" />
+        </div>
         <div className="container" data-aos="fade-up" data-aos-delay="100">
           <div className="flex flex-wrap -mx-3">
             <div className="px-3 w-full xl:w-1/2 lg:w-7/12">

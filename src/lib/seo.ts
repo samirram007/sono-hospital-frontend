@@ -41,7 +41,7 @@ export const pageMeta = {
   doctors: {
     title: 'Our Doctors | Sonoscan Hospital, Malda',
     description:
-      'Meet the consultants and specialists at Sonoscan Hospital, Malda. Search doctors by name, department and branch.',
+      'Browse consultants and specialists at Sonoscan Hospital, Malda by department, with OPD days and timings.',
     path: '/doctors',
   },
   testBooking: {
@@ -95,8 +95,14 @@ export const pageMeta = {
   contact: {
     title: 'Contact Us | Sonoscan Hospital, Malda',
     description:
-      'Contact Sonoscan Hospital, BG Road, Mokdumpur, Malda. Phone, email, location and enquiry form.',
+      'Contact Sonoscan Hospital, Malda and our centres in Kolkata, Balurghat, Gangarampur and Park Clinic Kolkata. Phone, email, location and enquiry form.',
     path: '/contact',
+  },
+  feedback: {
+    title: 'Feedback | Sonoscan Hospital, Malda',
+    description:
+      'Share feedback about your experience at Sonoscan Hospital, Malda. Tell us what went well or how we can improve patient care.',
+    path: '/feedback',
   },
   search: {
     title: 'Search | Sonoscan Hospital, Malda',

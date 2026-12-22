@@ -37,13 +37,124 @@
       "detail": "Technically supported by Sonoscan"
     }
   ],
+  "centres": [
+    {
+      "id": "malda-hospital",
+      "name": "Sonoscan Hospital (SHPL), Malda",
+      "type": "Multispeciality Hospital",
+      "address": "Bipin Ghosh Road, Mokdumpur, Malda, West Bengal 732103",
+      "phones": [
+        "9775992733",
+        "9775992744"
+      ],
+      "email": "info@sonoscanhealthcare.com",
+      "note": "24x7 accident and emergency services, multispeciality outdoor and diagnostic facilities."
+    },
+    {
+      "id": "kolkata",
+      "name": "Sonoscan, Kolkata",
+      "type": "Diagnostic Centre & Outdoor Services",
+      "address": "44, S.M. Avenue, Kolkata - 700014",
+      "phones": [
+        "9775996262",
+        "9775996363"
+      ],
+      "email": "info@sonoscanhealthcare.com",
+      "note": "Diagnostic imaging, pathology laboratory and multispeciality outdoor consultation."
+    },
+    {
+      "id": "balurghat",
+      "name": "Sonoscan, Balurghat",
+      "type": "Diagnostic Centre & Outdoor Services",
+      "address": "Thana More, Balurghat, Dakshin Dinajpur, West Bengal 733101",
+      "phones": [
+        "9775990500",
+        "9775990600"
+      ],
+      "email": "info@sonoscanhealthcare.com"
+    },
+    {
+      "id": "gangarampur",
+      "name": "Sonoscan, Gangarampur",
+      "type": "Diagnostic Centre & Outdoor Services",
+      "address": "40, Gangarampur - Tapan Main Road, P.W.D Para, Gangarampur, West Bengal 733124",
+      "phones": [
+        "9775990800",
+        "9775990804"
+      ],
+      "email": "info@sonoscanhealthcare.com"
+    },
+    {
+      "id": "park-clinic-kolkata",
+      "name": "Park Clinic (Park Medical Research & Welfare Society)",
+      "type": "Hospital — Technically Supported by Sonoscan",
+      "address": "4, Gorky Terrace, Kolkata - 700017",
+      "phones": [
+        "9775992022",
+        "9775992024"
+      ],
+      "email": "info@parkclinickolkata.com",
+      "website": "https://www.parkclinickolkata.in/",
+      "note": "NABH-certified multispeciality hospital in Kolkata."
+    }
+  ],
+  "otherUnits": [
+    {
+      "id": "ct-scan-malda-medical-college",
+      "name": "C T Scan Unit at Malda Medical College & Hospital",
+      "address": "Malda Medical College & Hospital, Malda",
+      "phones": [
+        "9775990400"
+      ]
+    },
+    {
+      "id": "buniadpur",
+      "name": "Sonoscan Healthcare Pvt Ltd, Buniadpur",
+      "address": "Laxmi Market, Buniadpur, Dakshin Dinajpur",
+      "phones": [
+        "9775990900"
+      ]
+    },
+    {
+      "id": "balurghat-hospital-more",
+      "name": "Sonoscan Healthcare Pvt Ltd, Balurghat",
+      "address": "Hospital More, Balurghat",
+      "phones": [
+        "9775996998"
+      ]
+    },
+    {
+      "id": "chanchal",
+      "name": "Sonoscan Healthcare Pvt Ltd, Chanchal",
+      "address": "College Road, Chanchal, Malda",
+      "phones": [
+        "9775991393"
+      ]
+    },
+    {
+      "id": "kaliachak",
+      "name": "Sonoscan Healthcare Pvt Ltd, Kaliachak",
+      "address": "Opposite Thana Gate, Kaliachak",
+      "phones": [
+        "9775994778"
+      ]
+    },
+    {
+      "id": "raiganj",
+      "name": "Raiganj Collection Centre",
+      "address": "Town Club Lane, Ukilpara, P.O & P.S - Raiganj, Dist. - Uttar Dinajpur, Pin - 733134",
+      "phones": [
+        "9775991602"
+      ]
+    }
+  ],
   "departments": [
     {
       "id": "general-medicine",
       "name": "General Medicine",
       "shortName": "General Medicine",
-      "icon": "clipboard2-pulse",
-      "image": "/assets/img/health/consultation-4.webp",
+      "icon": "hospital",
+      "image": "/assets/img/departments/general-medicine.jpg",
       "badge": "General Medicine",
       "title": "Department of General Medicine",
       "intro": "Multi-disciplinary outpatient consultation services with experienced physicians and specialists for fever, chronic disease and everyday health concerns.",
@@ -99,14 +210,16 @@
           "description": "Screening and diagnostic support available at the hospital and diagnostic centre.",
           "icon": "search-heart"
         }
-      ]
+      ],
+      "specialityImage": "/assets/img/specialities/general-medicine.png",
+      "heroImage": "/assets/img/departments/hero-general-medicine.jpg"
     },
     {
       "id": "icu",
       "name": "Critical Care & ICU",
       "shortName": "Critical Care",
       "icon": "heart-pulse",
-      "image": "/assets/img/health/emergency-1.webp",
+      "image": "/assets/img/departments/icu.png",
       "badge": "Critical Care",
       "title": "Critical Care & Intensive Care Unit (ICU)",
       "intro": "Round-the-clock critical care for seriously ill, trauma and post-operative patients, supported by a multidisciplinary team and continuous monitoring.",
@@ -162,14 +275,16 @@
           "description": "Critical care management for patients recovering after surgery.",
           "icon": "clipboard2-check"
         }
-      ]
+      ],
+      "specialityImage": "/assets/img/specialities/icu.png",
+      "heroImage": "/assets/img/departments/hero-icu.jpg"
     },
     {
       "id": "orthopaedic",
       "name": "Orthopaedic & Trauma Care",
       "shortName": "Orthopaedics",
-      "icon": "bone",
-      "image": "/assets/img/health/orthopedics-4.webp",
+      "icon": "bandaid",
+      "image": "/assets/img/departments/orthopaedic.png",
       "badge": "Orthopaedics",
       "title": "Orthopedic & Trauma Surgery",
       "intro": "The orthopaedic department focuses on restorative surgeries and advanced spine care, from joint replacement and arthroscopy to complex trauma management.",
@@ -225,14 +340,16 @@
           "description": "Orthopaedic care for sports-related joint and soft tissue injuries.",
           "icon": "trophy"
         }
-      ]
+      ],
+      "specialityImage": "/assets/img/specialities/orthopaedic.png",
+      "heroImage": "/assets/img/departments/hero-orthopaedic.jpg"
     },
     {
       "id": "ent",
       "name": "ENT Surgery",
       "shortName": "ENT",
       "icon": "ear",
-      "image": "/assets/img/health/surgery-2.webp",
+      "image": "/assets/img/departments/ent.png",
       "badge": "ENT",
       "title": "E.N.T Surgery",
       "intro": "Advanced diagnosis and minimally invasive treatment for ear, nose and throat disorders, with modern technology and experienced ENT specialists.",
@@ -288,14 +405,16 @@
           "description": "ENT consultation for children with ear, nose and throat problems.",
           "icon": "people"
         }
-      ]
+      ],
+      "specialityImage": "/assets/img/specialities/ent.png",
+      "heroImage": "/assets/img/departments/hero-ent.jpg"
     },
     {
       "id": "neurosurgery",
       "name": "Neurosurgery",
       "shortName": "Neurosurgery",
-      "icon": "brain",
-      "image": "/assets/img/health/neurology-4.webp",
+      "icon": "cpu",
+      "image": "/assets/img/departments/neurosurgery.png",
       "badge": "Neurosurgery",
       "title": "Neurosurgery",
       "intro": "Advanced surgical care for brain, spine and nervous system disorders, using modern technology and supported by experienced neurosurgeons and critical care.",
@@ -351,14 +470,16 @@
           "description": "Continued monitoring and recovery support after neurosurgery.",
           "icon": "clipboard2-check"
         }
-      ]
+      ],
+      "specialityImage": "/assets/img/specialities/neurosurgery.png",
+      "heroImage": "/assets/img/departments/hero-neurosurgery.jpg"
     },
     {
       "id": "dialysis",
       "name": "Dialysis Care",
       "shortName": "Dialysis",
-      "icon": "droplet",
-      "image": "/assets/img/health/laboratory-3.webp",
+      "icon": "droplet-half",
+      "image": "/assets/img/departments/dialysis.png",
       "badge": "Dialysis",
       "title": "Dialysis Unit",
       "intro": "Safe, advanced and compassionate kidney care with modern dialysis facilities, strict infection control and expert medical supervision.",
@@ -414,105 +535,4184 @@
           "description": "Capacity for around 50 dialysis sessions per day.",
           "icon": "clock-history"
         }
-      ]
+      ],
+      "specialityImage": "/assets/img/specialities/dialysis.png",
+      "heroImage": "/assets/img/departments/hero-dialysis.jpg"
     }
   ],
   "doctors": [
     {
+      "id": "arup-kumar-ghosh",
+      "name": "Arup Kumar Ghosh",
+      "qualification": "MS, FRCS (C.TH)",
+      "specialty": "Cardio Thoracic Surgery",
+      "department": "Cardio Thoracic Surgery",
+      "departmentId": "cardio-thoracic-surgery",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SUN",
+          "time": "11:30 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "abhirup-sinha",
+      "name": "Abhirup Sinha",
+      "qualification": "MD, DM (CARDIOLOGY)",
+      "specialty": "Cardiology",
+      "department": "Cardiology",
+      "departmentId": "cardiology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "TUE",
+          "time": "13:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "arindam-basu",
+      "name": "Arindam Basu",
+      "qualification": "MD, DM (CARDIOLOGY)",
+      "specialty": "Cardiology",
+      "department": "Cardiology",
+      "departmentId": "cardiology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "FRI",
+          "time": "10:00 - 16:00"
+        },
+        {
+          "day": "SAT",
+          "time": "10:00 - 16:00"
+        },
+        {
+          "day": "SUN",
+          "time": "10:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "arnab-ghosh-chaudhury",
+      "name": "Arnab Ghosh Chaudhury",
+      "qualification": "MD, DM (CARDIOLOGY)",
+      "specialty": "Cardiology",
+      "department": "Cardiology",
+      "departmentId": "cardiology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "WED",
+          "time": "10:00 - 16:00"
+        },
+        {
+          "day": "THU",
+          "time": "10:00 - 16:00"
+        },
+        {
+          "day": "SAT",
+          "time": "10:00 - 17:00"
+        },
+        {
+          "day": "SUN",
+          "time": "10:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "b-p-chattopadhyay",
+      "name": "B. P. Chattopadhyay",
+      "qualification": "MD, DM (CARDIOLOGY)",
+      "specialty": "Cardiology",
+      "department": "Cardiology",
+      "departmentId": "cardiology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SUN",
+          "time": "08:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "debdatta-majumdar",
+      "name": "Debdatta Majumdar",
+      "qualification": "MD, DM (CARDIOLOGY), MRCP",
+      "specialty": "Cardiology",
+      "department": "Cardiology",
+      "departmentId": "cardiology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SUN",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "debopriyo-mondal",
+      "name": "Debopriyo Mondal",
+      "qualification": "MD, DM (CARDIOLOGY)",
+      "specialty": "Cardiology",
+      "department": "Cardiology",
+      "departmentId": "cardiology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "TUE",
+          "time": "12:00 - 15:00"
+        }
+      ]
+    },
+    {
+      "id": "md-saiyed-rana",
+      "name": "Md. Saiyed Rana",
+      "qualification": "MD, DNB (CARDIOLOGY)",
+      "specialty": "Cardiology",
+      "department": "Cardiology",
+      "departmentId": "cardiology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "SUN",
+          "time": "09:00 - 10:00"
+        }
+      ]
+    },
+    {
+      "id": "pradyot-kr-jha",
+      "name": "Pradyot Kr. Jha",
+      "qualification": "MD, MRCP",
+      "specialty": "Cardiology",
+      "department": "Cardiology",
+      "departmentId": "cardiology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SUN",
+          "time": "10:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "prajjal-kumar-sinha",
+      "name": "Prajjal Kumar Sinha",
+      "qualification": "MD, DM (CARDIOLOGY)",
+      "specialty": "Cardiology",
+      "department": "Cardiology",
+      "departmentId": "cardiology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "WED",
+          "time": "10:00 - 15:00"
+        }
+      ]
+    },
+    {
+      "id": "pramit-kumar-maji",
+      "name": "Pramit Kumar Maji",
+      "qualification": "MD, DM (CARDIOLOGY)",
+      "specialty": "Cardiology",
+      "department": "Cardiology",
+      "departmentId": "cardiology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "13:00 - 15:00"
+        }
+      ]
+    },
+    {
+      "id": "saptarshi-haldar",
+      "name": "Saptarshi Haldar",
+      "qualification": "MD, DM (CARDIOLOGY)",
+      "specialty": "Cardiology",
+      "department": "Cardiology",
+      "departmentId": "cardiology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "WED",
+          "time": "12:00 - 15:00"
+        }
+      ]
+    },
+    {
+      "id": "shuvadeep-sarkar",
+      "name": "Shuvadeep Sarkar",
+      "qualification": "MD, DM (CARDIOLOGY)",
+      "specialty": "Cardiology",
+      "department": "Cardiology",
+      "departmentId": "cardiology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "12:00 - 15:00"
+        }
+      ]
+    },
+    {
+      "id": "sk-rafijuddin-ahamed",
+      "name": "Sk. Rafijuddin Ahamed",
+      "qualification": "MD, DM (CARDIOLOGY)",
+      "specialty": "Cardiology",
+      "department": "Cardiology",
+      "departmentId": "cardiology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "00:00 - 15:00"
+        },
+        {
+          "day": "TUE",
+          "time": "11:00 - 15:00"
+        },
+        {
+          "day": "WED",
+          "time": "01:00 - 15:00"
+        },
+        {
+          "day": "THU",
+          "time": "11:00 - 15:00"
+        },
+        {
+          "day": "FRI",
+          "time": "14:00 - 15:00"
+        },
+        {
+          "day": "SAT",
+          "time": "02:00 - 15:00"
+        },
+        {
+          "day": "SUN",
+          "time": "12:00 - 13:00"
+        }
+      ]
+    },
+    {
+      "id": "soumik-ghosh",
+      "name": "Soumik Ghosh",
+      "qualification": "MD, DM (CARDIOLOGY)",
+      "specialty": "Cardiology",
+      "department": "Cardiology",
+      "departmentId": "cardiology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "10:00 - 16:00"
+        },
+        {
+          "day": "SUN",
+          "time": "10:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "subhra-aditya",
+      "name": "Subhra Aditya",
+      "qualification": "MD, DM (CARDIOLOGY)",
+      "specialty": "Cardiology",
+      "department": "Cardiology",
+      "departmentId": "cardiology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "12:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "subhro-sekhar-chakraborty",
+      "name": "Subhro Sekhar Chakraborty",
+      "qualification": "MD, DM (CARDIOLOGY)",
+      "specialty": "Cardiology",
+      "department": "Cardiology",
+      "departmentId": "cardiology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "WED",
+          "time": "12:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "h-das",
+      "name": "H. Das",
+      "qualification": "DTM & H, MD (TB & RESPIRATORY DIS.)",
+      "specialty": "Chest Medicine",
+      "department": "Chest Medicine",
+      "departmentId": "chest-medicine",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "11:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "m-n-hoque",
+      "name": "M. N. Hoque",
+      "qualification": "MBBS, DPH, MD(RESPIRATORY MEDICINE)",
+      "specialty": "Chest Medicine",
+      "department": "Chest Medicine",
+      "departmentId": "chest-medicine",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "16:00 - 18:00"
+        },
+        {
+          "day": "TUE",
+          "time": "16:00 - 18:00"
+        },
+        {
+          "day": "THU",
+          "time": "16:00 - 18:00"
+        }
+      ]
+    },
+    {
+      "id": "priyanka-ghosh",
+      "name": "Priyanka Ghosh",
+      "qualification": "MD (PULMONARY MED), DNB (RESPIRATORY DIS.)",
+      "specialty": "Chest Medicine",
+      "department": "Chest Medicine",
+      "departmentId": "chest-medicine",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SUN",
+          "time": "10:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "sourav-mozumder",
+      "name": "Sourav Mozumder",
+      "qualification": "MBBS, MD (RESPIRATORY MEDICINE)",
+      "specialty": "Chest Medicine",
+      "department": "Chest Medicine",
+      "departmentId": "chest-medicine",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "17:00 - 18:00"
+        },
+        {
+          "day": "MON",
+          "time": "10:00 - 13:00"
+        },
+        {
+          "day": "TUE",
+          "time": "17:00 - 18:00"
+        },
+        {
+          "day": "TUE",
+          "time": "10:00 - 13:00"
+        },
+        {
+          "day": "WED",
+          "time": "10:00 - 13:00"
+        },
+        {
+          "day": "THU",
+          "time": "10:00 - 13:00"
+        },
+        {
+          "day": "FRI",
+          "time": "17:00 - 18:00"
+        },
+        {
+          "day": "FRI",
+          "time": "10:00 - 13:00"
+        }
+      ]
+    },
+    {
+      "id": "md-rahamat",
+      "name": "Md. Rahamat",
+      "qualification": "MBBS, MD (DERM.VEN. & LEP)",
+      "specialty": "Dermatology",
+      "department": "Dermatology",
+      "departmentId": "dermatology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "15:00 - 17:00"
+        },
+        {
+          "day": "SAT",
+          "time": "10:30 - 14:00"
+        }
+      ]
+    },
+    {
+      "id": "nilendu-sarma",
+      "name": "Nilendu Sarma",
+      "qualification": "MBBS, MD (DERM. VEN & LEP),F.R.C.P.",
+      "specialty": "Dermatology",
+      "department": "Dermatology",
+      "departmentId": "dermatology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "WED",
+          "time": "14:00 - 15:00"
+        },
+        {
+          "day": "WED",
+          "time": "09:00 - 10:00"
+        },
+        {
+          "day": "THU",
+          "time": "14:00 - 15:00"
+        },
+        {
+          "day": "THU",
+          "time": "09:00 - 10:00"
+        }
+      ]
+    },
+    {
+      "id": "p-k-datta",
+      "name": "P. K. Datta",
+      "qualification": "MBBS, MD (DERMATOLOGY)",
+      "specialty": "Dermatology",
+      "department": "Dermatology",
+      "departmentId": "dermatology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "09:00 - 12:00"
+        },
+        {
+          "day": "SUN",
+          "time": "09:00 - 14:00"
+        }
+      ]
+    },
+    {
+      "id": "r-chaudhuri",
+      "name": "R. Chaudhuri",
+      "qualification": "MBBS, MD (DERM.VEN & LEP)",
+      "specialty": "Dermatology",
+      "department": "Dermatology",
+      "departmentId": "dermatology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "17:00 - 18:00"
+        },
+        {
+          "day": "MON",
+          "time": "10:00 - 13:00"
+        },
+        {
+          "day": "TUE",
+          "time": "17:00 - 18:00"
+        },
+        {
+          "day": "TUE",
+          "time": "10:00 - 13:00"
+        },
+        {
+          "day": "WED",
+          "time": "17:00 - 18:00"
+        },
+        {
+          "day": "WED",
+          "time": "10:00 - 13:00"
+        },
+        {
+          "day": "THU",
+          "time": "17:00 - 18:00"
+        },
+        {
+          "day": "THU",
+          "time": "10:00 - 13:00"
+        },
+        {
+          "day": "FRI",
+          "time": "17:00 - 18:00"
+        },
+        {
+          "day": "FRI",
+          "time": "10:00 - 13:00"
+        }
+      ]
+    },
+    {
+      "id": "amrita-basu",
+      "name": "Amrita Basu",
+      "qualification": "MBBS, MS (ENT)",
+      "specialty": "ENT",
+      "department": "ENT",
+      "departmentId": "ent",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "09:30 - 10:30"
+        },
+        {
+          "day": "TUE",
+          "time": "09:30 - 10:30"
+        },
+        {
+          "day": "WED",
+          "time": "09:30 - 10:30"
+        },
+        {
+          "day": "THU",
+          "time": "09:30 - 10:30"
+        },
+        {
+          "day": "FRI",
+          "time": "09:30 - 10:30"
+        }
+      ]
+    },
+    {
+      "id": "bikramjit-dhar",
+      "name": "Bikramjit Dhar",
+      "qualification": "MBBS, MS (ENT)",
+      "specialty": "ENT",
+      "department": "ENT",
+      "departmentId": "ent",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "19:30 - 20:00"
+        },
+        {
+          "day": "MON",
+          "time": "09:30 - 14:00"
+        },
+        {
+          "day": "TUE",
+          "time": "19:30 - 20:00"
+        },
+        {
+          "day": "TUE",
+          "time": "09:30 - 14:00"
+        },
+        {
+          "day": "WED",
+          "time": "19:30 - 20:00"
+        },
+        {
+          "day": "WED",
+          "time": "09:30 - 14:00"
+        },
+        {
+          "day": "THU",
+          "time": "19:30 - 20:00"
+        },
+        {
+          "day": "THU",
+          "time": "09:30 - 14:00"
+        },
+        {
+          "day": "FRI",
+          "time": "19:30 - 20:00"
+        },
+        {
+          "day": "FRI",
+          "time": "09:30 - 14:00"
+        },
+        {
+          "day": "SAT",
+          "time": "19:30 - 20:00"
+        },
+        {
+          "day": "SAT",
+          "time": "09:30 - 14:00"
+        },
+        {
+          "day": "SUN",
+          "time": "09:30 - 14:00"
+        }
+      ]
+    },
+    {
+      "id": "kallol-pal",
+      "name": "Kallol Pal",
+      "qualification": "MBBS, DLO",
+      "specialty": "ENT",
+      "department": "ENT",
+      "departmentId": "ent",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SUN",
+          "time": "09:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "md-khurshid-pervej",
+      "name": "Md. Khurshid Pervej",
+      "qualification": "MBBS, MS (ENT)",
+      "specialty": "ENT",
+      "department": "ENT",
+      "departmentId": "ent",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "18:30 - 19:00"
+        },
+        {
+          "day": "MON",
+          "time": "11:00 - 14:00"
+        },
+        {
+          "day": "TUE",
+          "time": "18:30 - 19:00"
+        },
+        {
+          "day": "TUE",
+          "time": "11:00 - 14:00"
+        },
+        {
+          "day": "WED",
+          "time": "18:30 - 19:00"
+        },
+        {
+          "day": "WED",
+          "time": "11:00 - 14:00"
+        },
+        {
+          "day": "THU",
+          "time": "18:30 - 19:00"
+        },
+        {
+          "day": "THU",
+          "time": "11:00 - 14:00"
+        },
+        {
+          "day": "FRI",
+          "time": "18:30 - 19:00"
+        },
+        {
+          "day": "FRI",
+          "time": "11:00 - 14:00"
+        },
+        {
+          "day": "SAT",
+          "time": "18:30 - 19:00"
+        },
+        {
+          "day": "SAT",
+          "time": "11:00 - 14:00"
+        },
+        {
+          "day": "SUN",
+          "time": "11:00 - 14:00"
+        }
+      ]
+    },
+    {
+      "id": "saiyeda-zeba-islam",
+      "name": "Saiyeda Zeba Islam",
+      "qualification": "MBBS, MS (ENT)",
+      "specialty": "ENT",
+      "department": "ENT",
+      "departmentId": "ent",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "10:00 - 13:00"
+        },
+        {
+          "day": "TUE",
+          "time": "10:00 - 13:00"
+        },
+        {
+          "day": "WED",
+          "time": "10:00 - 13:00"
+        },
+        {
+          "day": "THU",
+          "time": "10:00 - 13:00"
+        },
+        {
+          "day": "FRI",
+          "time": "10:00 - 13:00"
+        },
+        {
+          "day": "SAT",
+          "time": "10:00 - 13:00"
+        }
+      ]
+    },
+    {
+      "id": "subhashis-roy",
+      "name": "Subhashis Roy",
+      "qualification": "MBBS, MS (ENT)",
+      "specialty": "ENT",
+      "department": "ENT",
+      "departmentId": "ent",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "10:00 - 15:00"
+        },
+        {
+          "day": "TUE",
+          "time": "10:00 - 15:00"
+        },
+        {
+          "day": "WED",
+          "time": "10:00 - 15:00"
+        },
+        {
+          "day": "THU",
+          "time": "10:00 - 15:00"
+        },
+        {
+          "day": "FRI",
+          "time": "10:00 - 15:00"
+        },
+        {
+          "day": "SAT",
+          "time": "10:00 - 15:00"
+        }
+      ]
+    },
+    {
+      "id": "abhirup-banerjee",
+      "name": "Abhirup Banerjee",
+      "qualification": "MD, DM (ENDOCRINOLOGY)",
+      "specialty": "Endocrinology",
+      "department": "Endocrinology",
+      "departmentId": "endocrinology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "THU",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "arijit-singha",
+      "name": "Arijit Singha",
+      "qualification": "MD, DM (ENDOCRINOLOGY)",
+      "specialty": "Endocrinology",
+      "department": "Endocrinology",
+      "departmentId": "endocrinology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SUN",
+          "time": "09:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "arindam-ray",
+      "name": "Arindam Ray",
+      "qualification": "MD, DM (ENDOCRINOLOGY)",
+      "specialty": "Endocrinology",
+      "department": "Endocrinology",
+      "departmentId": "endocrinology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "THU",
+          "time": "09:00 - 18:00"
+        },
+        {
+          "day": "SUN",
+          "time": "09:00 - 18:00"
+        }
+      ]
+    },
+    {
+      "id": "d-biswas",
+      "name": "D. Biswas",
+      "qualification": "MD, DM (ENDOCRINOLOGY)",
+      "specialty": "Endocrinology",
+      "department": "Endocrinology",
+      "departmentId": "endocrinology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "FRI",
+          "time": "09:00 - 18:00"
+        },
+        {
+          "day": "SAT",
+          "time": "09:00 - 18:00"
+        },
+        {
+          "day": "SUN",
+          "time": "09:00 - 18:00"
+        }
+      ]
+    },
+    {
+      "id": "md-ramiz-raja",
+      "name": "Md. Ramiz Raja",
+      "qualification": "MD, DM (ENDOCRINOLOGY)",
+      "specialty": "Endocrinology",
+      "department": "Endocrinology",
+      "departmentId": "endocrinology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "pallab-sinha",
+      "name": "Pallab Sinha",
+      "qualification": "MD, DM (ENDOCRINOLOGY)",
+      "specialty": "Endocrinology",
+      "department": "Endocrinology",
+      "departmentId": "endocrinology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "silima-s-tarenia",
+      "name": "Silima S. Tarenia",
+      "qualification": "MD, DM (ENDOCRINOLOGY)",
+      "specialty": "Endocrinology",
+      "department": "Endocrinology",
+      "departmentId": "endocrinology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "FRI",
+          "time": "09:30 - 17:00"
+        },
+        {
+          "day": "SAT",
+          "time": "09:30 - 17:00"
+        },
+        {
+          "day": "SUN",
+          "time": "09:30 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "soham-tarafdar",
+      "name": "Soham Tarafdar",
+      "qualification": "MD, DM (ENDOCRINOLOGY)",
+      "specialty": "Endocrinology",
+      "department": "Endocrinology",
+      "departmentId": "endocrinology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "09:00 - 17:00"
+        },
+        {
+          "day": "SUN",
+          "time": "09:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "soumita-mandal",
+      "name": "Soumita Mandal",
+      "qualification": "MD, DM (ENDOCRINOLOGY)",
+      "specialty": "Endocrinology",
+      "department": "Endocrinology",
+      "departmentId": "endocrinology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "THU",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "t-sanyal",
+      "name": "T. Sanyal",
+      "qualification": "MD, DM (ENDOCRINOLOGY)",
+      "specialty": "Endocrinology",
+      "department": "Endocrinology",
+      "departmentId": "endocrinology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "10:00 - 17:00"
+        },
+        {
+          "day": "SUN",
+          "time": "10:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "abhijit-chowdhury",
+      "name": "Abhijit Chowdhury",
+      "qualification": "MD, DM (GASTROENTEROLGY)",
+      "specialty": "Gastroenterology",
+      "department": "Gastroenterology",
+      "departmentId": "gastroenterology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "THU",
+          "time": "09:00 - 14:00"
+        }
+      ]
+    },
+    {
+      "id": "ankan-saha",
+      "name": "Ankan Saha",
+      "qualification": "MD, DM (GASTROENTEROLOGY)",
+      "specialty": "Gastroenterology",
+      "department": "Gastroenterology",
+      "departmentId": "gastroenterology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "16:00 - 18:00"
+        },
+        {
+          "day": "SUN",
+          "time": "16:00 - 18:00"
+        }
+      ]
+    },
+    {
+      "id": "anup-sarkar",
+      "name": "Anup Sarkar",
+      "qualification": "MD, DM (GASTROENTEROLOGY)",
+      "specialty": "Gastroenterology",
+      "department": "Gastroenterology",
+      "departmentId": "gastroenterology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "WED",
+          "time": "16:00 - 18:00"
+        }
+      ]
+    },
+    {
+      "id": "arnab-sarkar",
+      "name": "Arnab Sarkar",
+      "qualification": "MD, DRNB (GASTROENTEROLOGY)",
+      "specialty": "Gastroenterology",
+      "department": "Gastroenterology",
+      "departmentId": "gastroenterology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "WED",
+          "time": "16:00 - 18:00"
+        }
+      ]
+    },
+    {
+      "id": "biswajit-banik",
+      "name": "Biswajit Banik",
+      "qualification": "MD, DM (GASTROENTEROLOGIST)",
+      "specialty": "Gastroenterology",
+      "department": "Gastroenterology",
+      "departmentId": "gastroenterology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "TUE",
+          "time": "15:00 - 16:00"
+        },
+        {
+          "day": "WED",
+          "time": "16:00 - 18:00"
+        },
+        {
+          "day": "FRI",
+          "time": "16:00 - 18:00"
+        },
+        {
+          "day": "SAT",
+          "time": "16:00 - 18:00"
+        },
+        {
+          "day": "SUN",
+          "time": "16:00 - 18:00"
+        }
+      ]
+    },
+    {
+      "id": "chandan-kumar-das",
+      "name": "Chandan Kumar Das",
+      "qualification": "MD, DM (GASTROENTEROLOGY)",
+      "specialty": "Gastroenterology",
+      "department": "Gastroenterology",
+      "departmentId": "gastroenterology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "FRI",
+          "time": "16:00 - 18:00"
+        },
+        {
+          "day": "SAT",
+          "time": "16:00 - 18:00"
+        },
+        {
+          "day": "SUN",
+          "time": "16:00 - 18:00"
+        }
+      ]
+    },
+    {
+      "id": "chandan-sharma",
+      "name": "Chandan Sharma",
+      "qualification": "MD, DM (GASTROENTEROLOGY)",
+      "specialty": "Gastroenterology",
+      "department": "Gastroenterology",
+      "departmentId": "gastroenterology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "16:00 - 18:00"
+        },
+        {
+          "day": "SUN",
+          "time": "16:00 - 18:00"
+        }
+      ]
+    },
+    {
+      "id": "rahul-malind-gupta",
+      "name": "Rahul Malind Gupta",
+      "qualification": "MD, DM (GASTROENTEROLOGY)",
+      "specialty": "Gastroenterology",
+      "department": "Gastroenterology",
+      "departmentId": "gastroenterology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "16:00 - 18:00"
+        },
+        {
+          "day": "SUN",
+          "time": "16:00 - 18:00"
+        }
+      ]
+    },
+    {
+      "id": "souradip-mukherjee",
+      "name": "Souradip Mukherjee",
+      "qualification": "MD, DM (GASTROENTEROLOGY)",
+      "specialty": "Gastroenterology",
+      "department": "Gastroenterology",
+      "departmentId": "gastroenterology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "TUE",
+          "time": "16:00 - 18:00"
+        },
+        {
+          "day": "WED",
+          "time": "16:00 - 18:00"
+        },
+        {
+          "day": "SUN",
+          "time": "16:00 - 18:00"
+        }
+      ]
+    },
+    {
+      "id": "pranabes-ray",
+      "name": "Pranabes Ray",
+      "qualification": "MBBS, MD (PHYSIOLOGY)",
+      "specialty": "General Physician",
+      "department": "General Physician",
+      "departmentId": "general-physician",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "10:00 - 17:00"
+        },
+        {
+          "day": "TUE",
+          "time": "10:00 - 17:00"
+        },
+        {
+          "day": "WED",
+          "time": "10:00 - 17:00"
+        },
+        {
+          "day": "THU",
+          "time": "10:00 - 17:00"
+        },
+        {
+          "day": "FRI",
+          "time": "10:00 - 17:00"
+        },
+        {
+          "day": "SAT",
+          "time": "10:00 - 17:00"
+        },
+        {
+          "day": "SUN",
+          "time": "11:00 - 13:00"
+        }
+      ]
+    },
+    {
+      "id": "sudipta-ray",
+      "name": "Sudipta Ray",
+      "qualification": "MBBS",
+      "specialty": "General Physician",
+      "department": "General Physician",
+      "departmentId": "general-physician",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "15:00 - 15:30"
+        },
+        {
+          "day": "TUE",
+          "time": "15:00 - 15:30"
+        },
+        {
+          "day": "WED",
+          "time": "15:00 - 15:30"
+        },
+        {
+          "day": "THU",
+          "time": "15:00 - 15:30"
+        },
+        {
+          "day": "FRI",
+          "time": "15:00 - 15:30"
+        },
+        {
+          "day": "SAT",
+          "time": "15:00 - 15:30"
+        }
+      ]
+    },
+    {
+      "id": "agami-bhowmick",
+      "name": "Agami Bhowmick",
+      "qualification": "MBBS, MS (OBST. & GYNAE.)",
+      "specialty": "Gynaecology",
+      "department": "Gynaecology",
+      "departmentId": "gynaecology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "WED",
+          "time": "17:00 - 18:00"
+        },
+        {
+          "day": "WED",
+          "time": "09:00 - 13:00"
+        },
+        {
+          "day": "THU",
+          "time": "17:00 - 18:00"
+        },
+        {
+          "day": "THU",
+          "time": "09:00 - 13:00"
+        },
+        {
+          "day": "FRI",
+          "time": "17:00 - 18:00"
+        },
+        {
+          "day": "FRI",
+          "time": "09:00 - 13:00"
+        },
+        {
+          "day": "SAT",
+          "time": "17:00 - 18:00"
+        },
+        {
+          "day": "SAT",
+          "time": "09:00 - 13:00"
+        },
+        {
+          "day": "SUN",
+          "time": "17:00 - 18:00"
+        },
+        {
+          "day": "SUN",
+          "time": "09:00 - 13:00"
+        }
+      ]
+    },
+    {
+      "id": "amrita-sarkar",
+      "name": "Amrita Sarkar",
+      "qualification": "MBBS, DGO",
+      "specialty": "Gynaecology",
+      "department": "Gynaecology",
+      "departmentId": "gynaecology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "10:00 - 12:00"
+        },
+        {
+          "day": "TUE",
+          "time": "10:00 - 12:00"
+        },
+        {
+          "day": "WED",
+          "time": "10:00 - 12:00"
+        },
+        {
+          "day": "THU",
+          "time": "10:00 - 12:00"
+        },
+        {
+          "day": "FRI",
+          "time": "10:00 - 12:00"
+        }
+      ]
+    },
+    {
+      "id": "kalyan-kr-misra",
+      "name": "Kalyan Kr Misra",
+      "qualification": "DGO, MD (OBST. & GYNAE.)",
+      "specialty": "Gynaecology",
+      "department": "Gynaecology",
+      "departmentId": "gynaecology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "16:00 - 18:00"
+        },
+        {
+          "day": "TUE",
+          "time": "16:00 - 18:00"
+        },
+        {
+          "day": "WED",
+          "time": "16:00 - 18:00"
+        },
+        {
+          "day": "THU",
+          "time": "16:00 - 18:00"
+        },
+        {
+          "day": "FRI",
+          "time": "16:00 - 18:00"
+        },
+        {
+          "day": "SAT",
+          "time": "16:00 - 18:00"
+        }
+      ]
+    },
+    {
+      "id": "md-kamal-hasan",
+      "name": "Md. Kamal Hasan",
+      "qualification": "MBBS, MS (OBST & GYNAE)",
+      "specialty": "Gynaecology",
+      "department": "Gynaecology",
+      "departmentId": "gynaecology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "17:00 - 18:00"
+        },
+        {
+          "day": "MON",
+          "time": "09:00 - 13:00"
+        },
+        {
+          "day": "TUE",
+          "time": "17:00 - 18:00"
+        },
+        {
+          "day": "TUE",
+          "time": "09:00 - 13:00"
+        },
+        {
+          "day": "WED",
+          "time": "17:00 - 18:00"
+        },
+        {
+          "day": "WED",
+          "time": "09:00 - 13:00"
+        },
+        {
+          "day": "THU",
+          "time": "17:00 - 18:00"
+        },
+        {
+          "day": "THU",
+          "time": "09:00 - 13:00"
+        },
+        {
+          "day": "FRI",
+          "time": "17:00 - 18:00"
+        },
+        {
+          "day": "FRI",
+          "time": "09:00 - 13:00"
+        },
+        {
+          "day": "SAT",
+          "time": "17:00 - 18:00"
+        },
+        {
+          "day": "SAT",
+          "time": "09:00 - 13:00"
+        }
+      ]
+    },
+    {
+      "id": "rahul-chaudhuri",
+      "name": "Rahul Chaudhuri",
+      "qualification": "MBBS, MS (OBST. & GYNAE.), DNB (OBST. & GYNAE.)",
+      "specialty": "Gynaecology",
+      "department": "Gynaecology",
+      "departmentId": "gynaecology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "10:00 - 13:00"
+        },
+        {
+          "day": "TUE",
+          "time": "10:00 - 13:00"
+        },
+        {
+          "day": "WED",
+          "time": "10:00 - 13:00"
+        },
+        {
+          "day": "THU",
+          "time": "10:00 - 13:00"
+        },
+        {
+          "day": "FRI",
+          "time": "10:00 - 13:00"
+        }
+      ]
+    },
+    {
+      "id": "rupsa-majumdar",
+      "name": "Rupsa Majumdar",
+      "qualification": "MBBS, MS (OBST. & GYNAE.)",
+      "specialty": "Gynaecology",
+      "department": "Gynaecology",
+      "departmentId": "gynaecology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "18:00 - 19:00"
+        },
+        {
+          "day": "MON",
+          "time": "10:30 - 13:00"
+        },
+        {
+          "day": "TUE",
+          "time": "18:00 - 19:00"
+        },
+        {
+          "day": "TUE",
+          "time": "10:30 - 13:00"
+        },
+        {
+          "day": "WED",
+          "time": "18:00 - 19:00"
+        },
+        {
+          "day": "WED",
+          "time": "10:30 - 13:00"
+        },
+        {
+          "day": "THU",
+          "time": "18:00 - 19:00"
+        },
+        {
+          "day": "THU",
+          "time": "10:30 - 13:00"
+        },
+        {
+          "day": "FRI",
+          "time": "18:00 - 19:00"
+        },
+        {
+          "day": "FRI",
+          "time": "10:30 - 13:00"
+        },
+        {
+          "day": "SAT",
+          "time": "17:30 - 19:00"
+        },
+        {
+          "day": "SAT",
+          "time": "10:30 - 13:00"
+        }
+      ]
+    },
+    {
+      "id": "soumya-kanti-barman",
+      "name": "Soumya Kanti Barman",
+      "qualification": "MBBS, MS (OBST. & GYNAE.)",
+      "specialty": "Gynaecology",
+      "department": "Gynaecology",
+      "departmentId": "gynaecology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "17:00 - 17:30"
+        },
+        {
+          "day": "TUE",
+          "time": "17:00 - 17:30"
+        },
+        {
+          "day": "WED",
+          "time": "17:00 - 17:30"
+        },
+        {
+          "day": "THU",
+          "time": "17:00 - 17:30"
+        },
+        {
+          "day": "FRI",
+          "time": "17:00 - 17:30"
+        }
+      ]
+    },
+    {
+      "id": "kusumita-mandal-roy",
+      "name": "Kusumita Mandal (Roy)",
+      "qualification": "MD, DM (CLINICAL HAEMATOLOGY)",
+      "specialty": "Haematology",
+      "department": "Haematology",
+      "departmentId": "haematology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "10:30 - 16:00"
+        },
+        {
+          "day": "FRI",
+          "time": "10:30 - 16:00"
+        },
+        {
+          "day": "SAT",
+          "time": "10:30 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "siddhartha-sankar-ray",
+      "name": "Siddhartha Sankar Ray",
+      "qualification": "MD, DNB, DM (HAEMATOLOGY)",
+      "specialty": "Haematology",
+      "department": "Haematology",
+      "departmentId": "haematology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SUN",
+          "time": "09:00 - 15:00"
+        }
+      ]
+    },
+    {
+      "id": "sisir-kumar-patra",
+      "name": "Sisir Kumar Patra",
+      "qualification": "MD, DNB (HAEMATOLOGY)",
+      "specialty": "Haematology",
+      "department": "Haematology",
+      "departmentId": "haematology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SUN",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "sudip-roy",
+      "name": "Sudip Roy",
+      "qualification": "MD, DM (CLINICAL HAEMATOLOGY)",
+      "specialty": "Haematology",
+      "department": "Haematology",
+      "departmentId": "haematology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "FRI",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "abhishek-mondal",
+      "name": "Abhishek Mondal",
+      "qualification": "MBBS, MS (GENERAL SURGERY)",
+      "specialty": "Lap. & General Surgery",
+      "department": "Lap. & General Surgery",
+      "departmentId": "lap-general-surgery",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "18:00 - 18:30"
+        },
+        {
+          "day": "MON",
+          "time": "11:00 - 14:00"
+        },
+        {
+          "day": "TUE",
+          "time": "18:00 - 18:30"
+        },
+        {
+          "day": "TUE",
+          "time": "11:00 - 14:00"
+        },
+        {
+          "day": "WED",
+          "time": "18:00 - 18:30"
+        },
+        {
+          "day": "WED",
+          "time": "11:00 - 14:00"
+        },
+        {
+          "day": "THU",
+          "time": "18:00 - 18:30"
+        },
+        {
+          "day": "THU",
+          "time": "11:00 - 14:00"
+        },
+        {
+          "day": "FRI",
+          "time": "18:00 - 18:30"
+        },
+        {
+          "day": "FRI",
+          "time": "11:00 - 14:00"
+        },
+        {
+          "day": "SAT",
+          "time": "18:00 - 18:30"
+        },
+        {
+          "day": "SAT",
+          "time": "11:00 - 14:00"
+        },
+        {
+          "day": "SUN",
+          "time": "18:00 - 18:30"
+        },
+        {
+          "day": "SUN",
+          "time": "11:00 - 14:00"
+        }
+      ]
+    },
+    {
+      "id": "d-mabood",
+      "name": "D. Mabood",
+      "qualification": "MBBS, MS (GENERAL SURGERY)",
+      "specialty": "Lap. & General Surgery",
+      "department": "Lap. & General Surgery",
+      "departmentId": "lap-general-surgery",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "11:00 - 13:00"
+        },
+        {
+          "day": "TUE",
+          "time": "11:00 - 13:00"
+        },
+        {
+          "day": "WED",
+          "time": "11:00 - 13:00"
+        },
+        {
+          "day": "THU",
+          "time": "11:00 - 13:00"
+        },
+        {
+          "day": "FRI",
+          "time": "11:00 - 12:00"
+        },
+        {
+          "day": "SAT",
+          "time": "11:00 - 13:00"
+        },
+        {
+          "day": "SUN",
+          "time": "11:00 - 12:00"
+        }
+      ]
+    },
+    {
+      "id": "debasis-dhar",
+      "name": "Debasis Dhar",
+      "qualification": "MBBS, MS (GENERAL SURGERY)",
+      "specialty": "Lap. & General Surgery",
+      "department": "Lap. & General Surgery",
+      "departmentId": "lap-general-surgery",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "09:30 - 11:00"
+        },
+        {
+          "day": "TUE",
+          "time": "09:30 - 11:00"
+        },
+        {
+          "day": "WED",
+          "time": "09:30 - 11:00"
+        },
+        {
+          "day": "THU",
+          "time": "14:00 - 15:00"
+        },
+        {
+          "day": "FRI",
+          "time": "09:30 - 11:00"
+        }
+      ]
+    },
+    {
+      "id": "arun-kumar-saha",
+      "name": "Arun Kumar Saha",
+      "qualification": "MBBS, MD (MEDICINE)",
+      "specialty": "Medicine",
+      "department": "Medicine",
+      "departmentId": "medicine",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "TUE",
+          "time": "18:00 - 19:00"
+        },
+        {
+          "day": "TUE",
+          "time": "10:00 - 13:00"
+        },
+        {
+          "day": "WED",
+          "time": "18:00 - 19:00"
+        },
+        {
+          "day": "WED",
+          "time": "10:00 - 13:00"
+        },
+        {
+          "day": "THU",
+          "time": "18:00 - 19:00"
+        },
+        {
+          "day": "THU",
+          "time": "10:00 - 13:00"
+        },
+        {
+          "day": "FRI",
+          "time": "18:00 - 19:00"
+        },
+        {
+          "day": "FRI",
+          "time": "10:00 - 13:00"
+        },
+        {
+          "day": "SAT",
+          "time": "18:00 - 19:00"
+        },
+        {
+          "day": "SAT",
+          "time": "10:00 - 13:00"
+        }
+      ]
+    },
+    {
+      "id": "asim-saha",
+      "name": "Asim Saha",
+      "qualification": "MBBS, MD (MEDICINE)",
+      "specialty": "Medicine",
+      "department": "Medicine",
+      "departmentId": "medicine",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "09:00 - 17:00"
+        },
+        {
+          "day": "TUE",
+          "time": "09:00 - 17:00"
+        },
+        {
+          "day": "THU",
+          "time": "09:00 - 17:00"
+        },
+        {
+          "day": "FRI",
+          "time": "09:00 - 17:00"
+        },
+        {
+          "day": "SAT",
+          "time": "09:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "atanu-acharyya",
+      "name": "Atanu Acharyya",
+      "qualification": "MBBS, MD (MEDICINE)",
+      "specialty": "Medicine",
+      "department": "Medicine",
+      "departmentId": "medicine",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "11:00 - 17:00"
+        },
+        {
+          "day": "TUE",
+          "time": "11:00 - 17:00"
+        },
+        {
+          "day": "WED",
+          "time": "11:00 - 17:00"
+        },
+        {
+          "day": "THU",
+          "time": "11:00 - 17:00"
+        },
+        {
+          "day": "SAT",
+          "time": "11:00 - 17:00"
+        },
+        {
+          "day": "SUN",
+          "time": "11:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "bapilal-bala",
+      "name": "Bapilal Bala",
+      "qualification": "MBBS, MD (MEDICINE)",
+      "specialty": "Medicine",
+      "department": "Medicine",
+      "departmentId": "medicine",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "09:00 - 12:00"
+        },
+        {
+          "day": "TUE",
+          "time": "09:00 - 12:00"
+        },
+        {
+          "day": "WED",
+          "time": "09:00 - 10:00"
+        },
+        {
+          "day": "THU",
+          "time": "09:00 - 12:00"
+        },
+        {
+          "day": "FRI",
+          "time": "09:00 - 12:00"
+        }
+      ]
+    },
+    {
+      "id": "bikram-kr-saha",
+      "name": "Bikram Kr. Saha",
+      "qualification": "MBBS, MD (MEDICINE)",
+      "specialty": "Medicine",
+      "department": "Medicine",
+      "departmentId": "medicine",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "15:00 - 18:00"
+        },
+        {
+          "day": "TUE",
+          "time": "14:00 - 18:00"
+        },
+        {
+          "day": "WED",
+          "time": "14:00 - 18:00"
+        },
+        {
+          "day": "THU",
+          "time": "14:00 - 18:00"
+        },
+        {
+          "day": "FRI",
+          "time": "14:00 - 18:00"
+        },
+        {
+          "day": "SAT",
+          "time": "14:00 - 18:00"
+        }
+      ]
+    },
+    {
+      "id": "pijush-kanti-mandal",
+      "name": "Pijush Kanti Mandal",
+      "qualification": "MBBS, MD (MEDICINE)",
+      "specialty": "Medicine",
+      "department": "Medicine",
+      "departmentId": "medicine",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "10:30 - 17:00"
+        },
+        {
+          "day": "TUE",
+          "time": "10:30 - 17:00"
+        },
+        {
+          "day": "WED",
+          "time": "10:30 - 17:00"
+        },
+        {
+          "day": "THU",
+          "time": "12:00 - 17:00"
+        },
+        {
+          "day": "SAT",
+          "time": "12:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "sankha-jyoti-saha",
+      "name": "Sankha Jyoti Saha",
+      "qualification": "MBBS, MD (MEDICINE)",
+      "specialty": "Medicine",
+      "department": "Medicine",
+      "departmentId": "medicine",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "17:30 - 18:00"
+        },
+        {
+          "day": "MON",
+          "time": "10:00 - 14:00"
+        },
+        {
+          "day": "TUE",
+          "time": "17:30 - 18:00"
+        },
+        {
+          "day": "TUE",
+          "time": "10:00 - 14:00"
+        },
+        {
+          "day": "WED",
+          "time": "17:30 - 18:00"
+        },
+        {
+          "day": "WED",
+          "time": "10:00 - 14:00"
+        },
+        {
+          "day": "THU",
+          "time": "17:30 - 18:00"
+        },
+        {
+          "day": "THU",
+          "time": "10:00 - 14:00"
+        },
+        {
+          "day": "FRI",
+          "time": "17:30 - 18:00"
+        },
+        {
+          "day": "FRI",
+          "time": "10:00 - 14:00"
+        },
+        {
+          "day": "SAT",
+          "time": "17:30 - 18:00"
+        },
+        {
+          "day": "SAT",
+          "time": "10:00 - 14:00"
+        },
+        {
+          "day": "SUN",
+          "time": "10:00 - 14:00"
+        }
+      ]
+    },
+    {
+      "id": "sk-rousan-zaman",
+      "name": "Sk. Rousan Zaman",
+      "qualification": "MBBS, MD (MEDICINE)",
+      "specialty": "Medicine",
+      "department": "Medicine",
+      "departmentId": "medicine",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "10:00 - 17:00"
+        },
+        {
+          "day": "TUE",
+          "time": "10:00 - 17:00"
+        },
+        {
+          "day": "WED",
+          "time": "10:00 - 17:00"
+        },
+        {
+          "day": "FRI",
+          "time": "11:00 - 17:00"
+        },
+        {
+          "day": "SAT",
+          "time": "11:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "swapan-sarkar",
+      "name": "Swapan Sarkar",
+      "qualification": "MBBS, MD (MEDICINE)",
+      "specialty": "Medicine",
+      "department": "Medicine",
+      "departmentId": "medicine",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "11:00 - 14:00"
+        },
+        {
+          "day": "SUN",
+          "time": "10:00 - 14:00"
+        }
+      ]
+    },
+    {
+      "id": "adyapad-pani",
+      "name": "Adyapad Pani",
+      "qualification": "MD, DM (NEPHROLOGY)",
+      "specialty": "Nephrology",
+      "department": "Nephrology",
+      "departmentId": "nephrology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SUN",
+          "time": "09:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "arjun-ray",
+      "name": "Arjun Ray",
+      "qualification": "MD.,DM (NEPHROLOGY)",
+      "specialty": "Nephrology",
+      "department": "Nephrology",
+      "departmentId": "nephrology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SUN",
+          "time": "09:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "asit-kumar-mandal",
+      "name": "Asit Kumar Mandal",
+      "qualification": "MD, DM (NEPHROLOGY)",
+      "specialty": "Nephrology",
+      "department": "Nephrology",
+      "departmentId": "nephrology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "FRI",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "atin-maity",
+      "name": "Atin Maity",
+      "qualification": "DNB, DM (NEPHROLOGY)",
+      "specialty": "Nephrology",
+      "department": "Nephrology",
+      "departmentId": "nephrology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "THU",
+          "time": "13:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "himadri-koley",
+      "name": "Himadri Koley",
+      "qualification": "MD, DM (NEPHROLOGY)",
+      "specialty": "Nephrology",
+      "department": "Nephrology",
+      "departmentId": "nephrology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "THU",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "indradip-maity",
+      "name": "Indradip Maity",
+      "qualification": "MD, DM (NEPHROLOGY)",
+      "specialty": "Nephrology",
+      "department": "Nephrology",
+      "departmentId": "nephrology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "10:30 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "keshab-sil",
+      "name": "Keshab Sil",
+      "qualification": "MD, DM (NEPHROLOGY)",
+      "specialty": "Nephrology",
+      "department": "Nephrology",
+      "departmentId": "nephrology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "WED",
+          "time": "09:00 - 17:00"
+        },
+        {
+          "day": "FRI",
+          "time": "09:00 - 17:00"
+        },
+        {
+          "day": "SUN",
+          "time": "09:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "pinaki-mukhopadhyay",
+      "name": "Pinaki Mukhopadhyay",
+      "qualification": "MD, DM (NEPHROLOGY)",
+      "specialty": "Nephrology",
+      "department": "Nephrology",
+      "departmentId": "nephrology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "09:30 - 17:00"
+        },
+        {
+          "day": "FRI",
+          "time": "09:30 - 17:00"
+        },
+        {
+          "day": "SAT",
+          "time": "09:30 - 17:00"
+        },
+        {
+          "day": "SUN",
+          "time": "09:30 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "prasun-roy",
+      "name": "Prasun Roy",
+      "qualification": "MD, DM (NEPHROLOGY)",
+      "specialty": "Nephrology",
+      "department": "Nephrology",
+      "departmentId": "nephrology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "09:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "puranjoy-chakrabarty",
+      "name": "Puranjoy Chakrabarty",
+      "qualification": "MD, DM (NEPHROLOGY)",
+      "specialty": "Nephrology",
+      "department": "Nephrology",
+      "departmentId": "nephrology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "FRI",
+          "time": "09:30 - 17:00"
+        },
+        {
+          "day": "SAT",
+          "time": "09:30 - 17:00"
+        },
+        {
+          "day": "SUN",
+          "time": "09:30 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "raj-narayan-mukherjee",
+      "name": "Raj Narayan Mukherjee",
+      "qualification": "MD, DM (NEPHROLOGY)",
+      "specialty": "Nephrology",
+      "department": "Nephrology",
+      "departmentId": "nephrology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SUN",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "rajarshi-datta",
+      "name": "Rajarshi Datta",
+      "qualification": "MD, DM (NEPHROLOGY)",
+      "specialty": "Nephrology",
+      "department": "Nephrology",
+      "departmentId": "nephrology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "sunil-kumar",
+      "name": "Sunil Kumar",
+      "qualification": "MD, DM (NEPHROLOGY)",
+      "specialty": "Nephrology",
+      "department": "Nephrology",
+      "departmentId": "nephrology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "17:00 - 18:00"
+        },
+        {
+          "day": "SUN",
+          "time": "09:30 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "tapabrata-das",
+      "name": "Tapabrata Das",
+      "qualification": "MD, DM (NEPHROLOGY)",
+      "specialty": "Nephrology",
+      "department": "Nephrology",
+      "departmentId": "nephrology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "09:00 - 17:00"
+        },
+        {
+          "day": "SUN",
+          "time": "09:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "tathagata-mukherjee",
+      "name": "Tathagata Mukherjee",
+      "qualification": "MD, DM (NEPHROLOGY)",
+      "specialty": "Nephrology",
+      "department": "Nephrology",
+      "departmentId": "nephrology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "THU",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "FRI",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "SAT",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "uttayan-chakrabarti",
+      "name": "Uttayan Chakrabarti",
+      "qualification": "MD, DM (NEPHROLOGY)",
+      "specialty": "Nephrology",
+      "department": "Nephrology",
+      "departmentId": "nephrology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SUN",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "vivek-goel",
+      "name": "Vivek Goel",
+      "qualification": "MD, DRNB (NEPHROLOGY)",
+      "specialty": "Nephrology",
+      "department": "Nephrology",
+      "departmentId": "nephrology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "THU",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "FRI",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "anurup-saha",
+      "name": "Anurup Saha",
+      "qualification": "MS, MCH (NEUROSURGERY)",
+      "specialty": "Neuro Surgery",
+      "department": "Neuro Surgery",
+      "departmentId": "neuro-surgery",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "09:30 - 14:00"
+        },
+        {
+          "day": "SUN",
+          "time": "09:30 - 14:00"
+        }
+      ]
+    },
+    {
+      "id": "sudip-kumar-ghosh",
+      "name": "Sudip Kumar Ghosh",
+      "qualification": "MS, DRNB (NEUROSURGERY)",
+      "specialty": "Neuro Surgery",
+      "department": "Neuro Surgery",
+      "departmentId": "neuro-surgery",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "SUN",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "susangato-choudhury",
+      "name": "Susangato Choudhury",
+      "qualification": "MS, MCH (NEUROSURGERY)",
+      "specialty": "Neuro Surgery",
+      "department": "Neuro Surgery",
+      "departmentId": "neuro-surgery",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "FRI",
+          "time": "09:30 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "tathagata-datta",
+      "name": "Tathagata Datta",
+      "qualification": "DNB, MCH (NEUROSURGERY)",
+      "specialty": "Neuro Surgery",
+      "department": "Neuro Surgery",
+      "departmentId": "neuro-surgery",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "TUE",
+          "time": "10:00 - 14:00"
+        }
+      ]
+    },
+    {
       "id": "ujjwal-kumar-biswas",
       "name": "Ujjwal Kumar Biswas",
-      "qualification": "DCH, MS, MCH (Neurosurgery)",
+      "qualification": "DCH, MS, MCH (NEUROSURGERY)",
       "specialty": "Neuro Surgery",
-      "department": "Neurosurgery",
-      "branch": "Malda"
+      "department": "Neuro Surgery",
+      "departmentId": "neuro-surgery",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "THU",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "FRI",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "SAT",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "akash-manna",
+      "name": "Akash Manna",
+      "qualification": "MD, DM (NEUROLOGY)",
+      "specialty": "Neurology",
+      "department": "Neurology",
+      "departmentId": "neurology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "amar-kumar-misra",
+      "name": "Amar Kumar Misra",
+      "qualification": "MD, DM (NEUROLOGY)",
+      "specialty": "Neurology",
+      "department": "Neurology",
+      "departmentId": "neurology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "WED",
+          "time": "10:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "amlan-kusum-datta",
+      "name": "Amlan Kusum Datta",
+      "qualification": "MD,DRNB,DM (NEUROLOGY)",
+      "specialty": "Neurology",
+      "department": "Neurology",
+      "departmentId": "neurology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "THU",
+          "time": "09:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "anirban-ghosal",
+      "name": "Anirban Ghosal",
+      "qualification": "MD, DM (NEUROLOGY)",
+      "specialty": "Neurology",
+      "department": "Neurology",
+      "departmentId": "neurology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SUN",
+          "time": "09:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "anjan-debnath",
+      "name": "Anjan Debnath",
+      "qualification": "MD, DM (NEUROLOGY)",
+      "specialty": "Neurology",
+      "department": "Neurology",
+      "departmentId": "neurology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "annesh-bhattacharjee",
+      "name": "Annesh Bhattacharjee",
+      "qualification": "MD, DM (NEUROLOGY), DRNB (NEUROLOGY)",
+      "specialty": "Neurology",
+      "department": "Neurology",
+      "departmentId": "neurology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "FRI",
+          "time": "09:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "arindam-das",
+      "name": "Arindam Das",
+      "qualification": "MD, DM (NEUROLOGY)",
+      "specialty": "Neurology",
+      "department": "Neurology",
+      "departmentId": "neurology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "09:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "arindam-santra",
+      "name": "Arindam Santra",
+      "qualification": "MD, DM (NEUROLOGY)",
+      "specialty": "Neurology",
+      "department": "Neurology",
+      "departmentId": "neurology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "WED",
+          "time": "09:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "asutosh-pal",
+      "name": "Asutosh Pal",
+      "qualification": "MD, DM (NEUROLOGY)",
+      "specialty": "Neurology",
+      "department": "Neurology",
+      "departmentId": "neurology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "THU",
+          "time": "09:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "bhaswar-bhattacharya",
+      "name": "Bhaswar Bhattacharya",
+      "qualification": "MD, DNB, DM (NEUROLOGY)",
+      "specialty": "Neurology",
+      "department": "Neurology",
+      "departmentId": "neurology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SUN",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "dilip-roy",
+      "name": "Dilip Roy",
+      "qualification": "MD, DM (NEUROLOGY)",
+      "specialty": "Neurology",
+      "department": "Neurology",
+      "departmentId": "neurology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "09:00 - 17:00"
+        },
+        {
+          "day": "SAT",
+          "time": "09:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "dwaipayan-bhattacharyya",
+      "name": "Dwaipayan Bhattacharyya",
+      "qualification": "MD, DM (NEUROLOGY)",
+      "specialty": "Neurology",
+      "department": "Neurology",
+      "departmentId": "neurology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "09:00 - 17:00"
+        },
+        {
+          "day": "SAT",
+          "time": "09:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "joydeep-ghosh",
+      "name": "Joydeep Ghosh",
+      "qualification": "MD, DM (NEUROLOGY)",
+      "specialty": "Neurology",
+      "department": "Neurology",
+      "departmentId": "neurology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "THU",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "moukoli-pal",
+      "name": "Moukoli Pal",
+      "qualification": "MD, DM (NEUROLOGY)",
+      "specialty": "Neurology",
+      "department": "Neurology",
+      "departmentId": "neurology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "mrinal-kumar-acharya",
+      "name": "Mrinal Kumar Acharya",
+      "qualification": "MD, DM (NEUROLOGY)",
+      "specialty": "Neurology",
+      "department": "Neurology",
+      "departmentId": "neurology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "09:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "pinaki-maiti",
+      "name": "Pinaki Maiti",
+      "qualification": "MD, DM (NEUROLOGY)",
+      "specialty": "Neurology",
+      "department": "Neurology",
+      "departmentId": "neurology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "santanu-sinha-mahapatra",
+      "name": "Santanu Sinha Mahapatra",
+      "qualification": "MD, DM (NEUROLOGY)",
+      "specialty": "Neurology",
+      "department": "Neurology",
+      "departmentId": "neurology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SUN",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "shambaditya-das",
+      "name": "Shambaditya Das",
+      "qualification": "MD, DM (NEUROLOGY)",
+      "specialty": "Neurology",
+      "department": "Neurology",
+      "departmentId": "neurology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "THU",
+          "time": "09:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "shankar-prasad-saha",
+      "name": "Shankar Prasad Saha",
+      "qualification": "MD, DM (NEUROLOGY)",
+      "specialty": "Neurology",
+      "department": "Neurology",
+      "departmentId": "neurology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SUN",
+          "time": "08:00 - 15:00"
+        }
+      ]
+    },
+    {
+      "id": "sougata-bhattacharya",
+      "name": "Sougata Bhattacharya",
+      "qualification": "MD, DM (NEUROLOGY)",
+      "specialty": "Neurology",
+      "department": "Neurology",
+      "departmentId": "neurology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "FRI",
+          "time": "09:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "soumyadeep-ghosh",
+      "name": "Soumyadeep Ghosh",
+      "qualification": "MD, DM (NEUROLOGY)",
+      "specialty": "Neurology",
+      "department": "Neurology",
+      "departmentId": "neurology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "TUE",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "WED",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "subhra-sankar-sen",
+      "name": "Subhra Sankar Sen",
+      "qualification": "MD, DM (NEUROLOGY)",
+      "specialty": "Neurology",
+      "department": "Neurology",
+      "departmentId": "neurology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "FRI",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "SAT",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "sumanta-sarkar",
+      "name": "Sumanta Sarkar",
+      "qualification": "MD, DM (NEUROLOGY)",
+      "specialty": "Neurology",
+      "department": "Neurology",
+      "departmentId": "neurology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "TUE",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "uddalak-chakraborty",
+      "name": "Uddalak Chakraborty",
+      "qualification": "MD, DM (NEUROLOGY), MRCP",
+      "specialty": "Neurology",
+      "department": "Neurology",
+      "departmentId": "neurology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "WED",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "swapan-kumar-mallick",
+      "name": "Swapan Kumar Mallick",
+      "qualification": "MBBS, MD (RADIO-THERAPY)",
+      "specialty": "Oncology",
+      "department": "Oncology",
+      "departmentId": "oncology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SUN",
+          "time": "12:00 - 14:00"
+        }
+      ]
+    },
+    {
+      "id": "jayashree-chaudhuri",
+      "name": "Jayashree Chaudhuri",
+      "qualification": "MBBS, DO",
+      "specialty": "Ophthalmology",
+      "department": "Ophthalmology",
+      "departmentId": "ophthalmology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "11:00 - 15:00"
+        },
+        {
+          "day": "TUE",
+          "time": "11:00 - 15:00"
+        },
+        {
+          "day": "WED",
+          "time": "11:00 - 15:00"
+        },
+        {
+          "day": "THU",
+          "time": "11:00 - 15:00"
+        },
+        {
+          "day": "FRI",
+          "time": "11:00 - 15:00"
+        },
+        {
+          "day": "SAT",
+          "time": "11:00 - 15:00"
+        }
+      ]
     },
     {
       "id": "sanjay-saha",
       "name": "Sanjay Saha",
-      "qualification": "MBBS, MS (Orthopaedics)",
-      "specialty": "Ortho Surgery",
-      "department": "Orthopaedic & Trauma Care",
-      "branch": "Malda"
-    },
-    {
-      "id": "sushovan-banerjee",
-      "name": "Sushovan Banerjee",
-      "qualification": "MBBS, MS (Ortho)",
-      "specialty": "Ortho Surgery",
-      "department": "Orthopaedic & Trauma Care",
-      "branch": "Malda"
+      "qualification": "MBBS, MS (ORTHOPAEDICS)",
+      "specialty": "Orthopaedic",
+      "department": "Orthopaedic",
+      "departmentId": "orthopaedic",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "17:30 - 18:30"
+        },
+        {
+          "day": "MON",
+          "time": "09:00 - 13:00"
+        },
+        {
+          "day": "TUE",
+          "time": "17:30 - 18:30"
+        },
+        {
+          "day": "TUE",
+          "time": "09:00 - 13:00"
+        },
+        {
+          "day": "WED",
+          "time": "09:00 - 13:00"
+        },
+        {
+          "day": "THU",
+          "time": "17:30 - 18:30"
+        },
+        {
+          "day": "THU",
+          "time": "09:00 - 10:00"
+        },
+        {
+          "day": "FRI",
+          "time": "09:00 - 10:00"
+        },
+        {
+          "day": "SAT",
+          "time": "17:30 - 18:30"
+        },
+        {
+          "day": "SAT",
+          "time": "09:00 - 13:00"
+        },
+        {
+          "day": "SUN",
+          "time": "17:00 - 18:30"
+        },
+        {
+          "day": "SUN",
+          "time": "09:00 - 13:00"
+        }
+      ]
     },
     {
       "id": "subhodeep-mondal",
       "name": "Subhodeep Mondal",
       "qualification": "MBBS, D.ORTHO",
-      "specialty": "Ortho Surgery",
-      "department": "Orthopaedic & Trauma Care",
-      "branch": "Malda"
+      "specialty": "Orthopaedic",
+      "department": "Orthopaedic",
+      "departmentId": "orthopaedic",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "18:00 - 19:00"
+        },
+        {
+          "day": "MON",
+          "time": "11:00 - 14:00"
+        },
+        {
+          "day": "TUE",
+          "time": "11:00 - 13:00"
+        },
+        {
+          "day": "WED",
+          "time": "18:00 - 19:00"
+        },
+        {
+          "day": "WED",
+          "time": "11:00 - 14:00"
+        },
+        {
+          "day": "THU",
+          "time": "18:00 - 19:00"
+        },
+        {
+          "day": "THU",
+          "time": "11:00 - 14:00"
+        },
+        {
+          "day": "FRI",
+          "time": "18:00 - 19:00"
+        },
+        {
+          "day": "FRI",
+          "time": "11:00 - 14:00"
+        },
+        {
+          "day": "SAT",
+          "time": "18:00 - 19:00"
+        },
+        {
+          "day": "SAT",
+          "time": "11:00 - 14:00"
+        }
+      ]
     },
     {
-      "id": "kurshid-pervej",
-      "name": "Kurshid Pervej",
-      "qualification": "MBBS, MS (ENT)",
-      "specialty": "ENT Surgery",
-      "department": "ENT Surgery",
-      "branch": "Malda"
+      "id": "sushovan-banerjee",
+      "name": "Sushovan Banerjee",
+      "qualification": "MBBS, MS (ORTHOPAEDICS)",
+      "specialty": "Orthopaedic",
+      "department": "Orthopaedic",
+      "departmentId": "orthopaedic",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "18:00 - 19:00"
+        },
+        {
+          "day": "MON",
+          "time": "09:00 - 10:30"
+        },
+        {
+          "day": "TUE",
+          "time": "18:00 - 19:00"
+        },
+        {
+          "day": "TUE",
+          "time": "09:00 - 10:30"
+        },
+        {
+          "day": "WED",
+          "time": "18:00 - 19:00"
+        },
+        {
+          "day": "WED",
+          "time": "09:00 - 10:30"
+        },
+        {
+          "day": "THU",
+          "time": "18:00 - 19:00"
+        },
+        {
+          "day": "THU",
+          "time": "09:00 - 10:30"
+        },
+        {
+          "day": "FRI",
+          "time": "18:00 - 19:00"
+        },
+        {
+          "day": "FRI",
+          "time": "09:00 - 10:30"
+        },
+        {
+          "day": "SAT",
+          "time": "18:00 - 19:00"
+        },
+        {
+          "day": "SAT",
+          "time": "09:00 - 10:30"
+        },
+        {
+          "day": "SUN",
+          "time": "18:00 - 19:00"
+        },
+        {
+          "day": "SUN",
+          "time": "09:00 - 10:30"
+        }
+      ]
     },
     {
-      "id": "dhruba-jyoti-satiar",
-      "name": "Dhruba Jyoti Satiar",
-      "qualification": "MBBS, DA",
-      "specialty": "Critical Care",
-      "department": "Critical Care & ICU",
-      "branch": "Malda"
-    },
-    {
-      "id": "bapilal-bala",
-      "name": "Bapilal Bala",
-      "qualification": "MBBS, MD (Medicine)",
-      "specialty": "Medicine",
-      "department": "General Medicine",
-      "branch": "Kolkata"
-    },
-    {
-      "id": "pijush-kanti-mandal",
-      "name": "Pijush Kanti Mandal",
-      "qualification": "MBBS, MD (Medicine)",
-      "specialty": "Medicine",
-      "department": "General Medicine",
-      "branch": "Kolkata"
-    },
-    {
-      "id": "arun-kumar-saha",
-      "name": "Arun Kumar Saha",
-      "qualification": "MBBS, MD (Medicine)",
-      "specialty": "Medicine",
-      "department": "General Medicine",
-      "branch": "Malda"
-    },
-    {
-      "id": "priyanka-ghosh",
-      "name": "Priyanka Ghosh",
-      "qualification": "MD (Pulmonary Medicine), DNB (Respiratory)",
-      "specialty": "Chest Medicine",
-      "department": "General Medicine",
-      "branch": "Malda"
+      "id": "aishwarya-paul",
+      "name": "Aishwarya Paul",
+      "qualification": "MBBS, MD (PAEDIATRICS)",
+      "specialty": "Paediatric",
+      "department": "Paediatric",
+      "departmentId": "paediatric",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "17:00 - 19:00"
+        },
+        {
+          "day": "MON",
+          "time": "09:00 - 13:00"
+        },
+        {
+          "day": "TUE",
+          "time": "05:00 - 19:00"
+        },
+        {
+          "day": "TUE",
+          "time": "09:00 - 13:00"
+        },
+        {
+          "day": "WED",
+          "time": "17:00 - 19:00"
+        },
+        {
+          "day": "WED",
+          "time": "09:00 - 13:00"
+        },
+        {
+          "day": "THU",
+          "time": "17:00 - 19:00"
+        },
+        {
+          "day": "THU",
+          "time": "09:00 - 13:00"
+        },
+        {
+          "day": "FRI",
+          "time": "17:00 - 19:00"
+        },
+        {
+          "day": "FRI",
+          "time": "09:00 - 13:00"
+        },
+        {
+          "day": "SAT",
+          "time": "17:00 - 19:00"
+        },
+        {
+          "day": "SAT",
+          "time": "09:00 - 13:00"
+        },
+        {
+          "day": "SUN",
+          "time": "17:00 - 19:00"
+        },
+        {
+          "day": "SUN",
+          "time": "09:00 - 13:00"
+        }
+      ]
     },
     {
       "id": "debanjan-sinha",
       "name": "Debanjan Sinha",
-      "qualification": "MBBS, DNB, MD (Paediatrics)",
-      "specialty": "Paediatrics",
-      "department": "General Medicine",
-      "branch": "Malda"
+      "qualification": "MBBS, DNB, MD (PAEDIATRICS)",
+      "specialty": "Paediatric",
+      "department": "Paediatric",
+      "departmentId": "paediatric",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "17:00 - 18:00"
+        },
+        {
+          "day": "MON",
+          "time": "10:00 - 13:00"
+        },
+        {
+          "day": "TUE",
+          "time": "17:00 - 18:00"
+        },
+        {
+          "day": "TUE",
+          "time": "10:00 - 13:00"
+        },
+        {
+          "day": "WED",
+          "time": "17:00 - 18:00"
+        },
+        {
+          "day": "WED",
+          "time": "10:00 - 13:00"
+        },
+        {
+          "day": "SAT",
+          "time": "17:00 - 18:00"
+        },
+        {
+          "day": "SUN",
+          "time": "17:00 - 18:00"
+        },
+        {
+          "day": "SUN",
+          "time": "10:00 - 13:00"
+        }
+      ]
+    },
+    {
+      "id": "gopal-pandey",
+      "name": "Gopal Pandey",
+      "qualification": "MD (PAEDIATRICS), DNB (PAEDIATRICS)",
+      "specialty": "Paediatric",
+      "department": "Paediatric",
+      "departmentId": "paediatric",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "18:00 - 19:00"
+        },
+        {
+          "day": "MON",
+          "time": "10:00 - 14:00"
+        },
+        {
+          "day": "TUE",
+          "time": "18:00 - 19:00"
+        },
+        {
+          "day": "TUE",
+          "time": "10:00 - 14:00"
+        },
+        {
+          "day": "WED",
+          "time": "18:00 - 19:00"
+        },
+        {
+          "day": "WED",
+          "time": "09:00 - 10:00"
+        },
+        {
+          "day": "THU",
+          "time": "18:00 - 19:00"
+        },
+        {
+          "day": "THU",
+          "time": "10:00 - 14:00"
+        },
+        {
+          "day": "FRI",
+          "time": "18:00 - 19:00"
+        },
+        {
+          "day": "FRI",
+          "time": "10:00 - 14:00"
+        },
+        {
+          "day": "SAT",
+          "time": "18:00 - 19:00"
+        },
+        {
+          "day": "SAT",
+          "time": "10:00 - 14:00"
+        },
+        {
+          "day": "SUN",
+          "time": "10:00 - 12:00"
+        }
+      ]
+    },
+    {
+      "id": "mohit-chitlangia",
+      "name": "Mohit Chitlangia",
+      "qualification": "MBBS, MD (PAEDIATRICS)",
+      "specialty": "Paediatric",
+      "department": "Paediatric",
+      "departmentId": "paediatric",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "18:00 - 20:00"
+        },
+        {
+          "day": "MON",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "TUE",
+          "time": "18:00 - 20:00"
+        },
+        {
+          "day": "TUE",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "WED",
+          "time": "18:00 - 20:00"
+        },
+        {
+          "day": "WED",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "THU",
+          "time": "18:00 - 20:00"
+        },
+        {
+          "day": "THU",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "FRI",
+          "time": "18:00 - 20:00"
+        },
+        {
+          "day": "FRI",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "SAT",
+          "time": "18:00 - 20:00"
+        },
+        {
+          "day": "SAT",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "SUN",
+          "time": "10:00 - 12:00"
+        }
+      ]
+    },
+    {
+      "id": "s-chaudhuri",
+      "name": "S. Chaudhuri",
+      "qualification": "MBBS, DCH",
+      "specialty": "Paediatric",
+      "department": "Paediatric",
+      "departmentId": "paediatric",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "17:30 - 18:30"
+        },
+        {
+          "day": "MON",
+          "time": "10:00 - 12:00"
+        },
+        {
+          "day": "TUE",
+          "time": "10:00 - 12:00"
+        },
+        {
+          "day": "WED",
+          "time": "17:30 - 18:30"
+        },
+        {
+          "day": "WED",
+          "time": "10:00 - 12:00"
+        },
+        {
+          "day": "THU",
+          "time": "17:30 - 18:30"
+        },
+        {
+          "day": "THU",
+          "time": "10:00 - 12:00"
+        },
+        {
+          "day": "FRI",
+          "time": "17:30 - 18:30"
+        },
+        {
+          "day": "FRI",
+          "time": "10:00 - 12:00"
+        },
+        {
+          "day": "SAT",
+          "time": "17:30 - 18:30"
+        },
+        {
+          "day": "SAT",
+          "time": "10:00 - 12:00"
+        },
+        {
+          "day": "SUN",
+          "time": "17:30 - 18:30"
+        },
+        {
+          "day": "SUN",
+          "time": "11:00 - 12:00"
+        }
+      ]
+    },
+    {
+      "id": "ziaul-haque",
+      "name": "Ziaul Haque",
+      "qualification": "MBBS, MD (PAEDIATRICS)",
+      "specialty": "Paediatric",
+      "department": "Paediatric",
+      "departmentId": "paediatric",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "07:00 - 11:00"
+        },
+        {
+          "day": "TUE",
+          "time": "07:00 - 11:00"
+        },
+        {
+          "day": "WED",
+          "time": "07:00 - 11:00"
+        },
+        {
+          "day": "THU",
+          "time": "07:00 - 11:00"
+        },
+        {
+          "day": "FRI",
+          "time": "07:00 - 11:00"
+        },
+        {
+          "day": "SAT",
+          "time": "07:00 - 11:00"
+        }
+      ]
+    },
+    {
+      "id": "shatanik-sarkar",
+      "name": "Shatanik Sarkar",
+      "qualification": "MD, DM (PAEDIATRIC CARDIOLOGY)",
+      "specialty": "Paediatric Cardiology",
+      "department": "Paediatric Cardiology",
+      "departmentId": "paediatric-cardiology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "13:00 - 14:00"
+        },
+        {
+          "day": "FRI",
+          "time": "09:00 - 10:00"
+        },
+        {
+          "day": "SAT",
+          "time": "13:00 - 15:00"
+        },
+        {
+          "day": "SUN",
+          "time": "09:00 - 10:00"
+        }
+      ]
+    },
+    {
+      "id": "shyamajit-samaddar",
+      "name": "Shyamajit Samaddar",
+      "qualification": "MD (PAEDIATRICS), DM (PAEDIATRIC CARDIOLOGY)",
+      "specialty": "Paediatric Cardiology",
+      "department": "Paediatric Cardiology",
+      "departmentId": "paediatric-cardiology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "13:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "siddhartha-saha",
+      "name": "Siddhartha Saha",
+      "qualification": "MD, DNB, DNB (PAEDIATRIC CARDIOLOGT)",
+      "specialty": "Paediatric Cardiology",
+      "department": "Paediatric Cardiology",
+      "departmentId": "paediatric-cardiology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "TUE",
+          "time": "12:00 - 14:00"
+        },
+        {
+          "day": "FRI",
+          "time": "12:00 - 14:00"
+        }
+      ]
+    },
+    {
+      "id": "sucheta-barman",
+      "name": "Sucheta Barman",
+      "qualification": "MD, DRNB (PAEDIATRIC CARDIOLOGY)",
+      "specialty": "Paediatric Cardiology",
+      "department": "Paediatric Cardiology",
+      "departmentId": "paediatric-cardiology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "13:00 - 15:00"
+        }
+      ]
+    },
+    {
+      "id": "sudipta-bhattacharjya",
+      "name": "Sudipta Bhattacharjya",
+      "qualification": "MD(PAEDIA), DNB(PAEDIA), FNB(PAEDIATRIC CARDIOLOGY)",
+      "specialty": "Paediatric Cardiology",
+      "department": "Paediatric Cardiology",
+      "departmentId": "paediatric-cardiology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "13:00 - 15:00"
+        },
+        {
+          "day": "THU",
+          "time": "13:00 - 15:00"
+        }
+      ]
+    },
+    {
+      "id": "sayan-banerjee",
+      "name": "Sayan Banerjee",
+      "qualification": "MD, DM (PAEDIATRIC ENDOCRINOLOGY)",
+      "specialty": "Paediatric Endocrinology",
+      "department": "Paediatric Endocrinology",
+      "departmentId": "paediatric-endocrinology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SUN",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "d-bhakat",
+      "name": "D. Bhakat",
+      "qualification": "MBBS, MD (P.M.& R.)",
+      "specialty": "Physiatry",
+      "department": "Physiatry",
+      "departmentId": "physiatry",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "TUE",
+          "time": "14:30 - 17:00"
+        },
+        {
+          "day": "THU",
+          "time": "12:00 - 15:00"
+        },
+        {
+          "day": "SUN",
+          "time": "12:00 - 15:00"
+        }
+      ]
+    },
+    {
+      "id": "swapan-kumar-misra",
+      "name": "Swapan Kumar Misra",
+      "qualification": "MBBS, DNB (P.M.&R.)",
+      "specialty": "Physiatry",
+      "department": "Physiatry",
+      "departmentId": "physiatry",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "FRI",
+          "time": "09:00 - 17:00"
+        },
+        {
+          "day": "SUN",
+          "time": "09:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "tapas-chakrabarti",
+      "name": "Tapas Chakrabarti",
+      "qualification": "MBBS, MD (ANAESTHESIOLOGY )",
+      "specialty": "Physician and Critical Care",
+      "department": "Physician and Critical Care",
+      "departmentId": "physician-and-critical-care",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "10:00 - 11:00"
+        },
+        {
+          "day": "TUE",
+          "time": "10:00 - 11:00"
+        },
+        {
+          "day": "WED",
+          "time": "10:00 - 11:00"
+        },
+        {
+          "day": "THU",
+          "time": "10:00 - 11:00"
+        },
+        {
+          "day": "FRI",
+          "time": "10:00 - 11:00"
+        },
+        {
+          "day": "SAT",
+          "time": "10:00 - 11:00"
+        }
+      ]
+    },
+    {
+      "id": "abhishek-dandapath",
+      "name": "Abhishek Dandapath",
+      "qualification": "MBBS, MD (PSYCHIATRY)",
+      "specialty": "Psychiatry",
+      "department": "Psychiatry",
+      "departmentId": "psychiatry",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "TUE",
+          "time": "09:00 - 13:00"
+        },
+        {
+          "day": "WED",
+          "time": "09:00 - 11:00"
+        }
+      ]
+    },
+    {
+      "id": "aritra-bandyopadhyay",
+      "name": "Aritra Bandyopadhyay",
+      "qualification": "MBBS, MD (PSYCHIATRY)",
+      "specialty": "Psychiatry",
+      "department": "Psychiatry",
+      "departmentId": "psychiatry",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "THU",
+          "time": "10:00 - 13:00"
+        },
+        {
+          "day": "FRI",
+          "time": "10:00 - 13:00"
+        }
+      ]
+    },
+    {
+      "id": "asim-kumar-mallik",
+      "name": "Asim Kumar Mallik",
+      "qualification": "MBBS, MD (PSYCHIATRY)",
+      "specialty": "Psychiatry",
+      "department": "Psychiatry",
+      "departmentId": "psychiatry",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "WED",
+          "time": "09:00 - 14:00"
+        }
+      ]
+    },
+    {
+      "id": "bhaskar-mukherjee",
+      "name": "Bhaskar Mukherjee",
+      "qualification": "MBBS, MD (PSYCHIATRY)",
+      "specialty": "Psychiatry",
+      "department": "Psychiatry",
+      "departmentId": "psychiatry",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "THU",
+          "time": "11:00 - 17:00"
+        },
+        {
+          "day": "FRI",
+          "time": "11:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "dipankar-kanji",
+      "name": "Dipankar Kanji",
+      "qualification": "MBBS, MD (PSYCHIATRY)",
+      "specialty": "Psychiatry",
+      "department": "Psychiatry",
+      "departmentId": "psychiatry",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "10:00 - 17:00"
+        },
+        {
+          "day": "TUE",
+          "time": "10:00 - 14:00"
+        },
+        {
+          "day": "SUN",
+          "time": "10:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "j-ray-chaudhuri",
+      "name": "J. Ray Chaudhuri",
+      "qualification": "MBBS, MD (PSYCHOLOGICAL MEDICINE)",
+      "specialty": "Psychiatry",
+      "department": "Psychiatry",
+      "departmentId": "psychiatry",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SUN",
+          "time": "09:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "kamalika-mandal",
+      "name": "Kamalika Mandal",
+      "qualification": "DPM, MD (PSYCHIATRY), MRCPSYCH.",
+      "specialty": "Psychiatry",
+      "department": "Psychiatry",
+      "departmentId": "psychiatry",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "WED",
+          "time": "09:30 - 24:30"
+        },
+        {
+          "day": "SUN",
+          "time": "09:30 - 24:30"
+        }
+      ]
+    },
+    {
+      "id": "kanika-das",
+      "name": "Kanika Das",
+      "qualification": "MBBS, MD (PSYCHIATRY)",
+      "specialty": "Psychiatry",
+      "department": "Psychiatry",
+      "departmentId": "psychiatry",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "09:00 - 13:00"
+        }
+      ]
+    },
+    {
+      "id": "md-wahedur-rahman",
+      "name": "Md. Wahedur Rahman",
+      "qualification": "MBBS, MD (KOL)",
+      "specialty": "Psychiatry",
+      "department": "Psychiatry",
+      "departmentId": "psychiatry",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "09:00 - 13:00"
+        },
+        {
+          "day": "SUN",
+          "time": "09:00 - 13:00"
+        }
+      ]
+    },
+    {
+      "id": "nilanjan-chandra",
+      "name": "Nilanjan Chandra",
+      "qualification": "MBBS, MD (PSYCHIATRY)",
+      "specialty": "Psychiatry",
+      "department": "Psychiatry",
+      "departmentId": "psychiatry",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "09:00 - 13:00"
+        },
+        {
+          "day": "TUE",
+          "time": "09:00 - 13:00"
+        }
+      ]
+    },
+    {
+      "id": "purvita-sarkar-ray",
+      "name": "Purvita Sarkar Ray",
+      "qualification": "MBBS, MD (PSYCHIATRY)",
+      "specialty": "Psychiatry",
+      "department": "Psychiatry",
+      "departmentId": "psychiatry",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "FRI",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "rajesh-kumar-thakur",
+      "name": "Rajesh Kumar Thakur",
+      "qualification": "MBBS, MD (PSYCHIATRY)",
+      "specialty": "Psychiatry",
+      "department": "Psychiatry",
+      "departmentId": "psychiatry",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "THU",
+          "time": "09:00 - 14:00"
+        }
+      ]
+    },
+    {
+      "id": "sk-sayeed-hossain",
+      "name": "Sk. Sayeed Hossain",
+      "qualification": "MBBS, MD (PSYCHIATRY)",
+      "specialty": "Psychiatry",
+      "department": "Psychiatry",
+      "departmentId": "psychiatry",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "WED",
+          "time": "09:00 - 13:00"
+        },
+        {
+          "day": "SAT",
+          "time": "09:00 - 13:00"
+        }
+      ]
+    },
+    {
+      "id": "sudipta-ghosh",
+      "name": "Sudipta Ghosh",
+      "qualification": "MBBS, MD (PSYCHIATRY)",
+      "specialty": "Psychiatry",
+      "department": "Psychiatry",
+      "departmentId": "psychiatry",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "10:00 - 13:00"
+        }
+      ]
+    },
+    {
+      "id": "t-naskar",
+      "name": "T. Naskar",
+      "qualification": "MBBS, MD (PSYCHIATRY)",
+      "specialty": "Psychiatry",
+      "department": "Psychiatry",
+      "departmentId": "psychiatry",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "10:00 - 13:00"
+        }
+      ]
+    },
+    {
+      "id": "titas-chaudhuri",
+      "name": "Titas Chaudhuri",
+      "qualification": "MBBS, MD (PSYCHIATRY)",
+      "specialty": "Psychiatry",
+      "department": "Psychiatry",
+      "departmentId": "psychiatry",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "shashank-kumar",
+      "name": "Shashank Kumar",
+      "qualification": "MD, DM (PULMONARY, CRITICAL CARE & SLEEP MEDICINE)",
+      "specialty": "Pulmonology",
+      "department": "Pulmonology",
+      "departmentId": "pulmonology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "SUN",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "sumanta-jha",
+      "name": "Sumanta Jha",
+      "qualification": "MD, DM (PULMONARY MEDICINE & CRITICAL CARE MEDICINE)",
+      "specialty": "Pulmonology",
+      "department": "Pulmonology",
+      "departmentId": "pulmonology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "SUN",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "angan-karmakar",
+      "name": "Angan Karmakar",
+      "qualification": "MD, DM (RHEUMATOLOGY)",
+      "specialty": "Rheumatology",
+      "department": "Rheumatology",
+      "departmentId": "rheumatology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SUN",
+          "time": "09:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "debaditya-roy",
+      "name": "Debaditya Roy",
+      "qualification": "MD, DM (RHEUMATOLOGY)",
+      "specialty": "Rheumatology",
+      "department": "Rheumatology",
+      "departmentId": "rheumatology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SUN",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "debanjan-roy-chowdhury",
+      "name": "Debanjan Roy Chowdhury",
+      "qualification": "MD, DNB, DM (RHEUMATOLOGY)",
+      "specialty": "Rheumatology",
+      "department": "Rheumatology",
+      "departmentId": "rheumatology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "09:00 - 16:00"
+        }
+      ]
     },
     {
       "id": "koushik-mukherjee",
       "name": "Koushik Mukherjee",
-      "qualification": "MBBS, MS, MCH",
-      "specialty": "Vascular Surgery",
-      "department": "General Surgery",
-      "branch": "Malda"
+      "qualification": "MD, DM (RHEUMATOLOGY)",
+      "specialty": "Rheumatology",
+      "department": "Rheumatology",
+      "departmentId": "rheumatology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "SUN",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "barun-saha",
+      "name": "Barun Saha",
+      "qualification": "MS, MCH (UROLOGY)",
+      "specialty": "Urology",
+      "department": "Urology",
+      "departmentId": "urology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SUN",
+          "time": "09:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "chandranath-mukhopadhyay",
+      "name": "Chandranath Mukhopadhyay",
+      "qualification": "MS, MCH (UROLOGY)",
+      "specialty": "Urology",
+      "department": "Urology",
+      "departmentId": "urology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "09:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "debabrata-das",
+      "name": "Debabrata Das",
+      "qualification": "MS, MCH (UROLOGY), DRNB (UROLOGY)",
+      "specialty": "Urology",
+      "department": "Urology",
+      "departmentId": "urology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "SAT",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "dipankar-bera",
+      "name": "Dipankar Bera",
+      "qualification": "MS, MCH (UROLOGY)",
+      "specialty": "Urology",
+      "department": "Urology",
+      "departmentId": "urology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "09:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "manas-sasmal",
+      "name": "Manas Sasmal",
+      "qualification": "MS, MCH (UROLOGY)",
+      "specialty": "Urology",
+      "department": "Urology",
+      "departmentId": "urology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "TUE",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "THU",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "FRI",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "SUN",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "nilanjan-mitra",
+      "name": "Nilanjan Mitra",
+      "qualification": "MS, MCH (UROLOGY)",
+      "specialty": "Urology",
+      "department": "Urology",
+      "departmentId": "urology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "SUN",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "saptarshi-mukherjee",
+      "name": "Saptarshi Mukherjee",
+      "qualification": "MS, MCH (UROLOGY) MRCS",
+      "specialty": "Urology",
+      "department": "Urology",
+      "departmentId": "urology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "MON",
+          "time": "17:00 - 17:30"
+        },
+        {
+          "day": "SUN",
+          "time": "09:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "sumit-kumar",
+      "name": "Sumit Kumar",
+      "qualification": "MS, MCH (UROLOGY)",
+      "specialty": "Urology",
+      "department": "Urology",
+      "departmentId": "urology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "THU",
+          "time": "10:00 - 15:00"
+        },
+        {
+          "day": "FRI",
+          "time": "10:00 - 17:00"
+        },
+        {
+          "day": "SAT",
+          "time": "10:00 - 17:00"
+        },
+        {
+          "day": "SUN",
+          "time": "10:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "surajit-sasmal",
+      "name": "Surajit Sasmal",
+      "qualification": "MS, MCH (UROLOGY)",
+      "specialty": "Urology",
+      "department": "Urology",
+      "departmentId": "urology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "09:00 - 17:00"
+        },
+        {
+          "day": "SUN",
+          "time": "09:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "susanta-kumar-das",
+      "name": "Susanta Kumar Das",
+      "qualification": "MS, MCH (UROLOGY)",
+      "specialty": "Urology",
+      "department": "Urology",
+      "departmentId": "urology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "SAT",
+          "time": "09:00 - 17:00"
+        }
+      ]
+    },
+    {
+      "id": "tamaghna-pal",
+      "name": "Tamaghna Pal",
+      "qualification": "MS, DNB, MCH, DRNB",
+      "specialty": "Urology",
+      "department": "Urology",
+      "departmentId": "urology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "TUE",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "WED",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "THU",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "FRI",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "SUN",
+          "time": "09:00 - 16:00"
+        }
+      ]
+    },
+    {
+      "id": "vishal-jalan",
+      "name": "Vishal Jalan",
+      "qualification": "MS, MCH (UROLOGY)",
+      "specialty": "Urology",
+      "department": "Urology",
+      "departmentId": "urology",
+      "branch": "Malda",
+      "schedule": [
+        {
+          "day": "THU",
+          "time": "09:00 - 16:00"
+        },
+        {
+          "day": "FRI",
+          "time": "09:00 - 16:00"
+        }
+      ]
     }
   ],
   "services": [

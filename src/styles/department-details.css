@@ -1,0 +1,126 @@
+.department-details {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      1200px 600px at 10% 0%,
+      rgba(23, 92, 221, 0.08),
+      transparent 60%
+    ),
+    radial-gradient(
+      900px 500px at 100% 40%,
+      rgba(23, 92, 221, 0.06),
+      transparent 60%
+    );
+}
+
+.department-details .department-bg-decor {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.department-details .department-bg-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(60px);
+  opacity: 0.35;
+  animation: department-orb-float 16s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.department-details .department-bg-orb-1 {
+  width: 340px;
+  height: 340px;
+  top: 4%;
+  left: -100px;
+  background: radial-gradient(
+    circle,
+    rgba(23, 92, 221, 0.55),
+    transparent 70%
+  );
+  animation-duration: 18s;
+}
+
+.department-details .department-bg-orb-2 {
+  width: 280px;
+  height: 280px;
+  top: 35%;
+  right: -80px;
+  background: radial-gradient(
+    circle,
+    rgba(72, 149, 255, 0.45),
+    transparent 70%
+  );
+  animation-duration: 14s;
+  animation-delay: -4s;
+}
+
+.department-details .department-bg-orb-3 {
+  width: 300px;
+  height: 300px;
+  bottom: 6%;
+  left: 35%;
+  background: radial-gradient(
+    circle,
+    rgba(23, 92, 221, 0.35),
+    transparent 70%
+  );
+  animation-duration: 20s;
+  animation-delay: -8s;
+}
+
+.department-details .container {
+  position: relative;
+  z-index: 1;
+}
+
+.department-details .department-hero .department-title {
+  position: relative;
+  padding-bottom: 1rem;
+}
+
+.department-details .department-hero .department-title::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 90px;
+  height: 4px;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    var(--accent-color),
+    #6ea8ff,
+    var(--accent-color)
+  );
+  background-size: 200% 100%;
+  animation: department-underline 4s linear infinite;
+}
+
+@keyframes department-orb-float {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  100% {
+    transform: translate3d(40px, -50px, 0) scale(1.15);
+  }
+}
+
+@keyframes department-underline {
+  0% {
+    background-position: 0% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .department-details .department-bg-orb,
+  .department-details .department-hero .department-title::after {
+    animation: none;
+  }
+}
