@@ -1,10 +1,4 @@
-import {
-  ArrowRight,
-  Clock,
-  Phone,
-  ShieldCheck,
-  Users,
-} from 'lucide-react'
+import { ArrowRight, Clock, Phone, ShieldCheck, Users } from 'lucide-react'
 
 import type { HospitalInfo } from '@/data/hospital'
 import { AppLink } from '@/components/common/AppLink'
@@ -31,33 +25,33 @@ export function CallToActionSection({
                 <h1>Quality Healthcare, Closer to You</h1>
                 <p>
                   For more than 36 years Sonoscan has worked to bring
-                  state-of-the-art medical technologies and facilities closer
-                  to the people it serves, with accuracy, sincerity and
-                  integrity.
+                  state-of-the-art medical technologies and facilities closer to
+                  the people it serves, with accuracy, sincerity and integrity.
                 </p>
-
-                <div className="cta-wrapper">
-                  <AppLink to="/appointment" className="primary-cta">
-                    <span>Schedule Consultation</span>
-                    <i>
-                      <ArrowRight
-                        className="h-[1em] w-[1em]"
-                        strokeWidth={1.8}
-                        aria-hidden="true"
-                      />
-                    </i>
-                  </AppLink>
-                  <AppLink to="/services" className="secondary-cta">
-                    <span>Explore Services</span>
-                    <i>
-                      <ArrowRight
-                        className="h-[1em] w-[1em]"
-                        strokeWidth={1.8}
-                        aria-hidden="true"
-                      />
-                    </i>
-                  </AppLink>
-                </div>
+                <span className="hidden">
+                  <div className=" cta-wrapper">
+                    <AppLink to="/appointment" className="primary-cta">
+                      <span>Schedule Consultation</span>
+                      <i>
+                        <ArrowRight
+                          className="h-[1em] w-[1em]"
+                          strokeWidth={1.8}
+                          aria-hidden="true"
+                        />
+                      </i>
+                    </AppLink>
+                    <AppLink to="/services" className="secondary-cta">
+                      <span>Explore Services</span>
+                      <i>
+                        <ArrowRight
+                          className="h-[1em] w-[1em]"
+                          strokeWidth={1.8}
+                          aria-hidden="true"
+                        />
+                      </i>
+                    </AppLink>
+                  </div>
+                </span>
               </div>
             </div>
 

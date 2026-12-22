@@ -2,11 +2,9 @@ import DataIcon from '@/components/common/DataIcon'
 import { PageTitle } from '@/components/common/PageTitle'
 import { AnimatedNumber } from '@/components/common/AnimatedNumber'
 import { aboutStats, aboutValues } from '@/features/about/data/about'
-import {
-  branches,
-  hospitalInfo,
-  technologyInfrastructure,
-} from '@/data/hospital'
+import { branches, technologyInfrastructure } from '@/data/hospital'
+import { ReadMore } from '@/features/about/components/ReadMore'
+import '@/styles/about.css'
 
 export default function AboutPage() {
   return (
@@ -22,22 +20,13 @@ export default function AboutPage() {
               data-aos-delay="100"
             >
               <div className="about-content">
-                <h2>Quality Healthcare at an Affordable Cost</h2>
+                <h2>Your Health, Our Mission</h2>
                 <p className="lead">
-                  Sonoscan, one of the best diagnostic chains in West Bengal,
-                  started its journey with a mission to provide quality
-                  healthcare at an affordable cost for society.
+                  Expert Care — Advanced Technology — Trusted Doctors
                 </p>
-
                 <p>
-                  It initiated state-of-the-art diagnostic and multispecialty
-                  services in 2008 at Malda, with a full-time panel of reputed
-                  radiologists, pathologists and highly experienced paramedics.
-                  With the growth of medical demand, inpatient admissions for
-                  neurosurgery, critical care and dialysis began in 2007,
-                  followed by general medicine, general surgery, ENT and
-                  orthopaedic surgery in 2018. Today Sonoscan treats more than
-                  one lakh patients per month.
+                  Delivering quality healthcare with compassion, advanced
+                  technology, and expert professionals.
                 </p>
 
                 <div className="stats-grid">
@@ -80,10 +69,136 @@ export default function AboutPage() {
             </div>
           </div>
 
+          <div className="values-section" data-aos="fade-up" data-aos-delay="300">
+            <div className="flex flex-wrap -mx-3">
+              <div className="px-3 w-full text-center">
+                <h3>Who We Are</h3>
+                <p className="section-description">
+                  Our journey from 1990 in Malda to serving Kolkata and beyond
+                  with advanced diagnostics and multispecialty care.
+                </p>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap -mx-3 mt-8">
+              <div className="px-3 w-full lg:w-1/2">
+                <ReadMore>
+                  <p>
+                    SONOSCAN, one of the best diagnostic chains in West Bengal,
+                    started its journey with a mission to provide quality healthcare
+                    at an affordable cost for society. With this mission &amp;
+                    vision, it initiated the state-of-the-art diagnostic &amp;
+                    multispecialty services in the year 1990 at Malda by deploying a
+                    full-time, dedicated, highly qualified panel of reputed
+                    radiologists &amp; pathologists, as well as highly skilled and
+                    well-experienced paramedics from reputed institutions across the
+                    country to fulfill the commitment SONOSCAN wants to deliver.
+                  </p>
+                  <p>
+                    We sincerely believed that an Endeavour like this would be
+                    successful only when we consistently focus on delivering our
+                    objective, &quot;Quality healthcare at an affordable cost&quot;.
+                    Today, Sonoscan treats more than one lakh patients per month. It
+                    is the Single Largest Stand-alone Diagnostic Service Provider in
+                    the Eastern zone, which has the highest number of patients per
+                    month, because of our motto, which we follow and believe in.
+                  </p>
+                  <p>
+                    With the continuous growth of medical demand, our thirst to
+                    provide affordable and excellent medical support helped us start
+                    inpatient admissions for Neurosurgery, Critical care and Dialysis
+                    in 2007 and later for General Medicine, General Surgery, ENT &amp;
+                    Orthopaedic Surgery in 2018.
+                  </p>
+                  <p>
+                    To serve our patients better, we started the concept of doorstep
+                    service by extending our branch in the neighboring area of
+                    Balurghat in 2008, which provides diagnostic services similar to
+                    our Kolkata centre. To enhance our dedicated service, we brought
+                    in more employment for the people of this region by collaborating
+                    with professional expert teams and started our paramedical
+                    technician courses at Malda under the banner of SONOSCAN
+                    Educational Institute, affiliated with the State Medical Faculty,
+                    Govt of West Bengal.
+                  </p>
+                  <p>
+                    In addition, in 2008, to provide our services to needy patients,
+                    Sonoscan started the CT Scan unit at Malda Medical College under
+                    the PPP Model with the Govt of West Bengal. Today, this tie-up is
+                    catering to innumerable patients coming for treatments from
+                    neighboring states and countries.
+                  </p>
+                </ReadMore>
+              </div>
+
+              <div className="px-3 w-full lg:w-1/2">
+                <ReadMore>
+                  <p>
+                    With a legacy to look up to and always pioneering in upgrading
+                    our expertise in medical services, SONOSCAN embarked on its new
+                    journey in Kolkata in 2016, establishing state-of-the-art
+                    integrated hi-tech infrastructure with the region&rsquo;s renowned
+                    dedicated team of experienced and highly qualified pathologists,
+                    radiologists, paramedics and various other specialists. Along
+                    with multispecialty outdoor services, we are continuing to work
+                    towards the same mission — delivering value-added healthcare
+                    services at an affordable cost for all patients without
+                    compromising quality.
+                  </p>
+                  <p>
+                    Patient satisfaction is a reflection of our excellence in
+                    practices and services rendered to patients. Consequently, with
+                    our commitment and dedication towards our valuable patients, we
+                    strive to be one of the best diagnostic centres in Kolkata. Over
+                    the years, SONOSCAN has evolved towards providing better patient
+                    care. Regardless of whether it is comfortable or convenient,
+                    Sonoscan provides a multiplicity of services and focuses on
+                    improving healthcare standards through preventive care.
+                    Furthermore, in light of the emergency preparedness, we have
+                    extended our services to provide the best healthcare services
+                    24X7 in Kolkata, Malda, Balurghat, and, very recently, in
+                    Gangarampur and Park Clinic, Kolkata.
+                  </p>
+                  <p>
+                    SONOSCAN offers the latest in diagnostic imaging: 3 Tesla silent
+                    MRI, 128 slice CT scans, DR system X-rays &amp; pathology
+                    laboratories applying advanced methods like PCR, GEN-EXPRT,
+                    histopathology, liquid-based cytology, etc., in addition to a
+                    dedicated, qualified panel of reputed clinicians, as well as
+                    highly skilled and well-experienced nurses and paramedics from
+                    reputed institutions across the country.
+                  </p>
+                  <p>
+                    Our efforts are always devoted to providing the best of our
+                    services to meet our patients &amp; patients relatives&rsquo;
+                    expectations. Therefore, we bring world-class healthcare services
+                    to your doorsteps with the commitment of making healthcare
+                    services more accessible and affordable. As a result of our
+                    dedicated services for 365 days, we prove to be the best
+                    diagnostic centre in all the geographic boundaries we serve.
+                  </p>
+                  <p>
+                    We continue to move ahead in our journey with dedicated
+                    commitment &amp; assurance to provide the best affordable
+                    services with accuracy, sincerity and integrity. In taking our
+                    journey forward, we tied up for providing cashless insurance
+                    facilities, and in doing so we hoped we will be able to serve our
+                    patients in a much better way, keeping in mind their convenience
+                    and above all, &quot;Quality healthcare at an affordable cost&quot;.
+                    In view of the above, we have tied up for cashless treatment for
+                    patients under PPN with all leading government Insurance companies
+                    viz., National Insurance, Oriental Insurance, New India Insurance
+                    and United Insurance.
+                  </p>
+                </ReadMore>
+              </div>
+            </div>
+          </div>
+
           <div
             className="values-section"
             data-aos="fade-up"
-            data-aos-delay="300"
+            data-aos-delay="400"
           >
             <div className="flex flex-wrap -mx-3">
               <div className="px-3 w-full text-center">
@@ -118,7 +233,7 @@ export default function AboutPage() {
           <div
             className="certifications-section"
             data-aos="fade-up"
-            data-aos-delay="400"
+            data-aos-delay="500"
           >
             <div className="flex flex-wrap -mx-3">
               <div className="px-3 w-full text-center">
@@ -149,7 +264,7 @@ export default function AboutPage() {
           <div
             className="values-section"
             data-aos="fade-up"
-            data-aos-delay="450"
+            data-aos-delay="600"
           >
             <div className="flex flex-wrap -mx-3">
               <div className="px-3 w-full text-center">
@@ -178,15 +293,6 @@ export default function AboutPage() {
                   </div>
                 </div>
               ))}
-            </div>
-
-            <div className="flex flex-wrap -mx-3 mt-6">
-              <div className="px-3 w-full lg:w-2/3 mx-auto text-center">
-                <p className="section-description">
-                  Sonoscan Hospital, {hospitalInfo.addressShort} —{' '}
-                  {hospitalInfo.tagline}.
-                </p>
-              </div>
             </div>
           </div>
         </div>

@@ -95,78 +95,78 @@ export function Header() {
               </span>
             </i>
           </div>
-          <div className="social-links hidden md:flex items-center">
+          <div className="social-links hidden md:flex items-center gap-3">
             <a
               href="https://facebook.com"
-              className="facebook"
+              className="facebook hover:scale-110 transition-transform duration-200"
               target="_blank"
               rel="noreferrer"
               aria-label="Facebook"
             >
-              <i>
+              <i className="text-accent">
                 <Facebook
-                  className="h-[1em] w-[1em]"
-                  strokeWidth={1.8}
+                  className="w-6 h-6"
+                  strokeWidth={2}
                   aria-hidden="true"
                 />
               </i>
             </a>
             <a
               href="https://twitter.com"
-              className="twitter"
+              className="twitter hover:scale-110 transition-transform duration-200"
               target="_blank"
               rel="noreferrer"
               aria-label="Twitter"
             >
-              <i>
+              <i className="text-accent">
                 <Twitter
-                  className="h-[1em] w-[1em]"
-                  strokeWidth={1.8}
+                  className="w-6 h-6"
+                  strokeWidth={2}
                   aria-hidden="true"
                 />
               </i>
             </a>
             <a
               href="https://instagram.com"
-              className="instagram"
+              className="instagram hover:scale-110 transition-transform duration-200"
               target="_blank"
               rel="noreferrer"
               aria-label="Instagram"
             >
-              <i>
+              <i className="text-accent">
                 <Instagram
-                  className="h-[1em] w-[1em]"
-                  strokeWidth={1.8}
+                  className="w-6 h-6"
+                  strokeWidth={2}
                   aria-hidden="true"
                 />
               </i>
             </a>
             <a
               href="https://linkedin.com"
-              className="linkedin"
+              className="linkedin hover:scale-110 transition-transform duration-200"
               target="_blank"
               rel="noreferrer"
               aria-label="LinkedIn"
             >
-              <i>
+              <i className="text-accent">
                 <Linkedin
-                  className="h-[1em] w-[1em]"
-                  strokeWidth={1.8}
+                  className="w-6 h-6"
+                  strokeWidth={2}
                   aria-hidden="true"
                 />
               </i>
             </a>
             <a
               href="https://youtube.com"
-              className="youtube"
+              className="youtube hover:scale-110 transition-transform duration-200"
               target="_blank"
               rel="noreferrer"
               aria-label="YouTube"
             >
-              <i>
+              <i className="text-accent">
                 <Youtube
-                  className="h-[1em] w-[1em]"
-                  strokeWidth={1.8}
+                  className="w-6 h-6"
+                  strokeWidth={2}
                   aria-hidden="true"
                 />
               </i>
