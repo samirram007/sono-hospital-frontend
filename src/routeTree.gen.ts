@@ -22,6 +22,7 @@ import { Route as FeedbackRouteImport } from './routes/feedback'
 import { Route as GalleryRouteImport } from './routes/gallery'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as SearchRouteImport } from './routes/search'
+import { Route as SitemapRouteImport } from './routes/sitemap'
 import { Route as TermsRouteImport } from './routes/terms'
 import { Route as TestBookingRouteImport } from './routes/test-booking'
 import { Route as TestimonialsRouteImport } from './routes/testimonials'
@@ -95,6 +96,11 @@ const SearchRoute = SearchRouteImport.update({
   path: '/search',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SitemapRoute = SitemapRouteImport.update({
+  id: '/sitemap',
+  path: '/sitemap',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TermsRoute = TermsRouteImport.update({
   id: '/terms',
   path: '/terms',
@@ -145,6 +151,7 @@ export interface FileRoutesByFullPath {
   '/gallery': typeof GalleryRoute
   '/privacy': typeof PrivacyRoute
   '/search': typeof SearchRoute
+  '/sitemap': typeof SitemapRoute
   '/terms': typeof TermsRoute
   '/test-booking': typeof TestBookingRoute
   '/testimonials': typeof TestimonialsRoute
@@ -167,6 +174,7 @@ export interface FileRoutesByTo {
   '/gallery': typeof GalleryRoute
   '/privacy': typeof PrivacyRoute
   '/search': typeof SearchRoute
+  '/sitemap': typeof SitemapRoute
   '/terms': typeof TermsRoute
   '/test-booking': typeof TestBookingRoute
   '/testimonials': typeof TestimonialsRoute
@@ -190,6 +198,7 @@ export interface FileRoutesById {
   '/gallery': typeof GalleryRoute
   '/privacy': typeof PrivacyRoute
   '/search': typeof SearchRoute
+  '/sitemap': typeof SitemapRoute
   '/terms': typeof TermsRoute
   '/test-booking': typeof TestBookingRoute
   '/testimonials': typeof TestimonialsRoute
@@ -214,6 +223,7 @@ export interface FileRouteTypes {
     | '/gallery'
     | '/privacy'
     | '/search'
+    | '/sitemap'
     | '/terms'
     | '/test-booking'
     | '/testimonials'
@@ -236,6 +246,7 @@ export interface FileRouteTypes {
     | '/gallery'
     | '/privacy'
     | '/search'
+    | '/sitemap'
     | '/terms'
     | '/test-booking'
     | '/testimonials'
@@ -258,6 +269,7 @@ export interface FileRouteTypes {
     | '/gallery'
     | '/privacy'
     | '/search'
+    | '/sitemap'
     | '/terms'
     | '/test-booking'
     | '/testimonials'
@@ -281,6 +293,7 @@ export interface RootRouteChildren {
   GalleryRoute: typeof GalleryRoute
   PrivacyRoute: typeof PrivacyRoute
   SearchRoute: typeof SearchRoute
+  SitemapRoute: typeof SitemapRoute
   TermsRoute: typeof TermsRoute
   TestBookingRoute: typeof TestBookingRoute
   TestimonialsRoute: typeof TestimonialsRoute
@@ -383,6 +396,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SearchRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/sitemap': {
+      id: '/sitemap'
+      path: '/sitemap'
+      fullPath: '/sitemap'
+      preLoaderRoute: typeof SitemapRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/terms': {
       id: '/terms'
       path: '/terms'
@@ -449,6 +469,7 @@ const rootRouteChildren: RootRouteChildren = {
   GalleryRoute: GalleryRoute,
   PrivacyRoute: PrivacyRoute,
   SearchRoute: SearchRoute,
+  SitemapRoute: SitemapRoute,
   TermsRoute: TermsRoute,
   TestBookingRoute: TestBookingRoute,
   TestimonialsRoute: TestimonialsRoute,

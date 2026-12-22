@@ -175,7 +175,15 @@ export function Header() {
       <div className="branding flex items-center">
         <div className="container relative flex items-center justify-between">
           <Link to="/" className="logo flex items-center" onClick={closeMobile}>
-            <h1 className="sitename">{hospitalInfo.name}</h1>
+            <h1 className="sitename">
+              <img
+                src="/assets/img/shpl-logo.png"
+                alt={`${hospitalInfo.name} — ${hospitalInfo.tagline}`}
+                className="site-title-logo"
+                width={153}
+                height={57}
+              />
+            </h1>
           </Link>
 
           <nav id="navmenu" className="navmenu xl:flex-1">

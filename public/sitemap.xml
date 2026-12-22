@@ -1,165 +1,283 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://sonoscanhospital.com/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://sonoscanhospital.com/assets/img/departments/hero-general-medicine.jpg</image:loc>
+      <image:title>Doctor consulting a patient at Sonoscan Hospital, Malda</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://sonoscanhospital.com/about</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://sonoscanhospital.com/assets/img/health/facilities-9.webp</image:loc>
+      <image:title>Reception area at Sonoscan Hospital, Malda</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://sonoscanhospital.com/departments</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://sonoscanhospital.com/assets/img/departments/hero-general-medicine.jpg</image:loc>
+      <image:title>Departments at Sonoscan Hospital, Malda</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://sonoscanhospital.com/services</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://sonoscanhospital.com/assets/img/health/surgery-2.webp</image:loc>
+      <image:title>Surgical team at Sonoscan Hospital, Malda</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://sonoscanhospital.com/doctors</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://sonoscanhospital.com/assets/img/departments/hero-general-medicine.jpg</image:loc>
+      <image:title>Doctors at Sonoscan Hospital, Malda</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://sonoscanhospital.com/feedback</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://sonoscanhospital.com/assets/img/health/pediatrics-3.webp</image:loc>
+      <image:title>Patient care at Sonoscan Hospital, Malda</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://sonoscanhospital.com/test-booking</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://sonoscanhospital.com/assets/img/health/facilities-6.webp</image:loc>
+      <image:title>Diagnostic laboratory at Sonoscan Hospital, Malda</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://sonoscanhospital.com/appointment</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://sonoscanhospital.com/assets/img/health/consultation-4.webp</image:loc>
+      <image:title>Consultation at Sonoscan Hospital, Malda</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://sonoscanhospital.com/career</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://sonoscanhospital.com/assets/img/health/staff-10.webp</image:loc>
+      <image:title>Careers at Sonoscan Hospital, Malda</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://sonoscanhospital.com/testimonials</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://sonoscanhospital.com/assets/img/health/pediatrics-3.webp</image:loc>
+      <image:title>Patient stories at Sonoscan Hospital, Malda</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://sonoscanhospital.com/faq</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://sonoscanhospital.com/assets/img/health/neurology-4.webp</image:loc>
+      <image:title>Frequently asked questions about Sonoscan Hospital</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://sonoscanhospital.com/gallery</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://sonoscanhospital.com/assets/img/departments/hero-icu.jpg</image:loc>
+      <image:title>ICU ward at Sonoscan Hospital, Malda</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://sonoscanhospital.com/contact</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://sonoscanhospital.com/assets/img/health/facilities-9.webp</image:loc>
+      <image:title>Contact and reception at Sonoscan Hospital, Malda</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://sonoscanhospital.com/terms</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
+    <image:image>
+      <image:loc>https://sonoscanhospital.com/assets/img/health/facilities-9.webp</image:loc>
+      <image:title>Sonoscan Hospital, Malda</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://sonoscanhospital.com/privacy</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
+    <image:image>
+      <image:loc>https://sonoscanhospital.com/assets/img/health/facilities-9.webp</image:loc>
+      <image:title>Sonoscan Hospital, Malda</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sonoscanhospital.com/sitemap</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+    <image:image>
+      <image:loc>https://sonoscanhospital.com/assets/img/health/facilities-9.webp</image:loc>
+      <image:title>Sitemap of Sonoscan Hospital, Malda</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://sonoscanhospital.com/departments/general-medicine</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://sonoscanhospital.com/assets/img/departments/hero-general-medicine.jpg</image:loc>
+      <image:title>General Medicine at Sonoscan Hospital, Malda</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://sonoscanhospital.com/departments/icu</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://sonoscanhospital.com/assets/img/departments/hero-icu.jpg</image:loc>
+      <image:title>Critical Care &amp; ICU at Sonoscan Hospital, Malda</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://sonoscanhospital.com/departments/orthopaedic</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://sonoscanhospital.com/assets/img/departments/hero-orthopaedic.jpg</image:loc>
+      <image:title>Orthopaedic &amp; Trauma Care at Sonoscan Hospital, Malda</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://sonoscanhospital.com/departments/ent</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://sonoscanhospital.com/assets/img/departments/hero-ent.jpg</image:loc>
+      <image:title>ENT Surgery at Sonoscan Hospital, Malda</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://sonoscanhospital.com/departments/neurosurgery</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://sonoscanhospital.com/assets/img/departments/hero-neurosurgery.jpg</image:loc>
+      <image:title>Neurosurgery at Sonoscan Hospital, Malda</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://sonoscanhospital.com/departments/dialysis</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://sonoscanhospital.com/assets/img/departments/hero-dialysis.jpg</image:loc>
+      <image:title>Dialysis Care at Sonoscan Hospital, Malda</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://sonoscanhospital.com/services/general-medicine</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://sonoscanhospital.com/assets/img/health/consultation-4.webp</image:loc>
+      <image:title>General Medicine at Sonoscan Hospital, Malda</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://sonoscanhospital.com/services/critical-care</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://sonoscanhospital.com/assets/img/health/emergency-1.webp</image:loc>
+      <image:title>Critical Care &amp; ICU at Sonoscan Hospital, Malda</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://sonoscanhospital.com/services/orthopaedic</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://sonoscanhospital.com/assets/img/health/orthopedics-1.webp</image:loc>
+      <image:title>Orthopaedic &amp; Trauma Surgery at Sonoscan Hospital, Malda</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://sonoscanhospital.com/services/ent</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://sonoscanhospital.com/assets/img/health/surgery-2.webp</image:loc>
+      <image:title>ENT Surgery at Sonoscan Hospital, Malda</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://sonoscanhospital.com/services/neurosurgery</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://sonoscanhospital.com/assets/img/health/neurology-2.webp</image:loc>
+      <image:title>Neurosurgery at Sonoscan Hospital, Malda</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://sonoscanhospital.com/services/dialysis</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://sonoscanhospital.com/assets/img/health/laboratory-3.webp</image:loc>
+      <image:title>Dialysis Care at Sonoscan Hospital, Malda</image:title>
+    </image:image>
   </url>
 </urlset>

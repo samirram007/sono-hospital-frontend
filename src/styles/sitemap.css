@@ -1,0 +1,139 @@
+/*--------------------------------------------------------------
+# HTML Sitemap page
+--------------------------------------------------------------*/
+.sitemap-page {
+  background:
+    radial-gradient(
+      circle at 10% 10%,
+      color-mix(in srgb, var(--accent-color), transparent 92%),
+      transparent 40%
+    ),
+    var(--background-color);
+}
+
+.sitemap-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.sitemap-card {
+  height: 100%;
+  padding: 26px;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 88%);
+  border-radius: 16px;
+  background: var(--surface-color);
+  box-shadow: 0 12px 32px
+    color-mix(in srgb, var(--default-color), transparent 94%);
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
+}
+
+.sitemap-card:hover {
+  border-color: color-mix(in srgb, var(--accent-color), transparent 65%);
+  box-shadow: 0 16px 38px
+    color-mix(in srgb, var(--accent-color), transparent 88%);
+  transform: translateY(-2px);
+}
+
+.sitemap-card-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding-bottom: 18px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid
+    color-mix(in srgb, var(--default-color), transparent 90%);
+}
+
+.sitemap-card-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 13px;
+  background: color-mix(in srgb, var(--accent-color), transparent 90%);
+  color: var(--accent-color);
+  font-size: 24px;
+}
+
+.sitemap-card-header h2 {
+  margin: 0 0 4px;
+  color: var(--heading-color);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.sitemap-card-header p {
+  margin: 0;
+  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+
+.sitemap-links {
+  display: grid;
+  gap: 6px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.sitemap-links--two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.sitemap-links a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  color: color-mix(in srgb, var(--default-color), transparent 10%);
+  font-size: 14.5px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-decoration: none;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    padding-left 0.2s ease;
+}
+
+.sitemap-links a svg {
+  flex-shrink: 0;
+  color: var(--accent-color);
+  transition: transform 0.2s ease;
+}
+
+.sitemap-links a:hover,
+.sitemap-links a:focus-visible {
+  padding-left: 14px;
+  background: color-mix(in srgb, var(--accent-color), transparent 94%);
+  color: var(--accent-color);
+}
+
+.sitemap-links a:hover svg,
+.sitemap-links a:focus-visible svg {
+  transform: translateX(2px);
+}
+
+@media (max-width: 991px) {
+  .sitemap-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 575px) {
+  .sitemap-card {
+    padding: 20px;
+  }
+
+  .sitemap-links--two {
+    grid-template-columns: 1fr;
+  }
+}

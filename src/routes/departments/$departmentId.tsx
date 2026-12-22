@@ -15,6 +15,8 @@ export const Route = createFileRoute('/departments/$departmentId')({
       description: department.intro,
       path: `/departments/${params.departmentId}`,
       parent: 'Departments',
+      parentPath: '/departments',
+      image: department.heroImage,
     })
   },
   component: DepartmentDetailsPage,

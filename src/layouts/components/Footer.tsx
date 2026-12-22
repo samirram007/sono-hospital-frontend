@@ -178,6 +178,7 @@ export function Footer() {
                   <AppLink to="/privacy">Privacy Policy</AppLink>
                   <AppLink to="/terms">Terms of Service</AppLink>
                   <AppLink to="/privacy">Cookie Policy</AppLink>
+                  <AppLink to="/sitemap">Sitemap</AppLink>
                 </div>
               </div>
             </div>

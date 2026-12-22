@@ -19,6 +19,7 @@ export type RoutePath =
   | '/terms'
   | '/privacy'
   | '/contact'
+  | '/sitemap'
   | '/search'
   | '/404'
 
