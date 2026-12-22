@@ -3,6 +3,7 @@ import {
   Phone,
   UserRound,
 } from 'lucide-react'
+import { useEffect, useRef } from 'react'
 
 import type { HomeJson } from '@/features/home/data/home'
 import DataIcon from '@/components/common/DataIcon'
@@ -16,6 +17,57 @@ export function HeroSection({
   hero: HomeJson['hero']
   hospitalPhone: string
 }) {
+  const visualRef = useRef<HTMLDivElement>(null)
+  const imageRef = useRef<HTMLDivElement>(null)
+  const rippleRef = useRef<HTMLDivElement>(null)
+
+  useEffect(() => {
+    const visual = visualRef.current
+    const image = imageRef.current
+    const ripple = rippleRef.current
+    if (!visual || !image) return
+
+    const handleMove = (event: MouseEvent) => {
+      const rect = visual.getBoundingClientRect()
+      const x = (event.clientX - rect.left) / rect.width
+      const y = (event.clientY - rect.top) / rect.height
+      const moveX = (x - 0.5) * -35
+      const moveY = (y - 0.5) * -25
+      const skewX = (x - 0.5) * 3
+      const skewY = (y - 0.5) * 2.5
+      const scale = 1.08 + Math.abs(x - 0.5) * 0.05 + Math.abs(y - 0.5) * 0.05
+      const brightness = 1 + (1 - Math.abs(x - 0.5) * 2) * 0.07
+      const saturation = 1.1 + (1 - Math.abs(y - 0.5) * 2) * 0.08
+      image.style.transform = `scale(${scale}) translate3d(${moveX}px, ${moveY}px, 0) skew(${skewX}deg, ${skewY}deg)`
+      image.style.filter = `brightness(${brightness}) saturate(${saturation})`
+      if (ripple) {
+        ripple.style.left = `${x * 100}%`
+        ripple.style.top = `${y * 100}%`
+        ripple.style.transform = 'translate(-50%, -50%) scale(1.2)'
+        ripple.style.opacity = '0.5'
+        ripple.style.transition = 'transform 0.4s ease-out, opacity 0.3s ease-out'
+      }
+    }
+
+    const handleLeave = () => {
+      image.style.transform = 'scale(1.08) translate3d(0, 0, 0) skew(0deg, 0deg)'
+      image.style.filter = 'brightness(1) saturate(1)'
+      if (ripple) {
+        ripple.style.transform = 'translate(-50%, -50%) scale(0)'
+        ripple.style.opacity = '0'
+        ripple.style.transition = 'transform 0.3s ease-out, opacity 0.3s ease-out'
+      }
+    }
+
+    visual.addEventListener('mousemove', handleMove)
+    visual.addEventListener('mouseleave', handleLeave)
+
+    return () => {
+      visual.removeEventListener('mousemove', handleMove)
+      visual.removeEventListener('mouseleave', handleLeave)
+    }
+  }, [])
+
   return (
     <section id="hero" className="hero section">
       <div className="container" data-aos="fade-up" data-aos-delay="100">
@@ -112,12 +164,36 @@ export function HeroSection({
           </div>
 
           <div className="px-3 w-full lg:w-1/2">
-            <div
-              className="hero-visual"
+                      <div className="hero-visual"
+              ref={visualRef}
               data-aos="fade-left"
               data-aos-delay="400"
             >
-              <div className="main-image">
+              <div
+                className="hero-ripple"
+                ref={rippleRef}
+                style={{
+                  left: '50%', top: '50%',
+                  transform: 'translate(-50%, -50%) scale(0)',
+                  opacity: 0,
+                  transition: 'transform 0.8s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1)',
+                  position: 'absolute',
+                  width: '120px', height: '120px',
+                  borderRadius: '50%',
+                  background: 'radial-gradient(circle, rgba(255,255,255,0.35) 0%, rgba(147,197,253,0.15) 40%, transparent 70%)',
+                  pointerEvents: 'none',
+                  zIndex: 0,
+                }}
+              />
+              <div className="main-image"
+                ref={imageRef}
+                style={{
+                  transition: 'transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), filter 0.6s cubic-bezier(0.16, 1, 0.3, 1)',
+                  willChange: 'transform, filter',
+                  perspective: '1000px',
+                  transformStyle: 'preserve-3d',
+                }}
+              >
                 <img
                   src={hero.image}
                   alt={hero.imageAlt}
