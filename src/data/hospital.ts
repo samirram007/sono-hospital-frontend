@@ -120,14 +120,22 @@ export let technologyInfrastructure: Array<TechnologyItem> = []
 export async function initHospitalData() {
   const data = await loadJson<HospitalJson>('hospital.json')
   hospitalInfo = data.info
-  branches = data.branches
-  centres = data.centres
-  otherUnits = data.otherUnits
-  departments = data.departments
-  doctors = data.doctors
-  services = data.services
-  facilities = data.facilities
-  technologyInfrastructure = data.technologyInfrastructure
+  // eslint-disable-next-line @typescript-eslint/no-unnecessary-condition
+  branches = data.branches ?? []
+  // eslint-disable-next-line @typescript-eslint/no-unnecessary-condition
+  centres = data.centres ?? []
+  // eslint-disable-next-line @typescript-eslint/no-unnecessary-condition
+  otherUnits = data.otherUnits ?? []
+  // eslint-disable-next-line @typescript-eslint/no-unnecessary-condition
+  departments = data.departments ?? []
+  // eslint-disable-next-line @typescript-eslint/no-unnecessary-condition
+  doctors = data.doctors ?? []
+  // eslint-disable-next-line @typescript-eslint/no-unnecessary-condition
+  services = data.services ?? []
+  // eslint-disable-next-line @typescript-eslint/no-unnecessary-condition
+  facilities = data.facilities ?? []
+  // eslint-disable-next-line @typescript-eslint/no-unnecessary-condition
+  technologyInfrastructure = data.technologyInfrastructure ?? []
 }
 
 export function findDepartment(id: string | undefined) {
@@ -146,6 +154,9 @@ export function groupDoctorsByDepartment(
   list: Array<Doctor> = doctors,
 ): Array<DoctorDepartmentGroup> {
   const groups = new Map<string, DoctorDepartmentGroup>()
+
+  // eslint-disable-next-line @typescript-eslint/no-unnecessary-condition
+  if (!list) return []
 
   for (const doctor of list) {
     const group = groups.get(doctor.departmentId) ?? {

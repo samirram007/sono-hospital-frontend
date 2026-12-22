@@ -20,10 +20,11 @@ function phoneHref(phone: string) {
   return `tel:+91${phone.replace(/\D/g, '')}`
 }
 
-function PhoneLinks({ phones }: { phones: Array<string> }) {
+function PhoneLinks({ phones = [] }: { phones?: Array<string> }) {
   return (
     <>
       {phones.map((phone, index) => (
+
         <span key={phone}>
           {index > 0 && ' / '}
           <a href={phoneHref(phone)}>{phone}</a>
@@ -346,7 +347,8 @@ export default function ContactPage() {
             data-aos="fade-up"
             data-aos-delay="100"
           >
-            {centres.map((centre, index) => (
+            {/* eslint-disable-next-line @typescript-eslint/no-unnecessary-condition */}
+            {centres?.map((centre, index) => (
               <div
                 className="px-3 w-full md:w-1/2 lg:w-1/3"
                 data-aos="fade-up"
@@ -358,7 +360,8 @@ export default function ContactPage() {
             ))}
           </div>
 
-          {otherUnits.length > 0 && (
+            {/* eslint-disable-next-line @typescript-eslint/no-unnecessary-condition */}
+            {otherUnits?.length > 0 && (
             <div
               className="other-units"
               data-aos="fade-up"
@@ -366,7 +369,8 @@ export default function ContactPage() {
             >
               <h3>Other Units &amp; Collection Centres</h3>
               <div className="flex flex-wrap -mx-3 gap-y-4">
-                {otherUnits.map((unit, index) => (
+                {/* eslint-disable-next-line @typescript-eslint/no-unnecessary-condition */}
+                {otherUnits?.map((unit, index) => (
                   <div
                     className="px-3 w-full md:w-1/2 lg:w-1/3"
                     data-aos="fade-up"

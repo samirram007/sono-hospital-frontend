@@ -38,7 +38,8 @@ function groupSchedule(schedule: Array<DoctorSlot>): Array<DaySchedule> {
 }
 
 function DoctorCard({ doctor }: { doctor: Doctor }) {
-  const schedule = groupSchedule(doctor.schedule)
+  // eslint-disable-next-line @typescript-eslint/no-unnecessary-condition
+  const schedule = groupSchedule(doctor.schedule ?? [])
 
   return (
     <article className="doctor-card">
@@ -126,7 +127,8 @@ export default function DoctorsPage() {
       doctor.name.toLowerCase().includes(normalizedQuery) ||
       doctor.qualification.toLowerCase().includes(normalizedQuery) ||
       doctor.specialty.toLowerCase().includes(normalizedQuery) ||
-      doctor.schedule.some((slot) =>
+      // eslint-disable-next-line @typescript-eslint/no-unnecessary-condition
+      doctor.schedule?.some((slot) =>
         slot.day.toLowerCase().includes(normalizedQuery),
       )
 

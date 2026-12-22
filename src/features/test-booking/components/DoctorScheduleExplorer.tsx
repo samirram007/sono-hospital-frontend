@@ -40,7 +40,8 @@ export function DoctorScheduleExplorer({
       doctor.specialty.toLowerCase().includes(normalizedQuery) ||
       doctor.qualification.toLowerCase().includes(normalizedQuery)
     const matchesDay =
-      showAllDays || doctor.schedule.some((slot) => slot.day === dayCode)
+      // eslint-disable-next-line @typescript-eslint/no-unnecessary-condition
+      showAllDays || doctor.schedule?.some((slot) => slot.day === dayCode)
 
     return matchesDepartment && matchesQuery && matchesDay
   })
@@ -158,7 +159,8 @@ export function DoctorScheduleExplorer({
           {visibleDoctors.map((doctor) => {
             const availableOnDate =
               dayCode !== '' &&
-              doctor.schedule.some((slot) => slot.day === dayCode)
+              // eslint-disable-next-line @typescript-eslint/no-unnecessary-condition
+              doctor.schedule?.some((slot) => slot.day === dayCode)
 
             return (
               <article key={doctor.id} className="opd-doctor-card">
@@ -176,7 +178,8 @@ export function DoctorScheduleExplorer({
                 </div>
 
                 <div className="opd-schedule-chips">
-                  {doctor.schedule.map((slot) => (
+                  {/* eslint-disable-next-line @typescript-eslint/no-unnecessary-condition */}
+                  {doctor.schedule?.map((slot) => (
                     <span
                       key={`${slot.day}-${slot.time}`}
                       className={
