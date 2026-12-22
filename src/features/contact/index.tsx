@@ -348,16 +348,25 @@ export default function ContactPage() {
             data-aos-delay="100"
           >
             {/* eslint-disable-next-line @typescript-eslint/no-unnecessary-condition */}
-            {centres?.map((centre, index) => (
-              <div
-                className="px-3 w-full md:w-1/2 lg:w-1/3"
-                data-aos="fade-up"
-                data-aos-delay={String(100 + (index % 3) * 100)}
-                key={centre.id}
-              >
-                <CentreCard centre={centre} />
+            {centres?.length > 0 ? (
+              centres.map((centre, index) => (
+                <div
+                  className="px-3 w-full md:w-1/2 lg:w-1/3"
+                  data-aos="fade-up"
+                  data-aos-delay={String(100 + (index % 3) * 100)}
+                  key={centre.id}
+                >
+                  <CentreCard centre={centre} />
+                </div>
+              ))
+            ) : (
+              <div className="px-3 w-full text-center py-12">
+                <p className="text-muted">
+                  No centre details available at the moment. Please contact the
+                  hospital directly.
+                </p>
               </div>
-            ))}
+            )}
           </div>
 
             {/* eslint-disable-next-line @typescript-eslint/no-unnecessary-condition */}
